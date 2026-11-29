@@ -1,301 +1,292 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T07:03:56+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:04:11+00:00",
   "weather": {
-    "min": -4,
+    "min": -5,
     "max": -2,
     "precipitation_mm": 0.0,
-    "wind_max_kmh": 8,
+    "wind_max_kmh": 12,
     "code": 3,
     "rain_from": null,
-    "text": "Vilniuje -4…-2 °C, debesuota."
+    "text": "Vilniuje -5…-2 °C, debesuota."
   },
   "fact": {
-    "text": "A Japanese newspaper once printed editions on sheets made of kelp, so readers could technically eat the news.",
+    "text": "A US lawyer named Sanford Katz was once cited for contempt of court simply for being too sarcastic with the judge.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/The_Hokkaido_Shimbun"
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Sanford_Katz"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "Taiwan votes locally",
+  "widget_headline": "Spain votes today",
   "heads_up": [
-    "Šį savaitgalį Vilniuje prasideda Kalėdų sezonas: ribojamas eismas, kursuos nemokamas transportas.",
-    "Iš prekybos atšaukiama beveik 9 tonos kiaulienos, ją įsigijusiems patariama nevartoti."
+    "Gruodį „Sodra“ moka vaiko priežiūros išmokas ir pensijų priemokas už du mėnesius.",
+    "Sinoptikai įspėja: nuo pirmadienio stiprės vėjas, artėja pavojingi orų reiškiniai."
   ],
   "lithuania": [
     {
-      "headline": "Mokytojų streikas tęsiasi, derybos įstrigo",
-      "summary": "Derybos su švietimo ministre Raminta Popoviene nedavė rezultato, todėl neterminuotas mokytojų streikas tęsiasi; ministerija žadėjo pateikti konkretų pasiūlymą dėl algų, bet neaišku kada, o profsąjunga rengia mitingą.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Apie tai rašė 6 portalai",
-      "context": "Profsąjunga reikalauja bent 10 proc. didinti mokytojų atlyginimų koeficientus ir priartinti vidutinį jų atlyginimą prie 130 proc. šalies vidutinio darbo užmokesčio, kaip numatyta nacionaliniame švietimo susitarime. Vyriausybė siūlo kitąmet algas didinti 7,56 proc. (92–152 eurais į rankas) ir tam skiria 245 mln. eurų. Antradienį po susitikimo su premjeru Mindaugu Sinkevičiumi atrodė, kad kompromisas arti, tačiau penktadienį derybos vėl įstrigo.",
-      "sources": [
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3127258/lithuanian-teachers-strike-to-continue-as-union-says-talks-with-minister-stall"
-        },
-        {
-          "name": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ0VocHA1UG5NZzNEUnlWOW02STVjUmx0bXJIcl9STlNld3Q3SmlzTzU3SGNob3BvcENZb0tMX0RmTUtCZjdTbm9Rb2ZDYVlqWXBVLTBhQTE0b0ppZ1hHXy14VXp2dnIyVzV4SGY0a0VuaTE0YjFrYXI2UkhmSjRGQlBNMnFFSzRRaEdnS2hvZVhCcUh2RVJpNzJyeTVXbFEwd1lFaVo0eHZlQVhYMG1JdE5nd3hZZFNKZU5FYXNFV0VCZ080NUFuWXN0RFpRTDV3Nno5N3Q3R0VCdzc4?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/11/24/2547796-647413-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Lietuva pasirašė 1,3 mlrd. eurų sutartį dėl 100 CV90",
-      "summary": "Stokholme pasirašyta sutartis dėl 100 švediškų pėstininkų kovos mašinų CV90; daugiau nei pusė jų turėtų atvykti iki 2030 m., bet gamintojas perspėja, kad viso užsakymo iki tol pristatyti nepavyks.",
+      "headline": "Prie URM užsidegė diplomatinis automobilis",
+      "summary": "Šeštadienį Vilniuje prie Užsienio reikalų ministerijos užsidegė diplomatinis automobilis, nukentėjo žmogus.",
       "category": "general",
       "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "Mašinos reikalingos kuriamai Lietuvos kariuomenės divizijai; jas kartu perka penkios NATO šalys, bendro projekto vertė viršija 7 mlrd. eurų.",
+      "context": "Diplomatiniai automobiliai priklauso užsienio šalių ambasadoms ir turi specialius numerius.",
       "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3127306/kaunas-pasirase-sutarti-del-cv90-kovos-masinu-isigijimo"
-        },
-        {
-          "name": "Verslo žinios",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNU9zYkVDZlFSTEZwdTdKRExpa0xGMmpjODFJV2RZYXZpS3RtLXcyVEI0LS1jZHNpVWc4d09kOHNUcEZfSFNRQ1lfOEFSQU0tOUxSMEFtUVlfNTAwNU1CTWt6bk9ObVV5OGdqOXJ0NzdzOFZ6Q1dkSzZZZzlMSjRyXzh0UnVFVjJEcnJpenJSSGtva1RCZlNCOUFTZWJSTjlSdndkZ05Gb1ZsdnJsUG5taEdibnpIdGNzU3UzX245RWMyRkRZaHVaM2l5ZDlxRFFRZFVBWDJVYw?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/11/19/2543331-779552-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Lietuvos paštas pasiūlė 115 mln. eurų už „Omnivą“",
-      "summary": "Valstybinis Lietuvos paštas pasiūlė didžiausią kainą – 115 mln. eurų – už visas Estijos valstybinės logistikos grupės „Omniva“ akcijas; sandoriui dar reikės reguliuotojų leidimų.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Estijos vyriausybė „Omnivą“ nusprendė privatizuoti balandį; susisiekimo ministras Juras Taminskas sako, kad tikslas – tapti didžiausiu Baltijos ir Šiaurės šalių rinkos žaidėju.",
-      "sources": [
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3127320/lithuanian-post-makes-eur115-million-bid-for-estonia-s-omniva"
-        },
-        {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFVWeUFqRGx6OUZhZ0YtYjFCNEZhdjRoalA0ZnIyc1Fnc1NvdVJuN3I2Y3dkNXBQekJxakNPa29kVURfYWhtQlVDam1JX0hmeG9wZG52TzAxTHV5Q0xxU3dzcGNpb3BFQjVCalRVU2paNUVIY1JOVzJGS1p2TTk0U2NWY04tSTJoenBERnNScVoxaVA3RDlqVG51bnEwWFp2YUpGZXRmU1BJWFMwSnRfTEtQUFhKczE5c25tQUJuLVdnZw?oc=5"
-        },
         {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ284RkpQQksycVBNbTIySC03bWFXeUpuMmMzeW16RkhXcTlXT3FIYjNoMFhGOEYwbk9fRVpQMWt0cmcxWjZoQm1lUFhOX3ZQSmNIbUdSQ3AzRGdCT0ZRNkxrMjByTjJiYS1KTzl6UG9UWEFaaWZzUFJmTFVWd0V0VDhWRmVBMHo5aFVaaUFxcjBFR0M0cXV1dTdyM2V0ZFI2bHNxVk1YakdwTl9vTmhsUkpBTEhOa3pfNElGYw?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2021/08/02/1023595-304946-1287x836.jpg"
-      ]
-    }
-  ],
-  "world": [
-    {
-      "headline": "Taiwan votes in local elections under Chinese pressure",
-      "summary": "About 11,000 local posts are at stake, and the key race is Taipei, where DPP challenger Puma Shen, wanted by Chinese police for 'separatism', takes on KMT mayor Chiang Wan-an; Taiwan counted about 33 Chinese warplane sorties as voting began.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Taiwan has governed itself since the Chinese civil war ended in 1949, but Beijing claims it and has not ruled out force. The ruling DPP rejects Beijing's claim, while the opposition KMT favours closer ties; its chair met Xi Jinping this year. These local elections, held every four years, are a test for the DPP, which has not held Taipei for nearly three decades.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=e39b2fbe826a4bbdf674e9714a48cde8"
-      ]
-    },
-    {
-      "headline": "Canada's top court upholds Quebec religious symbols ban",
-      "summary": "In a 6-1 ruling, the Supreme Court found Quebec could shield Bill 21, which bars teachers, police, judges and other public workers from wearing a hijab, turban, kippah or cross at work, though it struck down the face-covering ban for elected officials.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Quebec passed Bill 21 in 2019 using the constitution's 'notwithstanding clause', a 1980s compromise that lets governments override some charter rights. Muslim, Sikh and Catholic teachers challenged it, and other provinces watched closely because the case tested the limits of that clause.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
-        },
-        {
-          "name": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGRLLU9ZUjNWTkMtTENvQm81MDNGdFltZzJFSHRfV2pwbndVX2tsMzlfXzVlMjBNNzJYclg1LVFyczVINWZfSjZXa1RWbF9jRjA2cEg3VU82YkViZmluU0NFd3NSeVpuZ0ZJUnpqcWtvTzZCSGtzVm0wOTh2VXdBWGZnc0IxNVc4TUx1ZjhqXy1yTE8xNWU4UXFBd0dYSFdDRTdhLVBlb21ZMVZkenY3SEF2QjZ3MllOQVNmU2xLSGVqcDRr0gHKAUFVX3lxTE5lMVBaaFhoLUhDRHdIQ1kyeUtQRFc2Z2UwUGphcENFVmp5azhRMXd6ZVNlem9qanlhRWR4cm9ETFN5UVNtblZZVHVaTThOYzIzczhYWXljUS1aMVMxT2xzWVFqNWlpOHBtckV1dktJNWdHZ2h0bXd5UndVN2RwcUk2Sms5NVYxenJaanQwNlJIUEk4cG1RMmxmRWZMeDF0dk5iSC1JLVpCLUFhMGY5Q09aRmdXZDNMWFd6UlFINVlRZGpYdW1Uc1IwVmc?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg"
-      ]
-    },
-    {
-      "headline": "Russian flotilla bound for Libya turns back",
-      "summary": "A Russian military flotilla heading to Libya turned around after one of its warships was sunk on 22 November, sources told Reuters.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Russia has long used Libya and Syria as footholds for its navy and military in the Mediterranean and Africa.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHBwMHFJVkVDbVlYaUZ0bmpFLUdIRkkwX1ZzME9rZmNyckphZWE3QkV6NWYzOEh2UjNPVl9mN3l3ZmVRc21ZNUJMUTRqMWFjUGV5ODZrNFVmOXpRdFI1UXBkZ0JpV0cySFR1MXdVSmRJdEstaWpnakxibFhmYk9qQnJkbmNvUmF2VS1MZi1HZGZ3aWlaczdnYUYydnhaSHY3aFViUWxyNENwNlN1WnJyd1I3bzUtMkdNQmJyMTBZRUhXUjFhbG93VlhNR0FUX0V4NWRZ?oc=5"
         }
       ],
       "images": []
     },
     {
-      "headline": "Cyber incident takes UK benefits services offline",
-      "summary": "The Department for Work and Pensions took pension, universal credit and Pip online services down as a 'precaution'; Downing Street says there is no evidence data was lost, but some claimants say payments have not arrived.",
-      "category": "tech",
-      "highlight": true,
-      "coverage": 2,
-      "why": "Top story on BBC",
-      "context": "The DWP runs Britain's welfare and state pension system, paying benefits to millions of people.",
+      "headline": "Naujasis VSAT vadas: maža alga – ne pretekstas kyšiams",
+      "summary": "Valstybės sienos apsaugos tarnybos vadas Donatas Škarnulis pripažįsta, kad pradedančiųjų pasieniečių algos mažos, bet ragina kyšių neimti, žada atnaujinti pavaduotojų komandą ir sako, kad sienos su Kaliningradu uždaryti kol kas nėra pagrindo.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "Škarnulis tarnybai ką tik pradėjo vadovauti penkerių metų kadencijai; anksčiau jis buvo vado pavaduotojas, atsakingas už migracijos valdymą ir kriminalinę žvalgybą.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3128049/vsat-vadas-skarnulis-as-korupcijai-nepakantus-maza-alga-nera-pretekstas-kysiams"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObnNGQlI3NjBzekJONWFlY0E2Nko5bDhoNkE2dmJISXlFUlNZeXkxVmtqZ2xXbGNVa3BybFpfcEYxQmdOY2NPT3R2QUk1RGNUNW9rbzg3dk4yc0JFSFNnd0w2YnNfTER0Z3pqUnZlY0ZBU2pINmpycS1CSHZMblZaOU0wc0RvNlNmUE1OUW1KenplcHJ2ME9mM3FTLW5NUXZlRFVmQ0stWkQwNDdHeTI4SFFnYXhYUFJ2OGNlSUg2b25YSnYwUU9hbWF3THdSZDlyRVMtMVY4cTZLSm1Sc2FCUHRsV2txQ1Ba?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"
+        "https://www.lrt.lt/img/2026/11/25/2549111-10397-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Socialdemokratai kels Duchnevičių Vilniaus rajono meru",
+      "summary": "LSDP Vilniaus rajono skyrius šeštadienį nusprendė per kitąmet vyksiančius savivaldos rinkimus vėl kelti dabartinio mero Roberto Duchnevičiaus kandidatūrą.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Duchnevičius Vilniaus rajono meru tapo 2023 m. rinkimuose, nutraukęs ilgametį Lietuvos lenkų rinkimų akcijos valdymą rajone; kiti savivaldos rinkimai vyks 2027 m. pavasarį.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3128110/socialdemokratas-duchnevicius-sieks-buti-perrinktas-vilniaus-rajono-meru"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTVpXU2x6Q0ZIRVIyaVZDa3Nxc1M1aHVKcDA3VTF5R2dLX1d4NlYtalR5MUhNaC1SMk9sbm5neFlUSHpxaGxVRlRsRnJJTnhJdjR1MEYxUFYzNkhLS0ZmZm9zRFkwWDNrT0pQOW41eVFKN0pBcVczUWplRWo5RUw1U3Y5cDR0Tl9iTG5xZzVyTmhXblhwNnVESWZzNklnbGxyN2pVemFSNjZvRnpkSkdxTGFFWHpPNEdwYkttY1pDYkI4cDFxdTVOU05WY1dtZWpJOXZtV2NVNWptMHBxa1AwRw?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/08/21/2468940-968171-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "Spain votes in snap election as far right eyes power",
+      "summary": "Spaniards vote today in a snap election Pedro Sánchez called after right-wing parties blocked his housing package; polls put the conservative PP first but short of the 176 seats needed, likely leaving it reliant on far-right Vox.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Sánchez's Socialists have led fragile minority governments since 2018. Anger over soaring rents boiled over in September after an 87-year-old was evicted in Madrid, and in October the PP, Vox and Junts voted down his emergency housing measures, prompting him to call the vote. A PP-Vox government would put the far right in national power for the first time since Franco's death in 1975.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3127470/pirmalaikiai-rinkimai-ispanijoje-ar-sanchezas-valdzia-uzleis-desiniesiems"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=700&quality=85&auto=format&fit=max&s=e682b4419eae4cfca74c4ed6f4b25237"
+      ]
+    },
+    {
+      "headline": "Netanyahu offers Eisenkot rotating premiership",
+      "summary": "Caretaker PM Benjamin Netanyahu offered a unity government in which rival Gadi Eisenkot would serve first as prime minister; the two meet today, with Eisenkot facing a 6 December deadline to form a government.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Israel held an election in October in which Netanyahu's bloc won 53 of 120 Knesset seats and Eisenkot's opposition bloc 48, with Arab-led lists taking a record 19. President Herzog gave Eisenkot 28 days to form a coalition, and he has signed deals with Yisrael Beiteinu and the Democrats while accusing Likud of stalling.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=10025aad7fe35a320ca8d1fef47d3dc0",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
+      ]
+    },
+    {
+      "headline": "Taiwan's ruling party has best local result in a decade",
+      "summary": "President Lai's DPP won 10 of 22 mayor and county races, double its 2022 tally and its best result in a decade, including Taichung, but the KMT kept Taipei; Beijing said 'reunification' cannot be stopped.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "China claims self-governed Taiwan as its territory and calls Lai a separatist. The DPP was routed in the last local elections in 2022, and these results are watched as a signal before the 2028 presidential vote.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=d54e8fa26df3557b5a832995d55721bf"
+      ]
+    },
+    {
+      "headline": "School explosion in eastern Afghanistan kills 10",
+      "summary": "A blast at a primary and middle school near Asadabad in Kunar province killed 10 people and wounded 110, most of them children; officials blame negligence at a nearby explosives depot belonging to mining companies.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Mining is a major industry in Afghanistan, but safety standards are often poor.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=67f6609c00c2264dc598a6057ba6f59d"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Marc Márquez retires after eighth MotoGP title",
-      "summary": "The 33-year-old Spaniard will quit after Sunday's Valencia finale, days after a comeback from 102 points behind won him a record-equalling eighth premier-class title; he announced it with Love Actually-style flash cards.",
-      "category": "sports",
-      "highlight": true,
+      "headline": "Beach Boys co-founder Mike Love dies at 85",
+      "summary": "Mike Love, who co-founded the Beach Boys with his cousins including Brian Wilson in 1961 and sang on hits like California Girls and Good Vibrations, died on Saturday aged 85.",
+      "category": "culture",
+      "highlight": false,
       "coverage": 6,
       "why": "Covered by 6 outlets",
-      "context": "Márquez's eight titles put him level with Giacomo Agostini and one ahead of Valentino Rossi.",
+      "context": "The band sold over 100 million records; Love gave his last concert on 10 October in Nashville.",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/motorsport/articles/c539gd3r3mk2o?at_medium=RSS&at_campaign=rss"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQi1LclRONjUyZXFIckxacGFscWNHTng2ZmUtTjM3eE1OV1V6anlZWDU4M3lJMHJGUlZlbkFuRmxNRWNMVTdsTjJ2RDNmYTJ6ZWlidThLYjdkUUFWMUpHMUdCTXBaaV9qMjgtVDFIOWtobUd3UHZJSlBqTVBJS1B6bzlqenB6SzBMWVVnZVY5LTl0TnAxSWc?oc=5"
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMMG55dlZZcGhqU3Bra2tyQUZOVmZKX0JDV2cxZFZGb2NCa3JZYmpxd3lWVlNQUUxTNFFXcFNWcWdqekpzd3pCYWhReTQ4SnpuS19GbW9QNTR1cEI2Z2ZVSDFSQXF2OGJPN050Ym9kOW5vUGM?oc=5"
         },
         {
-          "name": "The Race",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkMDNoY0ZqZFNzWEM5YThaaHJydEdkSkRXdWFRNVRDSXJOaTRtRFhVaEFMSGRzX25iQ2JRQWYxbWJhRlNUeDI0VXhjN1V4Mnk0UlhvLXl4U0pId1d1X0ZWWmJZN05CVjZhVzBJRFBxRTlYN0pwUWFSQ0pR?oc=5"
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0d31/live/04558090-ea58-11f1-89b9-f318b11567ea.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ed2c/live/4f90e270-ebb1-11f1-9cb2-49372dc53c39.jpg"
       ]
     },
     {
-      "headline": "GTA VI's record launch empties PS5 shelves",
-      "summary": "Grand Theft Auto VI took a record $3.8bn in retail sales on its first full day, the biggest entertainment launch ever, and has swept PlayStation 5 consoles off shelves worldwide.",
+      "headline": "Brentford thrash Man Utd 4-0 at Old Trafford",
+      "summary": "Brentford won 4-0 at Old Trafford for their first win there since 1937, leaving Pochettino's United with 10 goals conceded in three games and in relegation trouble.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Pochettino is only the second Premier League manager to lose his first two league games by four goals or more.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNlJkVndEU1ZTT3d0M1FZYTdzMzdJNXF5Y2tRYW1rb2FGUGdRNHpraHV6S0lzdW9mY09kcFBIUTJPSXhFMloteHEyRHl4dl9XOU1mamhzVUdkZDljNUxmRzBYUTRPdzZmSGxNb2dSano1MWJnWll4bWVPd0RpMEJvTGZfcERId3NtN0x6N1ZvWE0xdUxyNEl3Q0RxU0pPN1ZJYmtWdW9BcF9MVFZtZ2o2ZVJHNW9tQ3laWFVwcEtKcTkwci1zUlNlVkhTWWo?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "headline": "GTA VI sells an estimated 53 million copies in week one",
+      "summary": "Alinea Analytics estimates Grand Theft Auto VI sold over 53 million units and grossed $4.7 billion in its first week.",
       "category": "gaming",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
-      "context": "There is no official PC version yet, and fans are already using AI tools and leaked files to try to build one.",
+      "context": "The game launched less than two weeks ago.",
       "sources": [
         {
-          "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFBJSlcySmFjbUdaNDJpYXUtX1N1ZXNtSFFWaEFpUkdIUms0ME1QSm8wV2Z0YWRoM0lYb2hITnpuTXMyMDVXVDVRQVd2RVhlYmljdWRGTVlpNTUzZmlGZHF6V2RVZ3E3ZkM0aV9vUldabDJJcDRxZ2dHcWRIVThpUG9KekI0bXFqWlpLVUNnVU8xaS1QYWtaSFRQRDdzVFFGTmRzYXh6Wl9NaHRpNFE?oc=5"
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT19ySlctTGpHWHRLNUZ0bTJ1Z1Y3cWg5S2VXUTRQMzZPTHVqeDVaVTdaRmdtaE91QjZBSEhOMkRZOEVSN0xGVFkydnpyS1FHYkZPc05qUUZQU28yRDB1c1VCQ19FbGNINEpBY2hNVXBCWFg3NFIyRzVmNUl2ektSdFduc0xQeVhtT3hLMkxFSUtGS05JQVF5S09PSUJveHPSAaQBQVVfeXFMTkVYRW1PeHFTQlRpNGN4X3k5VERFYW1jWW91UzltaVJGMW5UQm9FdXI4NUFmdVNPTW1IZzZxTnZPVkctWFZNUlV0UWJKbGpzREdqZVlyWkJ4cUpMNEpEOGF2OTJBcXJUNHM2ZHVpOXZTSGVjaVNpV183Ql9WTGQ4Q3VvOGRVZGhCUzhGRnkxQ0ZTQU1oWXJReWJKVGxkRW02YmRZdnc?oc=5"
         }
       ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg"
-      ]
+      "images": []
     },
     {
-      "headline": "OpenAI countersues Apple over trade secrets",
-      "summary": "OpenAI's counterclaims say Apple stole its trade secrets through a rehired engineer and pressured suppliers not to build OpenAI devices; Apple calls it a distraction from its own July lawsuit over poached staff.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 3,
-      "why": "Covered by 3 outlets",
-      "context": "OpenAI is building its own AI devices after buying io, the startup co-founded by former Apple designers.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/548f2774750f067b58b8293df2904e3bc1888919/833_0_4167_3335/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=9df20e29d49900a1a75a76db6c447047"
-      ]
-    },
-    {
-      "headline": "Lithuania beat Serbia in World Cup qualifier",
-      "summary": "Lithuania beat Serbia 97:78 in Klaipėda, led by Margiris Normantas with 24 points, keeping alive hopes of reaching the 2027 World Cup; they play Bosnia and Herzegovina away on Sunday.",
-      "category": "sports",
+      "headline": "David Fincher says his next film may be his last",
+      "summary": "David Fincher, 64, said The Further Mis-Adventures of Cliff Booth, his follow-up to Once Upon a Time in Hollywood starring Brad Pitt, could be his last movie, saying he has less patience and changed priorities.",
+      "category": "film",
       "highlight": true,
       "coverage": 2,
-      "why": "Big win for Lithuanian basketball",
-      "context": "Lithuania are fourth in Group J, and only the top three teams qualify.",
+      "why": "Covered by Variety and THR",
+      "context": "The film is written by Quentin Tarantino.",
       "sources": [
         {
-          "name": "LRT Sport",
-          "url": "https://www.lrt.lt/naujienos/sportas/10/3126433/klaustuku-del-rinktines-neturejes-ir-karjeros-rungtynes-suzaides-normantas-del-lietuvos"
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2026/11/26/2550003-868835-1287x836.jpg"
+        "https://variety.com/wp-content/uploads/2026/11/GettyImages-2306553077.jpg"
       ]
     }
   ],
   "events": [
-    {
-      "title": "FUME | MATTER LIVE: simfoninis orkestras ir elektronika",
-      "when": "Šeštadienis, lapkričio 28 d., 19:30",
-      "where": "LVSO koncertų salė",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "bilietai.lt",
-          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
-        }
-      ]
-    },
     {
       "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
       "when": "Šią savaitę",
@@ -309,38 +300,50 @@
       ]
     },
     {
-      "title": "Spain's general election",
-      "when": "Sunday, 29 November",
-      "where": "Spain",
-      "scope": "global",
+      "title": "MMA BUSHIDO",
+      "when": "Gruodžio 5 d., 19:00",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHZ4TkgzX0pQREY4em9GUUgyMlFZSFdYZWtXY0hXZjNBM3B0VjRTWGYxbVpETnZ4WnJ2UmswQXV1blVkM1lqb1lMRGlKV09Iaml1bi1aQ3ZGNzRlcTcwS3F6U05PLXhScHdxeHgyQlZCQXpWM1FQTzhQTTZRcUlreENqQVpxUGU2b2NjU0pIV3Bxc1A3OFlr0gGXAUFVX3lxTE5sRWNDZUZBcVZ4T0JYSG9mUG5JTXFNeFNsb0Fib0FlSkFxZDliRHpWWktjejJLWjBfRmhibGJfazRPVmtlbGJSZFZzbS1ZRC1HaGtHOUtqZWZMc29NWXVaX1FzbWdFSE5UVk5QQVJmRndiS0l5dzNWeXFvLVhrU1RBSFRuT3N3eWpjU3lSZ2VnNm5qQktUVkU?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWJleDNqeFIxY19DeHdSdjNfMWJKYkxMMmtnTWJkZzZDYzFidEVrOXZ0Und0eTJldEx1c1llcnp6VmhSRnJWczVGOXNwbUM5RVZPbDNOUmFPaTRzbWp6YnRtTFM1Y3FxREs5WkFKaUZzeUh3d0hhci1rWlB0QlEwbFNxY1h6bEI0Mkp3NG55aXRBc2JzVmstZk5xeE0wMWg5TS1jVnE5T2U4UlBGR3Y3V0hHZzlfM3B3?oc=5"
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
         }
       ]
     },
     {
-      "title": "Estonia closes its border crossings with Russia",
-      "when": "From 1 December",
-      "where": "Estonia-Russia border",
+      "title": "Arsenal v Manchester City",
+      "when": "Today",
+      "where": "London",
       "scope": "global",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/laikas-estijos-pasienyje-senka-narvoje-minios-zmoniu-rusijos-puseje-dar-blogiau-57-2816028?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Lithuania v Bosnia and Herzegovina, basketball World Cup qualifier",
+      "when": "Today",
+      "where": "Basketball World Cup qualifiers",
+      "scope": "global",
+      "sources": [
         {
-          "name": "Euronews.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGRvYVkyUzA3LVU1aXNTMUZNNGVyTWJsUU5oUWJJWTNhaEtIQXltdlZMSE41clhZcDNrMkRCTWM0REtrMFZoX3AzLUVSTER6NnB5VUpvVllGQUdsS1ZwQnI0MXZPNlExY3VzNEdHdlplbmVVRTM4UWVEcWJtZzJsTnFFWGM3SmtVTVNKa1NWQUdlSS1qejNVdDdkLVotMFk4ZDJBY1BVeUloMGh2aEF0aGc1YlpET3BORFVKS3hqdUg2R1JQ?oc=5"
+          "name": "LRT Sport",
+          "url": "https://www.lrt.lt/naujienos/sportas/10/3128009/draudimo-klausima-issprendusiu-bosniu-lyderis-zais-pries-lietuva"
+        }
+      ]
+    },
+    {
+      "title": "Rodrigo Duterte's ICC trial begins",
+      "when": "Monday",
+      "where": "The Hague",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
         }
       ]
     }
@@ -349,20 +352,20 @@
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "US forces disabled the engines of a Palau-flagged commercial ship that left an Iranian port and ignored warnings to stop, as Tehran vows to break the blockade; Italy says the drone that killed two Italians in Kuwait was made in Iran.",
-      "context": "Tensions between Washington and Tehran go back to the 1979 revolution and decades of dispute over Iran's nuclear programme. They turned into open war between the US and Iran, and in July the US reinstated a naval blockade of Iranian ports, which has reportedly cost it $2bn to run. Since then strikes have spread across the Gulf, including to Kuwait.",
+      "update": "US forces repelled a suspected Iranian drone incursion at a British air base, the Washington Post reported that Iran used SpaceX's Starlink to command forces and drone attacks, and Iran said a US drone struck a fishing boat with three aboard off Sirik.",
+      "context": "The US and Iran have been hostile since the 1979 revolution, mainly over Iran's nuclear programme and regional proxies. Tensions turned into open fighting, with the US imposing a naval blockade on Iranian ports and Iran attacking shipping around the Strait of Hormuz.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
         },
         {
-          "name": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5"
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3RnSnlGM1lhRXp1eHlwSXFXQlNCbFhjVnRWLXF5Z0UxM1dOb3prU3B4dnFic0UyZVRmM1Nja3pDdldIUDhRdS1ZRVVzSUFZbDJ3SFlKTmt3aGpJSm83WHdwZFFlVjhiV1YydzJLaWMtLUhTa3hWZmNqcXhtcG9QWjVWYUpBNlJTbHNiZTdXdTFsSW93OElITnRQRlJ4bHcxVm15cA?oc=5"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5"
+          "name": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUU3N2pUTWxwUElIREVpeFB1X0ZBSGVTYXRHU0lZcEhBeXJ6cG1WbDBDMVN4ZHNVZEY1cmJXUXc5cUJidzZXVWFmbVpVZVJMQTFPUXhvRVZEd2pTRTVrYmZsT0xZczBzSlBCaHBaVGFZMDB1OE5xRk9sQUdiUzBtVzJON2lZdkpGLW5Za01td3pzM21SbGtrNEo0dnnSAaIBQVVfeXFMTnh3QlJtRUpCUlpoaXIwbW9RR29UZGFsQS1yU0FVazNLejRwal95eThiWTFuZTZQLWhHT2ZIX2VjZElybWp3Vl96cmZaOUx3V1Q3VEJiTFBZQnVDd0ZWeWZZTzROc2dpX3FGdFp4b2hteE9RLURCeUNFMmZDY3F4dFpzcERHYVJHeEhSOGlaMHJaOUV4Q2lMU0p2QjBEbTVtc0FB?oc=5"
         }
       ],
       "images": []
@@ -370,53 +373,72 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Moscow's mayor said more than 460 drones flew towards the Moscow region overnight, halting airports; Ukraine also hit near the Novoshakhtinsk refinery and says it shot down a Russian jet drone with a laser for the first time.",
-      "context": "Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. Ukraine pushed Russian troops back from Kyiv and in the east later that year, but the front has since largely ground to a halt. Both sides now trade long-range drone and missile strikes while the US pushes for peace talks.",
+      "update": "At least 10 people were reported killed across Ukraine as Russia said it downed a near-record number of drones; Zelensky said he is ready for a ceasefire on current lines but rejects a US deal that makes Ukraine pay, and ordered a media ban on reporting strike damage to critical infrastructure.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Front lines have shifted slowly since, with both sides striking each other's energy infrastructure, while the US has pushed for a negotiated settlement.",
       "sources": [
         {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss"
+        },
+        {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/meras-virs-maskvos-regiono-rusija-numuse-simtus-dronu-57-2816572?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ukraina-uzdraus-ziniasklaidai-skelbti-apie-rusijos-smugiu-svarbiausiai-infrastrukturai-padarinius-57-2816870?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5"
         }
       ],
-      "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTA5ODk2OTQmZGF0ZT0yMDI2JTJGMTElMkYyOCwyNTM2NjA1NDI4/nikita-maykov-alamy-6b0a729901d24.jpg"
-      ]
+      "images": []
     },
     {
       "id": "saudi-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "A strike on the Jazan refinery in southern Saudi Arabia killed a Nepali worker and partly halted the plant; Pakistan and Turkey pledged to back Riyadh against Houthi attacks under a defence pact.",
-      "context": "Yemen's Houthi rebels seized the capital Sanaa in 2014, and in March 2015 a Saudi-led coalition intervened against them. A truce from 2022 largely held, but fighting flared again this year, with the Houthis carrying out hundreds of attacks on Saudi Arabia since July.",
+      "update": "Saudi Arabia intercepted missiles as the Houthis claimed attacks on Riyadh airport and energy sites.",
+      "context": "Saudi Arabia led a military campaign against Yemen's Iran-aligned Houthis from 2015 until a truce in 2022. Fighting has flared again alongside the US-Iran war, with Houthi missiles and drones hitting Saudi energy sites.",
       "sources": [
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3126484/per-ataka-pries-saudo-arabijos-naftos-perdirbimo-gamykla-zuvo-zmogus"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWNfVjBoUnQyN3lnTjdDVXdrSFZRaDFTYU9xQzk4ZkZtbE9nLUNxUUhJczE0aTVHRVliZ3Zlal9VanlaTWEyYmt0b2ZfcFlKV1c4SXVxLVE5SXRQaHl4bGJpcnpKWDJRWGVtZXRJOGVkMlIzR3I1TEVieldaZUNXSGdnT2ZxTXpfMkZoWWpycGZSZzRiQjhnN0dxd29Hc1lOZWpjMXppMXlDU3BhWkE?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5"
         }
       ],
-      "images": [
-        "https://www.lrt.lt/img/2026/10/08/2507114-405647-1287x836.jpg"
-      ]
+      "images": []
     },
     {
       "id": "nvidia-ceo-affair",
       "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "Bloomberg found Nvidia's Blackwell AI chips in China, despite Jensen Huang's claim they were too big to smuggle, adding pressure on Trump's defence of him.",
-      "context": "It emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, a former Megaspeed executive alleged, without proof so far, to be a Chinese spy. The scandal raised questions about whether US AI chips were leaking to China; Huang returned as CEO and Trump has said he poses no security risk.",
+      "update": "Jensen Huang faces questions from Congress, as Fortune reports Nvidia gave $25 million towards Trump's ballroom after the president helped keep him in his job.",
+      "context": "Nvidia's CEO was reported to have had an affair with a woman alleged to be a Chinese spy, raising security concerns over the chipmaker's technology. Trump has defended him, and evidence of Nvidia's advanced chips reaching China has added pressure.",
       "sources": [
         {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGczVmpQQzJWZ0NUNlZxSUxUUm9qVFprdTBwMFZ3S0ZGQWxvSnZHX2Y3S0VYVXJreTFOUUphdHlEQXVfZXVkZzE2cnhDZlNTb1lUTVNEQ3IxUzlZWXFlRl9IRVJYbU43eXlZbTlTQjlsaU9qdTlfV1RwNTNBay12VllJMTJIYkRtNlhFRVNzemxaaEJHeko1MkNRaVBNY2s?oc=5"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0RESWZCNURwWGRtNHhIZTY0OXFScXNJYVk5TUJ2djBDWHVKNXVsZlVmRDZfUmFucEJqTUZBdkF0NkY4Y2JmQUJqZzRfazlhN0dWbnY0WTJCRXJ0X0NQTXAySXE3bGtKNnVWbWJhQ1czWGhJVk1qV1NBM01HMXE2S1J2S2VzTlBmT3VUa2pObFBGMHZzUUtRYkNsNnUzUzc5Ty16OQ?oc=5"
+          "name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5"
         }
       ],
       "images": []
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "An Israeli drone strike on a Médecins Sans Frontières clinic in Gaza City killed two of its guards, bringing MSF's staff death toll in the war to 17; Israel says they were Hamas members, which MSF and colleagues deny.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people, and Israel launched a devastating offensive in Gaza. A US-brokered ceasefire was agreed in October 2025, but Israeli strikes continue almost daily.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdW1RQnZRUXJic0tMdzhnSUhnRE43YWk3SWhDRkQ4OXdWd1IwcHN6eGNELXNnUGtSaXdjclBCV3pEYThHTVNNcFMxTVFOMlpCb3dOVXp1ZVlGOE9nNGZoV3ZQcVgyeU1hZjgxVEJzSE1Hd3lJMGJzMElwejd5NzZuclptaU5SbE95cmY0Q3BsbngyWjFCNFEwcEF2MUR4dG51cFZDQ2VUZFE1YW0tVEhIN0RCbkTSAboBQVVfeXFMT1RFX1hHdGdmWThISG94RHcxSFJnaWJjcjdYcEtVbDVYVVJpV1VOOFZKd3Q0NUVTNTJ6anpuV0JIanMyV0puR2lrUlVfbVNQTFFRLXVBQ0VWQk1BR2x6aTFTTmFsZE9VTHowdm5INGNEMjhuZElIa29hcVZUMFBlZ09JOTdVNFdyMkhnaEVnbWhmV1JrQ2VSdi1XOGFSTGluSmFuNE9Ycm96SE5WT1pta2tfY1A1QmZPS3JB?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=6fdc5ccc3745acb97f81a0a79f31fb74"
+      ]
     }
   ],
   "quiet_ongoing": [
@@ -427,7 +449,7 @@
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 551,
+    "items_read": 491,
     "feeds": 31,
     "feed_problems": [
       "Lrytas: HTTPError: HTTP Error 403: Forbidden"
