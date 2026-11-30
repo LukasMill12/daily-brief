@@ -1,0 +1,448 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:04:11+00:00",
+  "weather": {
+    "min": -5,
+    "max": -2,
+    "precipitation_mm": 0.0,
+    "wind_max_kmh": 16,
+    "code": 3,
+    "rain_from": null,
+    "text": "Vilniuje -5…-2 °C, debesuota."
+  },
+  "fact": {
+    "text": "Xin Xin is the only giant panda living anywhere in Latin America.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Xin_Xin_(giant_panda)"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Spain swings right",
+  "heads_up": [
+    "Kalendorinės žiemos pradžioje laukiama lijundros, šlapdribos ir stipraus vėjo.",
+    "Daliai elektros vartotojų sąskaitos už lapkritį gali būti gerokai didesnės."
+  ],
+  "lithuania": [
+    {
+      "headline": "Kubilius: gyventi skolon ne krizės metu – ne geriausias sprendimas",
+      "summary": "Eurokomisaras Andrius Kubilius perspėja, kad Vyriausybei 2027–2029 m. viršijant 3 proc. BVP deficito ribą, rinkoms suabejojus Lietuvos finansais paskolos gerokai pabrangtų. EK prognozuoja, kad deficitas šiemet sieks 3,5 proc., kitąmet 4,3 proc., o 2028 m. – 5,1 proc. BVP.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "ES taisyklės riboja biudžeto deficitą 3 proc. BVP. Lietuvai sparčiai didinant gynybos išlaidas, EK taiko išlygą, leidžiančią į deficitą neįskaityti iki 1,5 proc. BVP gynybai, tačiau ji baigsis 2028 m. Vyriausybė, ieškodama lėšų, planuoja kelerius metus iš eilės viršyti ribą.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3129084/kriziu-premjeru-vadintas-kubilius-ivertino-vyriausybes-planuojama-gyvenima-skolon"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/04/24/2375182-559663-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Dilema dėl Taivaniečių atstovybės Vilniuje",
+      "summary": "Apie atstovybės ateitį vėl diskutuojama; anot vieno iš kalbintųjų, tam tikri sprendimai jau turbūt priimti.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Taivaniečių atstovybė Vilniuje atidaryta 2021 m. Kinija dėl jos pavadinimo sumažino diplomatinių santykių su Lietuva lygį ir apribojo prekybą. Vėlesnės Vyriausybės svarstė, ar keisti pavadinimą, kad santykiai su Pekinu atšiltų.",
+      "sources": [
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX09LUEtLeDVzTjFmWF9WQnlWREFYSW1IWmczcWVEMUtoV2NlNld0WldoYW1DVHhoNjVfQ2ZnQ1lBb1pBelJUdzM0b3VrZm53Uk4xR3U3amVyRUIwdUF5X0JHeWhIMHZWREZGZl9uZFFuc1IzTVRxWWtsYUlxc3VfOGRzQlhYOWN3aVBkNGREZ1kyamVfZG1QMmRyV1M5RXhLQzk4ZmRrbVY1SjVZUTBSU1FERkFUeFJOQVM4OVVFVWpLcF9TOXo5SHJ0eERSZ1FHVmJwSi1hcmNsTXZ1Q2ZMYm1hU2Y1ZkZxWmZqNA?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Kremliui palanki žiniasklaida kaltina Baltijos šalis padedant Ukrainai",
+      "summary": "Kremliui palankios žiniasklaidos priemonės skelbia, kad Baltijos šalys padeda Ukrainai atakuoti Rusiją.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Rusija plataus masto invaziją į Ukrainą pradėjo 2022 m. vasarį. Baltijos šalys nuo pat pradžių yra tarp aktyviausių Kyjivo rėmėjų, o Maskva jas nuolat vaizduoja kaip priešiškas ir kaltina eskalacija.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOUZxaHZ0ZW0yMnJjNkdXYTU2RXo0RS1uS0F3c2dDYUl0M09qcEVrbVZlRnNzUTlsNFJVS1ZYN2xWSDF3ZExudDdxUzVkbFVGTEZIREhscXJDMzJmZXJRME1BT3pmS3FfdDY2alJGN0tmZ0lEclpUS1dROVNhOWtJbHlZOGlJb3N0WVpUbWZNcUFQaFIyR3h6XzVsTGg1c09lNUMxcFRaYXZ6Wkx6YW4xS0ZuZUZOMk82aFpaOEpPbXN3YkdPVlpCRXNoSGQ?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "world": [
+    {
+      "headline": "Spain's right wins majority, ending Sánchez era",
+      "summary": "The conservative PP won 132 seats and far-right Vox 52, a combined 184 – well past the 176 needed – as Pedro Sánchez's Socialists fell to 116 on a record 78% turnout. Sánchez conceded, and PP leader Alberto Núñez Feijóo now needs a deal with Vox to govern.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets, top of BBC and Google News",
+      "context": "Sánchez's Socialists have led fragile minority governments since 2018. In October the PP, Vox and Catalan party Junts voted down his housing-crisis bill, and he called a snap election. A PP-Vox government would put the far right in national power for the first time since Franco's dictatorship ended in 1975.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/f8e5f376ba2de951c645c78dbd9b006f646982a1/55_0_4988_3991/master/4988.jpg?width=700&quality=85&auto=format&fit=max&s=5eaab6311a51e655a063a7b3d0346dc5",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "headline": "Duterte's ICC trial opens in The Hague",
+      "summary": "Rodrigo Duterte, 81, becomes the first Asian leader tried at the International Criminal Court, charged with crimes against humanity over a 'war on drugs' that police say killed over 6,000 people. Prosecutors plan to call around 100 witnesses.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Duterte was elected president of the Philippines in 2016 promising to be tough on crime and openly encouraged killings of drug suspects. After leaving office in 2022 he was arrested in Manila in 2025 and flown to The Hague; he skipped pre-trial hearings in February, saying he was old and frail.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlp1VXM2NE9BZDJIZ0lxMUI4QnB1U2c3elJ1R2thNGZSYnhPazJ5YTA5anR4aHBPYU1zWkxFUG04MnI2OW9XZFR5U1g4LTUwVUl3bEhzOHpGQjRFdWZwWVdZS3JFNnN1dGIyQnBMVkJwTHk5SDJ4THpZT3NTMk5UTXdvaTZUbU03OVY5eHdfUmlqV3NvRFNIX2YwVFFaM2VqelFRWnJ0b3ZMZkc4TTlaYzRZOVFxVnBTSGZ6akhPV0k?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/d876e405d879c692e26f165e93db79428b084124/691_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=e58bc0bee489136e3c689c1e6837d8a7"
+      ]
+    },
+    {
+      "headline": "Kim Jong Un heads to China for state visit",
+      "summary": "Kim leaves by train on Monday for his first official state visit to China at Xi Jinping's invitation and returns on Thursday, weeks before Xi meets Donald Trump at the G20 in Florida. Seoul's spy agency says the two will coordinate messages toward the US.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "China is North Korea's main ally and trading partner; Xi visited Pyongyang in June. Trump met Kim three times in 2018–19, but talks broke down in Hanoi in 2019 over disarmament, and North Korea has since expanded its nuclear arsenal.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/pietu-korejos-ziniasklaida-siaures-korejos-lyderis-kim-jong-unas-pirmadieni-isvyks-i-kinija-57-2817252?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=700&quality=85&auto=format&fit=max&s=44c4b8d4b7e69df8ab455677da74d0c8",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+      ]
+    },
+    {
+      "headline": "Israel unity talks collapse; Eisenkot goes it alone",
+      "summary": "Gadi Eisenkot ended talks with Benjamin Netanyahu after one meeting, rejecting his offer of a rotating premiership, and will try to form a government from his own bloc before the 6 December deadline.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Israel held an election on 27 October in which Netanyahu's bloc won 53 of 120 Knesset seats and Eisenkot's four-party bloc 48, with Arab-led lists taking a record 19. President Herzog tasked Eisenkot with forming a coalition, and on Saturday Netanyahu offered to let him serve as prime minister first.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjBHUnhRZzNHSU5IMmcxMWpmMktGU3lhSXVpLVhNRDdYc21mS2VlUjdRU1JhTmdMYk1EMEZqNTBZV2ExOVJqYXM1YzdPWTBkLUk1LTBvVFRUMTRsT0gyRzltNmFOcFJCR2MyYkVyQzNYeHBOeDZEZ0haenNnWnBoSDJLaFljZkZ1OGo1cTZzYVVuWmxXX3RfRmhIb2I1VEFfQndOZW12RzhTUjlldHNDS080Wlo?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "New Hunger Games film rules Thanksgiving box office",
+      "summary": "'Sunrise on the Reaping' took $83.5M over the five-day US holiday weekend, lifting it to $231.6M at home and $419.1M worldwide, already more than 'The Ballad of Songbirds and Snakes' made in its entire run.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "It is the sixth Hunger Games film, a prequel about young Haymitch Abernathy, played by Joseph Zada.",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSWY3dlcxOHBQalk1LVNIalBuWHNqWWpsVlREODA2bkJMUWt0M21WYjVZSy1wWTNrdkUxZnExYkUxWmx2QU1sb0tpSkhCdXNvTXRZRUp2TDVqQ2U5WERjTTlCR2NtRnlZaVp5SHRJYW9md2ZNcnVqeTYweURjUVYzbXoycnJ0cUpwYnpIdmpBdGNxajRJWHlXQ0NIaVItT25LMnV0N3I1ZXh5Z0pXVjJMZTJxVlNkeFUzcmFTUksyc3ozNWxvUVRRVU11WWx4cFRpUXc?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnVtVEZnUHhMWGp0bG14dlhOVTR1Q0JtSEJDcVhramJqc3EwTTc1YkFtVlhSSlNsc2ZkREtaNEU3SEptdktGZ1l1U0k2cElhLVRPUDVoOFZOanV3V21QQjBaUU1nd3V1dy1oVEZleFllWjFpQ0ZTNG5DMGIzYTItRk1KdGZIMmJQc04yMG55NDFadU03X2VtWklRYzNvVVdIWW9EVA?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Italy win fourth straight Davis Cup",
+      "summary": "Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers in the deciding doubles to beat Spain in the final, after Musetti had won a thrilling singles against Rafael Jódar.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Big result, BBC and Reuters",
+      "context": "",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/tennis/videos/cxyvd83gr2lpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlCTkxDRnMtVlNjRURlNkgzN2NmUU1oUDBKb2t6RkczTDZIbWxjZWhONHhQaGhqYWs2c0xpbkRFbWNvVDZzVXZnQkNxUnVIOElSWHN0MDhrZFBPNC1iVFJvdjBUSEpJN2xhbWI3TUdSSlRILWhtUzREcE1LaDZlR0paLW5leUdldHZENGZwSGt4ZkM4U29tazg2RjNZV18xTV96NWlB?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2855/live/24fa2940-ec4c-11f1-99b6-a35a62fa4264.jpg"
+      ]
+    },
+    {
+      "headline": "France snatch Nations Championship with last-gasp try",
+      "summary": "France led 20-3 at half-time and trailed South Africa 34-33 late on, but Theo Attissogbe's try in the 85th minute at Twickenham won the inaugural Nations Championship – France's first global trophy.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Hailed as an all-time classic",
+      "context": "The Nations Championship is a new tournament for the world's top teams; the next edition is in 2028.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9497/live/1d503a00-ec28-11f1-8a8c-2ba7b93aad4a.jpg"
+      ]
+    },
+    {
+      "headline": "RuneScape hacked, players told to change passwords",
+      "summary": "Jagex confirmed hackers accessed millions of players' email addresses and possibly hashed passwords and authenticator data, taking both RuneScape games offline on Saturday; payment details were not exposed, and players should change their passwords.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Jagex is the British studio behind RuneScape, a long-running online role-playing game.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+        }
+      ],
+      "images": [
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&strip=all&crop=0,0,100,100"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "MMA BUSHIDO kovos",
+      "when": "Gruodžio 5 d., 19:00",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "Sarkozy appeal ruling in Libya funding case",
+      "when": "Today",
+      "where": "Paris",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2N0QXhNR210dGEwUmJORE5yUkNLanRfczMwZ0ZCVWQyM0h3Ty1WYTZQZ2VlSU9oTFN4ODE4SnpQNUFsZnZJVWdidjJCWFRPaUlzZU9KRVBXa2NMVm1XTjdiRkpQWXdBaDJtZWJNWnFzcGJlYjU5VFpkWlZFQkgtN2NBUlhCMTJJY3ZfekpFMEJDWmtqZDdEVnhoMzYwNlNJSEdnLXJmUjlLQk1t?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Senate Democrats choose leader: Van Hollen vs Schumer",
+      "when": "Tuesday",
+      "where": "Washington",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "US Central Command said it destroyed an Iranian vessel before it could lay mines in the Strait of Hormuz, Iran's Revolutionary Guards said three more tankers hit mines there, and SpaceX called a report that Iran used Starlink against US forces 'patently false'.",
+      "context": "The US and Iran have been hostile since the 1979 revolution, mainly over Iran's nuclear programme and regional proxies. Tensions turned into open fighting, with the US imposing a naval blockade on Iranian ports and Iran attacking shipping around the Strait of Hormuz.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-smoge-hormuzo-sasiauryje-jurines-minas-dejusiam-irano-laivui-57-2817294?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTA5OTMxMzYmZGF0ZT0yMDI2JTJGMTElMkYzMCw3MjM2NTkxMTU=/us-central-command-via-reuters-6b0d17f359768.jpg"
+      ]
+    },
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Russia struck two districts of Zaporizhzhia on Monday morning, wounding six including two boys, after a Sunday drone attack injured a child near Lviv; Moscow said it downed over 1,000 drones and the Kremlin said Europe is hindering peace.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Front lines have shifted slowly since, with both sides striking each other's energy infrastructure, while the US has pushed for a negotiated settlement.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ataka-zaporizios-rajonuose-sugriauti-gyvenamieji-namai-57-2817298?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDEyODcwMTIsb3JpZ2luYWwsLGlkPTEwOTkzMTEwJmRhdGU9MjAyNiUyRjExJTJGMzAsNzYzMjczMDA2/screenshot-2026-11-30-at-062944-6b0cfbbe6ba06.jpg"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "The Houthis said they attacked Jeddah port and Saudi gas facilities, while the Saudi-led coalition struck the Yemeni port of Ras Isa and said it intercepted three cruise missiles; Pakistan said it will send troops to Saudi Arabia.",
+      "context": "Saudi Arabia led a military campaign against Yemen's Iran-aligned Houthis from 2015 until a truce in 2022. Fighting has flared again alongside the US-Iran war, with Houthi missiles and drones hitting Saudi energy sites.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+      ]
+    },
+    {
+      "id": "nvidia-ceo-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Jensen Huang faces a closed-door grilling by three House committees on Tuesday and a public Senate Banking Committee hearing on Thursday, while the White House downplayed the security risk.",
+      "context": "Nvidia's CEO was reported to have had an affair with a woman alleged to be a Chinese spy, raising security concerns over the chipmaker's technology. Trump has defended him, and evidence of Nvidia's advanced chips reaching China has added pressure.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
+      ]
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "Israel's cabinet approved an initial pilot of the US-backed International Stabilization Force entering Gaza with the mission of disarming Hamas; only Itamar Ben-Gvir voted against.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people, and Israel launched a devastating offensive in Gaza. A US-brokered ceasefire was agreed in October 2025, but Israeli strikes continue almost daily.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "Cyber-attacks on European refrigeration systems",
+    "Protests across France and Europe",
+    "Israeli operation in the West Bank",
+    "Sudan civil war",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 470,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Google News Tech: HTTPError: HTTP Error 503: Service Unavailable"
+    ]
+  }
+}
