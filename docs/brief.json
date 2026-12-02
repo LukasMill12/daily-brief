@@ -1,296 +1,297 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:03:53+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:04:18+00:00",
   "weather": {
-    "min": -6,
-    "max": -2,
+    "min": -3,
+    "max": 0,
     "precipitation_mm": 0.0,
-    "wind_max_kmh": 14,
+    "wind_max_kmh": 11,
     "code": 3,
     "rain_from": null,
-    "text": "Vilniuje -6…-2 °C, debesuota."
+    "text": "Vilniuje -3…0 °C, debesuota."
   },
   "fact": {
-    "text": "An octopus has three hearts and blue blood: two hearts pump blood through the gills, and the third pumps it around the rest of the body.",
-    "sources": []
+    "text": "A species of beetle is named after Hiromu Arakawa, the Japanese manga artist who created Fullmetal Alchemist.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Caccothryptus_arakawae"
+      }
+    ]
   },
   "lead_section": "world",
-  "widget_headline": "Estonia shuts border",
+  "widget_headline": "Buffett dies at 96",
   "heads_up": [
-    "Artimiausiomis dienomis atšils, bet sinoptikai perspėja apie pavojingą lijundrą keliuose.",
-    "Gruodį policija rengs daug vairuotojų patikrinimų – paskelbtas reidų sąrašas."
+    "Gruodį keičiasi pensijų mokėjimo tvarka – dalis pensininkų gaus daugiau pinigų.",
+    "Sinoptikai įspėja apie lijundrą: kai kuriose apskrityse keliai gali tapti slidūs."
   ],
   "lithuania": [
     {
-      "headline": "Pedagogai renkasi prie Seimo, streiko derybos įstrigo",
-      "summary": "Daugiau nei dvi savaites streikuojanti Lietuvos švietimo darbuotojų profesinė sąjunga antradienį rengia mitingą prie Seimo: ji reikalauja bent 10 proc. didesnių algų koeficientų, o Vyriausybė siūlo kitąmet algas didinti 7,56 proc. (92–152 eurais į rankas). Pasak profsąjungos, streikuoja apie 1,5 tūkst. mokytojų iš 150 mokyklų.",
+      "headline": "Pirmas nuo 2020 m. ministerijų lygio susitikimas su Baltarusija",
+      "summary": "Lapkritį URM politikos direktorius Darius Skusevičius slapta susitiko su Baltarusijos užsienio reikalų viceministru Igoriu Sekreta; prezidento patarėja Asta Skaisgirytė sako, kad aptarta nelegali migracija, balionai ir dronai pasienyje, o URM tvirtina, kad trąšų tranzitas ir ES sankcijos nesvarstyti.",
       "category": "general",
       "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "Neterminuotą streiką profsąjunga paskelbė lapkričio viduryje, kai nepavyko susitarti dėl atlyginimų 2027 m. biudžete. Nacionaliniame švietimo susitarime numatyta, kad vidutinė mokytojo alga turi artėti prie 130 proc. šalies vidurkio. Valdžia siūlo iki kitų metų rugsėjo peržiūrėti apmokėjimo sistemą, bet sako, kad daugiau lėšų dabar nėra.",
-      "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/susitarimo-su-ministerija-del-atlyginimu-nerandantys-pedagogai-rengia-mitinga-prie-seimo-56-2818134?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFpNNjhqSEI2aFo5YmF1WHNvUHhhSW9qNGo4LTA3Y0VGb3I4ekZHTjIxX1lxYzRZdFltUldMMUhBbmplWlFheklLdFJrbDJiRnFtQVZCMk10VTBieWQ1VUpySUVtd2IzdmpiZ3JwUjFzMEdPcU9aSTJabkplbjZGQ0lmejI4bXF4RzdaTlVaRzhPd2pFbHlHYUdYS1BvVmd6ZWNvLWY4S0NBZ1lGaUgzY0x1U1pZWnUzMTJ1eEowQW1Vd2hNdVVnZXpuTnFRLUE?oc=5"
-        }
-      ],
-      "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDEwNzE2MjAsb3JpZ2luYWwsLGlkPTEwOTY1NDQ0JmRhdGU9MjAyNiUyRjExJTJGMTYsMTkwMDU2OTI5OQ==/20261116ppel7962-6afa9e4381da6.jpg"
-      ]
-    },
-    {
-      "headline": "LRT tyrimas: per „Revolut“ plaukė nešvarūs pinigai",
-      "summary": "LRT ir Vokietijos „Stern“ gauti vidiniai „Revolut“ dokumentai rodo, kad per banką plaukė narkotikų pinigai, terorizmo finansavimas ir pelnas iš prostitucijos. Banko pačios atliktas patikrinimas Lietuvos padaliniui 2025 m. pinigų plovimo prevencijai skyrė vos 43 balus iš 100.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "„Revolut“ įkurtas JK 2015 m., bet nuo 2018 m. veikia su Lietuvos licencijomis, todėl daug klientų Europoje turi lietuviškas sąskaitas; bankas turi beveik 60 mln. klientų.",
+      "context": "Santykiai su Minsku nutrūko po 2020 m. suklastotų prezidento rinkimų Baltarusijoje, kai Lukašenka žiauriai numalšino protestus, o ES įvedė sankcijas. 2021 m. režimas atvėrė nelegalios migracijos koridorių į Lietuvą, o 2022 m. parėmė Rusijos invaziją į Ukrainą. Šiemet izoliaciją pralaužė D. Trumpo administracija: ji panaikino sankcijas baltarusiškoms trąšoms ir ragino Vilnių atnaujinti kontaktus.",
       "sources": [
         {
           "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3130239/dirty-money-finds-its-way-through-revolut-lrt-investigation"
-        },
-        {
-          "name": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkRtWlZkUWJuNHdIXzBIS2JzcEpmNXdQVlh1SzZJenFNSkFGNGZkbm9vVTBwQ3l3d0RfUWpSM0hKZUJvS05UX21KUDVNQmtJWnJFcE9SVVZFU2dMMnI0T3RjMHkwZk4yUHM4dkk2eGtsUkxJRjFYaXNiZWxaVHlMczhqNkFpaEV1RlduWDV1ckNua3h5RDRnYUdFaEdiVVlfTU9rbmNPcmNNYWRyb3NCamR6TTlUV3A3RURZYkgtbHhUSkZFcGE1WUk0ZXRZVmdPblJ3RXhKUnNIUQ?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/11/27/2550871-849632-1287x836.png"
-      ]
-    },
-    {
-      "headline": "Medikai protestuoja prieš baudas už žalą PSDF biudžetui",
-      "summary": "Medikų organizacijos antradienį Nepriklausomybės aikštėje rengia akciją „Baudos negydo“ prieš Seime svarstomas Sveikatos draudimo įstatymo pataisas dėl žalos PSDF biudžetui. Naujame projekte baudos numatytos jau ne atskiriems medikams, o gydymo įstaigoms.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 4,
-      "why": "Apie tai rašė 4 portalai",
-      "context": "Vyriausybė pritarė projektams, griežtinantiems atsakomybę už žalą Privalomojo sveikatos draudimo fondui; medikai juos vadina „baudų įstatymu“ ir sako, kad jie bus baudžiami net už netyčines klaidas.",
-      "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/prie-seimo-vyks-mediku-protesto-akcija-del-parlamente-svarstomu-pataisu-uz-zala-psdf-biudzetui-56-2818136?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.lrt.lt/en/news-in-english/19/3131078/lithuania-holds-first-bilateral-meeting-with-belarus-official-since-2020"
         },
         {
           "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUUpSdUdSOEQwNUM1Y1dsNkRPMnBER2R1N0UyQVY3djNPaVpNMmR2cEY4WnJKWWh3NlBITHFaZDNxVHhNWjJzX1NtUUdLdzlXOUhuUlBSQ0dCTDQ5azd4TE5GdmRHOHkwZEQxNFhzaDFtWHNwYjBMRzAtdGRhRXJBaHJneVlxWGhvVzVmVzk3NUZaTlVQdzlVSHJNWHRwLWlQLWZHVVFfTm1kSklQbUdlWXJuWUNkVllzalNPVHdnODlQRDg0?oc=5"
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3130461/ziniasklaida-lapkriti-ivyko-lietuvos-ir-baltarusijos-diplomatu-susitikimas"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUjQ3dXZLMVpXY05IdW5zQkJDbmIwTHBvWUR3U1VXUUlNMHBVUkF2NGd5eXo5X1ZzRGp5a1JYNEhrLWE4bHNvMHl0cElSNjNGZ28tczU2MjRCNXl4czg2OGZZbkpjSl9SV3FjUC1aeXN3emZSRmpNdnZqQlE3VVlDVThUZXpoYlBUeElMREx4TXRvcmxEOEN1aVRhd0FwMU5oN2Zic0x3YWxmSTFWNE54MHRSTF95Q1VOa0t4SmZ3S25SeGdzQWU1RnNpcE9iSmdqVngtV3A0VDNsb2k2cGhETFNEbUk?oc=5"
         }
       ],
       "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsMTQzN3g0MTgsNjI1MzQ1LG9yaWdpbmFsLCxpZD0xOTA1NTIxJmRhdGU9MjAxNiUyRjAyJTJGMjYsMzI1NDg3Nzk3Mw==/dsc_8269-56d0264f56a89.jpg"
+        "https://www.lrt.lt/img/2025/01/14/1966000-603667-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Biudžeto deficitas auga iki 3,9 proc., galutinis balsavimas – gruodžio 22 d.",
+      "summary": "Vyriausybės prašymu galutinis balsavimas dėl 2027 m. biudžeto nukeltas nuo gruodžio 8 į 22 d., nes kartu norima priimti kelis mokesčių įstatymus pajamoms didinti; patobulintame projekte deficitas siekia 3,9 proc. BVP.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Apie tai rašė 6 portalai",
+      "context": "Lietuva pastaraisiais metais smarkiai didina gynybos išlaidas, todėl auga valstybės skola ir deficitas. Vyriausybė siekia naujų mokesčių ir ministerijų taupymo, tačiau buvusi premjerė Ingrida Šimonytė abejoja, ar ministerijos sugebės sutaupyti 10 proc. lėšų.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3131225/lithuania-postpones-final-2027-budget-vote"
+        },
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjBQUXF1VUVKMVFXLUczY1lWTGVPeHlnQ2N2Q0stcDZ6ZmFwSDlsNGlYVTVyWFdKa3RrSmYyblRxVjF6dVZzcnRMaUFFczAxTG9wNjU0RVk4ZlowN0wzU3ZVQl9zVXJmeUpFNDJ3WnpZS3puaFMyQlNaWng3dGw4R3dVY2NtRnZXMmpJUzdycXR4U1NUS2dCREdZdTlxZGtxS3BXb0R3U0VTamdJbGIwTHJrNl9wOUxMc040NXJIbHh0UHdKM1E?oc=5"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczFSdUN5Szl5WVlmaXNLV2N4cWZRUFNULVVpUS1Fd3NzRjVOX29xdkxteGdQM0ZKWi1YWTJVckZQcWw5Nm1TOGFrOTFDWEM2d3N2eXZ3WXZvelNmWVdHVElHUFVZbU0ydjRFOFAwVGQyci04Y1NHOGk4RzZzOXNfTlMwSFpPaTlrR2ZjZjhpcVVjTlY5WGZWT3lUeE9lRmZvNWdGdGw1S1BCaU5Ia3BpQ2R5X2x6c05MRVJTRXl3?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/10/25/2520619-661153-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Tyrimas: „Kilo“ reklamose – netikri gydytojai ir išgalvoti atsiliepimai",
+      "summary": "Septynių šalių žurnalistai išanalizavo per 30 tūkst. „Kilo“ produktų reklamų „Facebook“ ir „Instagram“ tinkluose, kurias ES pamatė daugiau nei 400 mln. kartų; beveik pusėje jų buvo netikri gydytojai ar nepagrįsti teiginiai apie sveikatą. „Kilo“ sustabdė penkių produktų pardavimą naujiems klientams, o didžiausias akcininkas Tadas Burgaila neigia, kad apgaulė buvo verslo modelio dalis.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 3,
+      "why": "Apie tai rašė 3 portalai",
+      "context": "„Kilo“ (anksčiau „Kilo Health“) – viena didžiausių Lietuvos technologijų įmonių grupių, kurianti sveikatingumo programėles ir produktus.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3131181/lithuania-s-kilo-health-product-giant-misled-users-with-fake-claims-investigation"
+        },
+        {
+          "name": "LRT Sport",
+          "url": "https://www.lrt.lt/naujienos/sportas/10/3131472/tapinas-apie-kilo-grupes-skandala-zalgirio-biudzete-ju-pinigu-nera"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZy1BNWxEenhwU3hlVmdJUnFOZ0lINm5zQTlaRzlSZGkzZnhNRFNacHpVUUlmNWZKUzYxdm4xdVBZSEFabjFHT2F4c3pUajdid1R0VG04N0M0SmxwaUFMNlpMT1BBMUxSNThITTRfOFVtNmtnc0V2Q1hzVkgxSjY3X0VpN2NJQlgzUURhWHh6UE1Nb0JBaVBRclFRZUFHQ3F2TFlzQjhmMVppUQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/20/2544606-479537-1287x836.jpg"
       ]
     }
   ],
   "world": [
     {
-      "headline": "Estonia closes its border with Russia",
-      "summary": "Estonia closed all five road and pedestrian crossings with Russia for at least six months, citing a GRU-organised arson attempt on a defence company near Tallinn; it says they will reopen only if Russia ends its war in Ukraine. Moscow promised political and diplomatic retaliation.",
+      "headline": "Warren Buffett dies aged 96",
+      "summary": "The 'Oracle of Omaha', who over six decades turned Berkshire Hathaway from a struggling textile maker into a half-trillion-dollar holding company, died peacefully, the company said. He was worth about $160bn and still lived in the Omaha house he bought in 1958 for $31,500.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Buffett, the world's most famous investor, pledged to give away most of his fortune and stepped down as Berkshire's chief executive earlier this year.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/mire-legendinis-investuotojas-warrenas-buffettas-57-2819066?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg"
+      ]
+    },
+    {
+      "headline": "Sir Michael Caine dies aged 93",
+      "summary": "The two-time Oscar winner, star of Zulu, Alfie, The Italian Job, Get Carter and Christopher Nolan's Batman films, died peacefully at home surrounded by his family. The Royal Family, Prince William and Nolan led the tributes.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Caine made more than 100 films over a 70-year career and won Oscars for Hannah and Her Sisters and The Cider House Rules.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/tributes-flow-for-michael-caine-dead-at-93?traffic_source=rss"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-tributes-reactions-1236765993/"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d5a/live/1aa32a90-ee19-11f1-99b6-a35a62fa4264.jpg"
+      ]
+    },
+    {
+      "headline": "Kim Jong Un pledges 'most special' ties with China",
+      "summary": "On the first state visit to China by a North Korean leader since 1982, Kim told Xi Jinping that ties with Beijing are Pyongyang's 'primary strategic task'; Xi pledged closer economic ties and cross-border infrastructure.",
       "category": "general",
       "highlight": false,
       "coverage": 7,
       "why": "Covered by 7 outlets",
-      "context": "After Russia's full-scale invasion of Ukraine in February 2022, Estonia stopped issuing tourist visas to Russians and later barred most Schengen visa holders. In 2023 it put anti-tank obstacles on the border, and Russia shut the Ivangorod vehicle checkpoint in 2024. The closure was announced on 15 November after the 14 November arson attempt in Viimsi, for which eight Latvian residents were detained.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3130025/didejant-itampai-estija-uzdaro-siena-su-rusija"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
-      ]
-    },
-    {
-      "headline": "Sarkozy loses appeal, five-year sentence upheld",
-      "summary": "A Paris appeals court upheld Nicolas Sarkozy's conviction for criminal conspiracy over a scheme to obtain Libyan money for his 2007 campaign, and his five-year prison sentence. His lawyers say he will appeal to France's highest court.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Prosecutors say the scheme began in 2005, when Sarkozy was interior minister, with Gaddafi's regime promised favours in return for campaign cash. In 2025 a Paris court sentenced him to five years, making him the first modern French ex-president given real prison time; he spent 20 days in jail before release pending appeal. He denies wrongdoing.",
+      "context": "China is North Korea's main backer, accounting for 98% of its recorded trade, but Pyongyang has drawn closer to Russia and sent troops to fight in Ukraine.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3130039/sarkozy-del-itariamo-sandorio-su-gaddafi-gresia-nauja-kalejimo-bausme"
-        },
-        {
-          "name": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXp1U3BWVmhWRDA2V19EMHV6eUZzd0IxR21EdURBX1NZM2RvVk9XNk5MRjZUaWRnanF4akFyMEplN1hlaVNPTHlHUHFjLXg5OG5ZXzlXUzRweXBydzN3UFNtVDFyTk1WRmh5aWpwQWtHOElnd01hT3ZPM0xaUjJYR0RnZ2NvdmFFSE9Vcmkxc3FrbkhibDcwdA?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/11/30/2552482-455155-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "US warns companies about doing business in China",
-      "summary": "The State Department, Homeland Security and the US Trade Representative warned that six Chinese decrees since April put US firms at risk of asset seizures, prosecution and exit bans, calling it a significant deterioration in China's investment climate. It comes two weeks before Trump hosts Xi in Miami.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "US-China trade tensions date back to Trump's first term and his tariffs; the warning also follows the Nvidia scandal over chips allegedly diverted to China.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRkwwX3BmMGlNcFNLSjVQWGQ3LThnSkJXendTRFZTR2tfcTFpX2gtRXFwTmhNNG1meDFocmhkT01aQkY5WlRCWWdab1dseFFtSUVHUEo3U1hHajQ?oc=5"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132020/kim-jong-unas-santykiai-su-kinija-pirmasis-strateginis-uzdavinys"
         }
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=700&quality=85&auto=format&fit=max&s=8f99b9d9237d15ee3966786ee8d4951c"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
       ]
     },
     {
-      "headline": "Sweden's Kristersson returns as prime minister",
-      "summary": "Ulf Kristersson won a third-round parliamentary vote to lead a four-party right-leaning minority government after the Centre Party switched sides; it will likely need the far-right Sweden Democrats' support.",
+      "headline": "US House votes 419–4 to force release of more Epstein files",
+      "summary": "The bill would let victims, state attorneys general and members of Congress sue the Justice Department to get unredacted Epstein records; it now goes to the Republican-controlled Senate, where its fate is unclear.",
       "category": "general",
       "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Kristersson became prime minister in 2022. His right-wing bloc lost its majority in September's election and he resigned, but Social Democrat Magdalena Andersson failed to form a coalition because the Centre refused to govern with the Left. A failed fourth vote would have forced a new election.",
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "A 2025 law ordered the government to publish all its Epstein files, but critics say the release came late, leaked victims' details and withheld up to three million documents.",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss"
         },
         {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcjg2T0NPV1ZqYmt2QUU3TElpMDBOT1JpVGpBUEtFUEhqek0zVzdmT3Nkc3JKdjRudTV6ejh5LVVlMm9Fdm9jTEx5cktKUW1rZlRsQkx1ekRWUnVkbFdybTZDYmVtQjYzUXJSekNZZ1VoZTRsMHFZREhfRXljcGhjZEVQY0FyX1dqNzRWNQ?oc=5"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132011/jav-atstovu-rumai-prieme-istatymo-projekta-del-epsteino-bylu-paviesinimo"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1oxOW1qcE14WjZVWi1ONjN2ak9Ldk0yNXpvYlR1S08wYVZ1b0RwaE1DUVpkUnl4Z1FhWDd4clJkaFI3aHY4VTdLdFFLRWZlcG5wUXh3TnFwYUNnT1RSZTFiRFAzYzVOWTFFTGotTlR3eERremxDQXpJVGVnRnl0U0p5YTZqTHlkbmVxa0U1MjdQd2hwV2pSbGVvaS1RNVlQY3ZGb0hnMmNlRV9TR0J0aGxMRlNpbE9fbGxYeVJmYlhRVkUycWk5SQ?oc=5"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-atstovu-rumai-pritare-istatymo-projektui-del-jeffrey-epsteino-bylu-viesinimo-57-2819084?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/d9ef8c805bb1eb504e5cea05452f2a3c96945c07/2107_227_2862_2290/master/2862.jpg?width=700&quality=85&auto=format&fit=max&s=35166230789f4ffd90f94604afffa297"
+        "https://www.lrt.lt/img/2026/12/02/2554317-677689-1287x836.jpg"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Anthropic finds crack in post-quantum encryption",
-      "summary": "Anthropic published research showing an algorithm that could in theory break the post-quantum encryption standards ML-KEM and ML-DSA, but says it poses no practical threat; experts say it would need a galaxy-sized computer. It ended a weekend of rumours that AI had cracked RSA-2048.",
+      "headline": "Meta's $299 Muse Charm AI gadget goes on sale",
+      "summary": "The stopwatch-sized, Tamagotchi-like device lets you talk to Meta's Muse assistant, which has over 10 million monthly users; it beats OpenAI's own AI gadget to market.",
       "category": "ai",
       "highlight": true,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Post-quantum standards, finalised by NIST in 2024, are meant to resist future quantum computers.",
+      "coverage": 5,
+      "why": "Top tech story, 5 outlets",
+      "context": "",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5"
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW8yc2NFZmxyYXpmZGkxVTlCcFZCQXdtSXo5OTZjWWNfUTNFVTNQdFhudHVUdnFnSmZLUzRIeTB1UHFMNDYxSk9oWGJKVnR5Y1ZmbUdlYmpEY1ktcDFJQUtkSVFVREF2ZTIzVEd2czVSUi1ZcU12T3BpaUhtSl8tTmxnbF9RZ3UtT2ItYTROUThkcWVpZnZQX1FQZXItYzROLXlNaWhRSWprV25oQmFfdzE2OTVTSzBF?oc=5"
         }
       ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
+      "images": []
     },
     {
-      "headline": "Star Wars: Starfighter teaser arrives",
-      "summary": "The first teaser for Star Wars: Starfighter shows Ryan Gosling as Kade Auberon, a rogue with a price on his head who must protect a young boy. Directed by Shawn Levy, it opens on 29 May 2027, 50 years after the original film.",
-      "category": "film",
+      "headline": "'Slopaganda' is Oxford's word of the year",
+      "summary": "Oxford picked the word to reflect growing concern about the flood of AI-generated content online.",
+      "category": "culture",
       "highlight": true,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "It is a standalone story set five or six years after The Rise of Skywalker.",
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/"
-        },
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3lYMW5pV1Q5WGFUY3EtRk5OR05zakdOeXl4QVl2TUUtSEhqbkpSVldvOUJ4SE92NEhPZUh0MldHb1BPRVNHOHU5VEtVelBPOHYyUmNtSG05cUxkM3plRlBRcVYwSmIxVDlRZGgzSF83UUYwVjNQVi1GR1l0YkhlYmJjclJJSnBVSmxSRFpieXZWWUtLSlBkR3o4UzVVWUdtVW9IeEctRUNRejlhVTdpX1A0N3A4dmYxY3c?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Pantone names Aqua Splash its 2027 colour of the year",
+      "summary": "The blue-green blend is meant as an antidote to screen-based culture and AI.",
+      "category": "design",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Design pick of the day",
+      "context": "",
+      "sources": [
         {
-          "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/ryan-gosling-grabs-crotch-star-wars-starfighter-1236765080/"
-        },
-        {
-          "name": "StarWars.com",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYNU43NnNwVmlLSVBtdDdKNThOT2VNNVNlcnlIMkI1R2haN2JLRjhvTTJKUEx0bzhhZUZFci1reGNFWGtDdkp2OU1Bb2VMNDlRUzl3dEFTYkJkQVYxRVEtRE8yVGlTcGJ0NHZj?oc=5"
+          "name": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/"
         }
       ],
       "images": [
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg"
+        "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq-1024x1024.jpg"
       ]
     },
     {
-      "headline": "Valve cancels Steam Next Fest over AI slop",
-      "summary": "Valve cancelled February's Steam Next Fest because its review process can't keep up with a flood of new games, many made with AI; Steam releases jumped from about 2,000 in October 2025 to 3,765 in October 2026. The June edition will go ahead.",
+      "headline": "Dawn of War 4 sets a series record before launch",
+      "summary": "Early-access players pushed it to 42,992 concurrent players on Steam, beating Dawn of War 3's 25,676; the full release is on 3 December.",
       "category": "gaming",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
-      "context": "Next Fest is Steam's regular festival of free demos of upcoming games.",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        }
-      ],
-      "images": [
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
-      ]
-    },
-    {
-      "headline": "GTA 6 soundtrack tops the Billboard 200",
-      "summary": "GTA 6: The Album debuted at number one on the Billboard 200 with 165,000 units in its first week, the first video game soundtrack ever to even reach the top 20.",
-      "category": "gaming",
-      "highlight": true,
-      "coverage": 2,
-      "why": "Covered by 2 outlets",
-      "context": "GTA 6 came out on 19 November and made $3.79 billion on its first day.",
+      "context": "It is the first Dawn of War made by King Art Games, the studio behind Iron Harvest.",
       "sources": [
         {
           "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard"
+          "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest"
         },
         {
-          "name": "VGC",
-          "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/"
+          "name": "Eurogamer.net",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVhMTG9fSThCeThJM0RqWE12NlhUYWhrTzJCczE5UWo0elJ4d0ZQVktjakJYNi15ZE9vdGZiLUdrVGduUzdNd0pUM25qWDhOSUhoTEc1MERCQkoxX1NJT201WEpOSUJaaXhEUEc1UDNXNE1MbGcyZkl5SXM0eTQ4NU5R?oc=5"
         }
       ],
       "images": [
-        "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=690&quality=85&format=jpg&auto=webp"
       ]
     }
   ],
   "events": [
     {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "title": "Išankstinė premjera: „Kopa. Trečia dalis“",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -302,9 +303,9 @@
       ]
     },
     {
-      "title": "MMA BUSHIDO",
-      "when": "Gruodžio 5 d., 20:00",
-      "where": "Arena Vilnius",
+      "title": "Koncertas „Daddy Was a Milkman“",
+      "when": "Gruodžio 8 d., 19:00",
+      "where": "LVSO koncertų salė",
       "scope": "vilnius",
       "sources": [
         {
@@ -314,73 +315,102 @@
       ]
     },
     {
-      "title": "Kim Jong Un holds talks with Xi Jinping in Beijing",
-      "when": "This week, until Thursday",
-      "where": "Beijing, China",
+      "title": "NATO foreign ministers meet in Brussels",
+      "when": "Today, 2 December",
+      "where": "Brussels",
       "scope": "global",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/kestutis-budrys-briuselyje-su-nato-ministrais-aptars-rusijos-gresme-parama-ukrainai-56-2819078?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         },
         {
           "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3130020/ziniasklaida-siaures-korejos-lyderis-kim-jong-unas-pirmadieni-isvyks-i-kinija"
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3131425/dar-karta-parodyti-putinui-kad-esame-galingesni-nato-susitikimo-dienotvarke"
         },
         {
-          "name": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT25hMmQtVDBDdW10cUtRbkNweTR6OHlKdGFvUGtNSU1zWlFKcENEa1Q4aXJxWktad3FER3pqTWgwTGNNMG5iQ3FTSkRvXzZ0dnZZVFBlYkFuR2t1dlkxeGRWRTl2Q24tZk5WMFhPUG1ZdW1wZFJ5a2lidDJoVEtlRjZ1WjNfSlVIbmhneUlROG9xaDlsb0szYklibU1ONVl0NmlfZnQ3TQ?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnhsY2JFaFRHcTFGeEVVOEpROHRGcGtUQV9nRFVsSTFHN3J3bWpKUXliY1lTRXpxNVRJSjJVWWRLV1dxWDF6NzVidEFvbEVySFV2M2RtZDkxXzg5NWVLUHBObHVYdDg2X0JWXzBHalA3RHVfdGVFMFVGMEdfZ1RQSmVMbmR5M2ZXbGdDcS15OHJUVW5xSDNvSXhvTF9QVERINXlPQ25SOEtCQTdfSDdFeE93?oc=5"
         }
       ]
     },
     {
-      "title": "Tiger Woods returns at the Hero World Challenge",
-      "when": "This week",
-      "where": "Bahamas",
+      "title": "Armenia's Pashinyan meets Putin",
+      "when": "Today, 2 December",
+      "where": "Moscow",
       "scope": "global",
       "sources": [
         {
-          "name": "PGA Tour",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNnZjTGlFQ2loSWRiREtfX2otTm53ODdCV1Y0YXhCaG5aYzVGcUJzaDZxT0RFaXFuT2pZSkdPYW1uakhpTTBFcDNfNUpWVXhfUzZrc041TVNpZVpWdGwzNGtXSXpmeEV1N3c4dUVpVHlMLTFLM1NWRTBYU1FMQjc5YXcwR0pmaWhNTUJoSXlHNkl0eWl0cmxlMDFmc2l5ZHhLM2ZjX1NNc0RlZUNYV2NWbzg1X0J3TUNOMWVKbThrS1pSN0h0YVpUYlN3a1U4WjN0eC02VnR5YlBRY0NCY3JxVHN0TVhLTjM5WEh2VERfVEdyVWRfVGVoaWM5c2w?oc=5"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132050/prastejant-armenijos-ir-rusijos-santykiams-pasinianas-susitiks-su-putinu"
         }
       ]
     }
   ],
   "ongoing": [
     {
-      "id": "us-iran-tensions",
-      "title": "US-Iran war",
-      "update": "Iran's navy commander said Tehran will 'soon' take new steps at sea against the US naval blockade, and US officials said Netanyahu backed off striking Iran this week after failing to get US support.",
-      "context": "Decades of hostility since Iran's 1979 revolution escalated in 2026 into open war, with the US and Israel striking Iran. The fighting has spread to the Strait of Hormuz, where the US imposed a naval blockade and tankers have hit mines.",
+      "id": "nvidia-ceo-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "After about 12 hours of closed-door questioning, Republicans accused Jensen Huang of being evasive and of 'wilful blindness'; he said he did not believe he gave secret information to Alice Huang. The DOJ has reportedly subpoenaed Nvidia in chip-smuggling probes, and Commerce Secretary Lutnick will testify to the Senate.",
+      "context": "Nvidia's co-founder and CEO Jensen Huang briefly left the company after revelations of a romantic affair with Alice Huang, an alleged Chinese intelligence asset. He was soon reinstated, but lawmakers fear China may have obtained Nvidia chips, and the US has warned companies about doing business in China.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss"
         }
       ],
-      "images": []
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
+      ]
     },
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Zelensky said he discussed concrete security-guarantee options with top US commander in Europe Gen. Alexus Grynkewich, the first such visit since 2023, and warned of new Russian strikes; Russia proposed a local ceasefire to repair a Zaporizhzhia nuclear plant power line.",
-      "context": "Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. After Kyiv pushed Russian troops back that year, the front largely froze into a war of attrition with heavy drone and missile strikes. In 2025-26 the Trump administration has pushed US-led peace talks, so far without a deal.",
+      "update": "A rare daytime Russian barrage killed at least five people and injured over 50, and damaged the UK ambassador's residence in Kyiv; US envoy Jared Kushner said talks showed 'positive progress', while Rubio called ceasefire results unsatisfying as he heads to a NATO meeting.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022. After Ukraine pushed Russian forces back from Kyiv, the front largely froze in the east and south, and Russia has repeatedly struck Ukraine's energy grid. The US has led on-and-off ceasefire talks since 2025.",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/volodymyras-zelenskis-su-auksto-rango-nato-vadu-aptare-saugumo-garantijas-57-2818140?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakRKZXpoT0UwOTZsM0lJTElxTWhxOGJfQlhiVWhjVzZpd296ZzQ5QXI4ckR2dUoyVHJZc3EtOUlTXzR3cjJldXlvcmF6aERzbUc3UDFlZnVhQkhPUnRyMk5ZQ1NyNGNuVzJoUEJHMmhsZ0xrYWRiWWFyWUg3M1RPajNoZDRwX2Jlekt2ZTBCQXBPUUc0NjRiUnB6WG53b1BIMThLbmFNeldsckcwTUJjb18zU3Qwc1hDekJEWTdzZjI1WVZqd3NmbUltZ1JpMmxOTTBBNw?oc=5"
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/derybose-del-karo-ukrainoje-jav-pasiuntinys-jaredas-kushneris-mato-teigiama-pazanga-57-2819130?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Iran's parliament speaker threatened Gulf oil exports unless the US lifts its blockade of Iranian ports, Trump said he is not looking for a deal, and oil prices rose on shipping attacks in the Strait of Hormuz.",
+      "context": "Long-running tension over Iran's nuclear programme escalated into open conflict with the US. Washington then imposed a naval blockade on Iranian ports, now about 100 days old, which has sent Iran's currency to record lows.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUdJOHhLYlFwUkhkYXJPbUhWb2hvQU5Pb0Qtc2VoeEU1VGNwLXlWWmlqOGhIZkRGX0FYTkp3SmdiWDA2eldwblBVWHhPbGREb3duU29yMEhlUTE0QXF0Y3NMT29OQXFha0tQSXdKNDlGN05rVFdMdzBPcWxucXN3aE9DVUpIZW5NSmhQOGdsSzhsNTkz?oc=5"
         }
       ],
       "images": []
@@ -388,72 +418,51 @@
     {
       "id": "saudi-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "A Houthi drone hit a gas station in Saudi Khamis Mushait, causing a limited fire and no casualties, while the Houthis said they sent a peace proposal to Oman; the number displaced in Yemen passed 370,000.",
-      "context": "Yemen's civil war began in 2014 when the Iran-aligned Houthis seized Sanaa, and a Saudi-led coalition intervened in 2015. A truce held from 2022, but the war reignited in July 2026 amid the US-Israel war on Iran, and a Houthi offensive in September took Yemen's Red Sea coast.",
+      "update": "An overnight Houthi missile strike across the Saudi border reportedly killed 60 Yemeni soldiers and injured about 150.",
+      "context": "Yemen's Houthi rebels seized the capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015 to back the government. After years of truce, fighting flared again, with Houthi drones and missiles hitting Saudi territory.",
       "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a1a0c6574defdde3ca7536f425657c895d05a4e0/81_0_5215_4172/master/5215.jpg?width=700&quality=85&auto=format&fit=max&s=542c00a69924b8cce503e0e2e51d7f54"
+      ]
+    },
+    {
+      "id": "israeli-west-bank-operation",
+      "title": "Violence in the West Bank",
+      "update": "Israeli settlers set fire to two churches and attacked a monastery, leaving 'holy war' graffiti; a day later Israeli forces launched an operation against six illegal settlements.",
+      "context": "Israel has occupied the West Bank since the 1967 war, and settlements there have grown steadily. Settler attacks on Palestinians surged during the Gaza war that began in October 2023 and have continued this year.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlc2Nk9kWklEYjBmdk1udVYtVFJyRjhZaGg2cnN6Q2VVdWhIaVZyWEdNbjhaeVZPZzhCaDQxdHpmdHFENDA2NlRvX0hQVkY3QWhvRTBrOXNncVlmRnFuUlROVzRsS3J1RklzSEltMG9fZm04cnFfUlJPbG4wamluWmFnYXFBYWlTSFVfUmtiTTBYNEFvdjE0bXdVY0szVWN2QjJubFFQckVuZmljOFdHQmk5TkdVdw?oc=5"
+          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
         }
       ],
-      "images": []
-    },
-    {
-      "id": "nvidia-ceo-affair",
-      "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "As Jensen Huang faces three House committees behind closed doors on Tuesday, Nvidia is reportedly weighing sweeping changes to its 10-member board and said it will expand export compliance controls; Blackwell chips were reportedly found in a Chinese data center linked to Alice Huang.",
-      "context": "In November Nvidia's board ousted co-founder Jensen Huang after he admitted affairs, including with Alice Huang, a former Megaspeed executive accused of being a Chinese spy; Megaspeed is under investigation for diverting chips to China. Under White House pressure the board reinstated him a week later.",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "gaza-war",
-      "title": "Gaza war",
-      "update": "Trump's Board of Peace briefed him on the Gaza plan; envoy Nikolay Mladenov said the stabilisation force has deals with Morocco, Kosovo and Albania, and the first contingent of Moroccan and Ugandan troops will be based in Rafah, possibly from January.",
-      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people, and Israel launched a devastating offensive on Gaza. A US-brokered ceasefire took effect in October 2025 under Trump's 20-point plan, which calls for disarming Hamas and an International Stabilisation Force; Israel only approved a pilot deployment this week.",
-      "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/donaldas-trumpas-susitiko-su-savo-taikos-taryba-del-gazos-ruozo-plano-57-2818158?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5"
-        },
-        {
-          "name": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWk1mcFZrSlYwUGtycmp6aTR2Q3ZTODVkNVZkdnIzY2RZUDlJcUpRcTlTMUNPUVNfOGlLdzczUWxCM3k0WjlkV18zY3FrQTZEb0N2azBoVFFORk5fTENFV2U4VmJSMXM0TlBOSDJDNUwyQktZMnZUVkpWSV9UT1RsUnpOM01La3F3QjZyZHB2R2p3Ry03SloyMDZpY1gxdVZJTTFackozSjU4UTdiOGUxdF9MMC1TZzVtdXgwcG9vMWV6bFZhdjVKRklqclZ6MjZ6WVVQMWVFSDV1SUxnZ3JN?oc=5"
-        }
-      ],
-      "images": []
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e75a/live/dc885490-ed98-11f1-a094-5fdc692f3e33.jpg"
+      ]
     }
   ],
   "quiet_ongoing": [
+    "Gaza war",
     "Cyber-attacks on European refrigeration systems",
     "Protests across France and Europe",
-    "Israeli operation in the West Bank",
     "Sudan civil war",
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 579,
+    "items_read": 634,
     "feeds": 31,
     "feed_problems": [
       "Lrytas: HTTPError: HTTP Error 403: Forbidden"
