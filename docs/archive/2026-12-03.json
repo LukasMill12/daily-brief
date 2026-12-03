@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:04:21+00:00",
+  "weather": {
+    "min": -2,
+    "max": 3,
+    "precipitation_mm": 2.5,
+    "wind_max_kmh": 15,
+    "code": 53,
+    "rain_from": "09:00",
+    "text": "Vilniuje -2…3 °C, dulksna, krituliai nuo 09:00."
+  },
+  "fact": {
+    "text": "On this day in 1994 Sony released the first PlayStation, which went on to become the first games console to ship 100 million units.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment"
+      }
+    ]
+  },
+  "lead_section": "lithuania",
+  "widget_headline": "Mokytojai nestreikuos",
+  "heads_up": [
+    "Keliuose lijundra ir plikledis: vairuokite atsargiai, Vilniuje susidaro spūstys.",
+    "Molėtų plente (A14) dėl karinių pratybų bus ribojamas eismas."
+  ],
+  "lithuania": [
+    {
+      "headline": "Mokytojų streikas baigiamas, nors susitarimo nėra",
+      "summary": "Švietimo ministrė ir mokytojų profesinė sąjunga nesusitarė, tačiau mokytojų streikas vis tiek baigiamas.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Mokytojų profesinė sąjunga skelbė streiką dėl nesutarimų su Švietimo ministerija; derybos taip ir nedavė susitarimo.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUxKM0Q0eVRNSVVOV2JzZnp6VjRiX3BuclJBUE5ENDZsOU10c1k4QXk4eEszTU5DYzRZcjB2bWd5SWwyMXNnRkIwM1dSSFEwdWt2X2hVZWQ4TDZLR3hQR0hXZFZZUllmUjVETWhhOUoyaU00aUZLRXJJTTlldkw3OTFBeW80YWlrVWRrWkp6N3dFSXN4NGJxNThhclAwN3BpZ1E2TUNDbG9KaUt4QTAyQTNkekpmbTZvdmpPbW1pYw?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Divizija 2030 m. bus parengta 80 proc., terminas nekeičiamas",
+      "summary": "Po uždaro NSGK posėdžio Sausumos pajėgų vadas sakė, kad iki 2030 m. divizija turės 80 proc. sistemų, 80 proc. personalo ir 15 dienų šaudmenų atsargų; vėluoja dalis pirkimų, pvz., 100 CV90 kovos mašinų. Gruodžio 14 d. klausimą svarstys Valstybės gynimo taryba.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Lietuva nusprendė kurti savo diviziją po Rusijos invazijos į Ukrainą 2022 m., siekdama ją visiškai parengti iki 2030 m. pabaigos. Lapkritį Valstybės kontrolė įspėjo, kad krašto apsaugos sistema nespėja patenkinti kariuomenės poreikių, todėl kilo abejonių dėl termino. Prezidentas, premjeras ir ministras sako nuo jo nesitraukiantys.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3132203/vadas-iki-2030-uju-numatyta-divizija-sukomplektuoti-80-proc-to-pakaktu-kautis"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHRZOUxkUG5wYXIxZGU5VEFTNUplUnhLbjVoamJ6dTVnN00waGItbWZSS2VlTmhLQm00TFZJZGE2NWZlRXJnZ2dORkhyUF9RQUtFZjk4M1NfSUZaTk9iQlN2R1ktbGVoMGU0blRCX3U5SU43emdGVmhTOUZQalVLcUhINXBQb1p4ZncxT1lTcFBXRDBwZmhvUkJuZk1mZkRPMzAtX1ZkSGtnYWNwMlVqaEtBczAxV1JCNGY4d1pJdVVJNjNUZ2IzVHhlX1pOU2FTQm8wQ2h4a1Q4dkxI?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/05/20/2394694-833049-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Taivanas: atstovybės uždarymas pakenktų Lietuvos reputacijai",
+      "summary": "Taivaniečių atstovybės vadovė Constance Wang sako, kad panaikinus akreditaciją nutrūktų bendri projektai, tarp jų 5 mln. JAV dolerių kasmetinė parama Ukrainai ir puslaidininkių praktikos studentams. Taipėjus derybose siūlė 86 mln. eurų investicijų, bet Lietuva kelia sąlygą pakeisti atstovybės pavadinimą į „Taipėjaus“.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "Taivaniečių atstovybė Vilniuje atidaryta 2021 m., ir dėl jos pavadinimo Kinija sumažino diplomatinius santykius su Lietuva bei įvedė prekybos apribojimus. Nauja valdžia nori pavadinimą pakeisti, o prezidentas ir premjeras kalba apie galimus vienašališkus veiksmus, jei Taivanas nesutiks.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3132189/taivanas-atstovybes-vilniuje-uzdarymas-pakenktu-lietuvos-reputacijai-stabdytu-projektus"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3132291/taiwan-representative-warns-lithuania-against-downgrading-vilnius-office"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdldGelUxUGc3Q1NfbWJEc24wVjQ1MzhudDROLXcwcWdtQ05Bc1dacFlHLUlEZFBUZks3NEhoOVJwX0JzR1dLSlNCY0hfZE9HTzR6YTRvYWRycXJNMzVzQ29mVlV0OTJuTWR5SFQxTnRKNTJhM2N3ZnAxZEYxT2VvSzFCOFd0YUsyd05ocHFwRVhqQlZSRGp5Uk1nR1VuU3hVUmNNU041Zl96TUpSckw5NE5IVkotUHlad09ZSHBMNGZ0WnhuaGxnTlVvNVZ3NWVjMUd2d3ctd19kdWczdnpwb0Jfek1vUnRJQThRTTl4ZTRxbVc2OU9rUzJ3NTZBaUMtQldZ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/10/2536510-465078-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "US Supreme Court appears skeptical of AR-15 bans",
+      "summary": "During two hours of arguments the conservative majority leaned towards the gun-rights challengers, but Chief Justice Roberts and Justice Barrett voiced doubts, making them likely swing votes. Eleven states and Washington DC ban AR-15-style rifles; a ruling is expected by mid-2027.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "In 2008 the court first recognised an individual right to own guns for self-defence, and in 2022 it expanded that right. This is the first time it has heard arguments on whether a whole class of 'assault weapons' is protected.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132043/jav-teismas-svarsto-ar-automatiniu-ginklu-draudimas-priestarauja-konstitucijai"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg"
+      ]
+    },
+    {
+      "headline": "Prince Harry denied taxpayer-funded UK police protection",
+      "summary": "The Duke and Duchess of Sussex, who moved back to the UK with their children in August, were refused extra armed police protection. The government said security arrangements are 'rigorous and proportionate'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Harry lost his automatic taxpayer-funded police protection when he and Meghan stepped back from royal duties in 2020 and moved to the US. He has fought the decision in the courts for years, losing his appeal in 2025.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFllZW9KNkpfNHV6cXNSTERaRzZCVFJnQ25xRFMwUW5xc3EyaEVfdG1GQUs2YnQ1LXBLOVpLN21jNjJpZXUwUEhBTHp2cFVqZmo2S0laSXBrUXF3OThWR2FCN3lGd0tKYVF6c2d6TUx5MWtKX3gzdkNiX0Zqejc4Zko3RTN1VzNmY3ZDWVhWMzhLVjBsOXB6WGNORkRwc3F5QnNWa3FWLTA0NFFuT1N4VjJjUnByb3M?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/709b/live/92b87620-ee9b-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "headline": "Trump asks allies who could replace Hegseth",
+      "summary": "The Washington Post reports that President Trump has asked allies who could replace Defence Secretary Pete Hegseth at the Pentagon.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Hegseth, a former Fox News host, became defence secretary in January 2025 and has faced repeated controversies since.",
+      "sources": [
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2x0cnNhM2hxUDZhUklFM3RIU18wQnpOdXFrbENjVngzdXJjbWk1aHFPc0lZYkZrQ01aWldoYTBRbzVjbU1ORDZTUGNmZU1BS1VFeEhfUkxLNzVmdnlCOW52dkM3aEg4TTNRa0VwclJHdUlDTmVsakItM25kdkdwbWlvSHBXNVJFNFk2QmpyNzN5NmY5RW1wOUw5ZS1BUDNMMk95Tm5vS1ZqWXRQUVc0NXZuZlV0WDlvVVFFYXhWUkp3Zw?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "At least 17 killed in riots in Indonesia's Papua",
+      "summary": "Mobs burned homes, shops and vehicles on the anniversary of Papua's 1961 independence declaration, killing six in Jayapura and 11 in Paniai, including six children. A rebel spokesman called it revenge for a deadly dormitory arson in Kendari.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Papua, a former Dutch colony, was annexed by Indonesia in the 1960s and absorbed after a disputed UN-backed vote in 1969. Rebels have fought a low-level insurgency ever since, and attacks have intensified recently.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=700&quality=85&auto=format&fit=max&s=d175a7fb8c675293e23f80287b33d0c1"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "First reactions hail Dune: Part Three as a classic",
+      "summary": "After Wednesday's Los Angeles premiere, early reactions called Villeneuve's trilogy finale a 'show-stopping spectacle', praising Chalamet, Zendaya and Robert Pattinson. Full reviews are out on 9 December and the film opens worldwide on 18 December, the same day as Avengers: Doomsday.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "It adapts Frank Herbert's Dune Messiah; Part Two made $715 million in 2024.",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/"
+        }
+      ],
+      "images": [
+        "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307959942.jpg"
+      ]
+    },
+    {
+      "headline": "Clay Institute unsure whether to pay $1m for AI-assisted Riemann proof",
+      "summary": "Mathematician Levent Alpöge solved the 160-year-old Riemann hypothesis using an unreleased version of Anthropic's Claude, and the Clay Mathematics Institute has not decided who should get its $1m Millennium Prize. Its president said the rules were 'drawn up in a pre-AI era'.",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 1,
+      "why": "A historic maths result",
+      "context": "The Riemann hypothesis is about hidden patterns in prime numbers and is one of seven Millennium Prize Problems set in 2000.",
+      "sources": [
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
+      ]
+    },
+    {
+      "headline": "GTA 6 is the biggest US physical launch since Zelda",
+      "summary": "After one week GTA 6 is 2026's best-selling boxed game in the US, the biggest physical launch since Tears of the Kingdom in 2023, even though the box holds only a download code. It made $3.79 billion by the end of its first day and took over 40% of PS5 and Xbox playtime.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Record sales",
+      "context": "",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ]
+    },
+    {
+      "headline": "Pochettino makes Man Utd's worst start in 105 years",
+      "summary": "A 2-1 loss at Newcastle, with two goals from Harvey Barnes, means three defeats in three league games under Mauricio Pochettino, United's worst managerial start since 1921. United are 19th, three points from safety.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Most talked-about football story",
+      "context": "Pochettino took over at Old Trafford only two weeks ago.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a20c/live/736a07b0-eea1-11f1-99b6-a35a62fa4264.jpg"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "„Daddy Was a Milkman“ koncertas",
+      "when": "Gruodžio 8 d., 19:00",
+      "where": "LVSO koncertų salė",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang's first public hearing on the Nvidia scandal",
+      "when": "Thursday, 3 December",
+      "where": "US Senate Banking Committee, Washington",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "First gameplay trailer for EA's Marvel's Iron Man",
+      "when": "Thursday, 3 December",
+      "where": "Online",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Russian drone and missile attacks killed at least 25 people across Ukraine, including 10 in Kyiv, damaging the German embassy and the National Opera, where an 80-year-old orchestra member died; six were killed at Kharkiv's bus station. At NATO, Rubio warned the war could spread, while Germany rejected Poland's call to shoot down Russian missiles over Ukraine.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. After early Russian setbacks around Kyiv the front largely froze, and both sides now strike each other's cities and energy grid with drones and missiles. US-backed ceasefire talks have so far brought no truce.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ukrainoje-per-rusijos-smugius-zuvo-24-zmones-apgadinta-vokietijos-ambasada-57-2819916?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/5bebc9d51bd5a32d329c290e3b366a6f4d3aa3ec/464_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=033174a995f4717ab6923e76c6bff70f"
+      ]
+    },
+    {
+      "id": "nvidia-ceo-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Lawmakers say Nvidia's general counsel Tim Teter contradicted Jensen Huang in a nine-hour closed-door interview, answering questions Huang had said he could not recall; Huang faces a public, livestreamed Senate hearing on Thursday.",
+      "context": "Reports said Nvidia CEO Jensen Huang had an affair with Alice Huang, a former executive at Singapore data-centre firm MegaSpeed who is suspected of spying for China. He was forced to resign but returned as CEO on 23 November, and Congress is now probing the case and whether Nvidia chips were diverted to China.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+      ]
+    },
+    {
+      "id": "sudan-civil-war",
+      "title": "Sudan civil war",
+      "update": "The UAE quit the US-led 'Quad' group on Sudan, saying its role will now be purely humanitarian; the UN warned that famine signs are 'flashing red', with over 19 million Sudanese facing acute hunger.",
+      "context": "Sudan's war began in April 2023 when the army and the paramilitary Rapid Support Forces turned on each other. It has displaced about 14 million people, the world's worst displacement crisis, and the UAE has been accused of arming the RSF.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=700&quality=85&auto=format&fit=max&s=649c848efecc4a5fc7f6fd985a782504"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Debris from an intercepted Houthi cruise missile hit an office tower in Riyadh, injuring four people; Saudi warplanes reportedly carried out 124 strikes across Yemen on Wednesday.",
+      "context": "Yemen's civil war began in 2014 when the Iran-aligned Houthis seized the capital Sanaa, and a Saudi-led coalition intervened in 2015. It reignited in July 2026 amid the US-Israeli war on Iran, and the Houthis have since fired missiles at Saudi airports, oil sites and offices.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "US-Iran war",
+    "Violence in the West Bank",
+    "Gaza war",
+    "Cyber-attacks on European refrigeration systems",
+    "Protests across France and Europe",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 507,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Reuters: HTTPError: HTTP Error 503: Service Unavailable",
+      "AP: HTTPError: HTTP Error 503: Service Unavailable",
+      "Google News Tech: HTTPError: HTTP Error 503: Service Unavailable"
+    ]
+  }
+}
