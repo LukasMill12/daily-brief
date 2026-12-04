@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:03:36+00:00",
+  "weather": {
+    "min": 2,
+    "max": 3,
+    "precipitation_mm": 0.0,
+    "wind_max_kmh": 12,
+    "code": 45,
+    "rain_from": null,
+    "text": "Vilniuje 2…3 °C, rūkas."
+  },
+  "fact": {
+    "text": "A New Zealand hedgehog tagged HH7 scampered a record 4 km in a single night – a huge trek for such a small, slow-looking animal.",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "AI encryption alarm",
+  "heads_up": [
+    "Sinoptikai vėl įspėja dėl plikledžio – keliuose ir šaligatviuose būkite atsargūs."
+  ],
+  "lithuania": [
+    {
+      "headline": "„Kilo“ skandalas: reklamose – netikri gydytojai, vadovas sako nežinojęs",
+      "summary": "Septynių šalių žurnalistų tyrimas išnagrinėjo daugiau nei 30 tūkst. su „Kilo Group“ susijusių reklamų: beveik pusėje jų – išgalvoti medikai ar mokslininkai arba nepagrįsti teiginiai apie sveikatą. Vadovas Žygimantas Surintas teigia apie tai nežinojęs, nors buvę darbuotojai sako gavę nurodymus meluoti apie savo išsilavinimą; premjerė Inga Ruginienė spėja, kad kaltė bus suversta žemesnės grandies darbuotojams.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "„Kilo Group“ – lietuviška sveikatingumo technologijų įmonių grupė; Vartotojų teisių apsaugos tarnyba ir anksčiau gaudavo skundų dėl jos produktų prenumeratos spąstų.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3133138/kilo-group-leaders-deny-knowledge-of-misleading-advertising"
+        },
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGwxWnhHa09tSWRKSkhuOHJEYVVIVE1ZajVSa3JXRE02dDFQVlZxNC1aYjFXQmNIQ3Q0U0YwRWIzdDk0RnhNeTd6QTZKVzQ4Y2JOZ2ZhUXRCdlprWDVyc09kdGhBb2dZSXMyNDlZUERjZ1lIVzJiVXRUaXJjVENNVjF0aHpBVW1EZFlERU5hYnFsVFM0ZXo3UUhNRFdUbHpfd2xxWDdBUVIwcm9nNzdaY0ZZTEk5bEoyQkw1bzNpM2M4SmgwYmJlZQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/20/2544607-1163-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Nausėda abejoja naujuoju mokesčiu, kuris paliestų tik „Orlen“",
+      "summary": "Prezidentas Gitanas Nausėda mano, kad siūlomo mokesčio objektas iš esmės būtų tik „Orlen Lietuva“, todėl dėl jo konsultuosis su Konstitucijos ekspertais.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "„Orlen Lietuva“ valdo vienintelę Baltijos šalyse naftos perdirbimo gamyklą Mažeikiuose. Vyriausybė ieško papildomų pajamų biudžetui, todėl svarstomi nauji mokesčiai; prezidentas gali vetuoti įstatymą, jei jis prieštarautų Konstitucijai.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWXpITHUxV1JaOWpyWkg1am9uZVZaMTE2SFd5TXlhWkFnUlZHSmRHUUlXMWdJcHEyNlg4LW13Z1BQZ3VpejlDUkRoMTJpOHkwS194STNQcEYyU2hrWk0yQk5RaWZ0YkFlTGxLXzJVclVrRU43STJrME43Q3paTEpFTDBmNGdJV3JKQzZKVHNOR3JXUEdlOUYtUFZoa29vaG1EY2hvQWp6SVQ0akxoaVlybzBIbnlxMDBfMGZFQTVvZXdqNEdfTFA5b1YtSU4?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Teismų darbuotojai protestavo prie Seimo dėl mažų algų",
+      "summary": "Keli šimtai teismų bendruomenės narių ketvirtadienį susirinko prie Seimo reikalauti didesnio teismų finansavimo ir atlyginimų. Jie sako, kad už darbą, kuriam reikia teisinio išsilavinimo, mokama vos daugiau už minimumą.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3133221/mes-irgi-esame-teisingumo-dalis-teismo-darbuotojai-prie-seimo-reikalauja-didesniu-algu"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXBwQ0lwMld0M0RSR0MzZVNkdTdkSGF2YUE1OWFmX2JHN0VRSW1XcG43Z3RKQ3BFamd6MlljSUtDNEFoRmxyVVN1V2RMZEpkaVlBR3VQdHpfMktZSTBQS3BWZ1lhLWF5RUJRME5kY3FXcFVhcG56RlFLbEFkMVUxaE1iZGRfeVpxZ1NXaUFIalA4ZVZuSlB5QjlrVklFZTdKX2dvUno2TjQtNUdrdG42WQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/03/2555618-423476-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "NSA warns AI discoveries threaten encryption; bitcoin hits two-year low",
+      "summary": "The US National Security Agency said undisclosed discoveries by leading AI companies pose 'a significant threat' to encryption and urged an immediate switch to quantum-safe cryptography; eight tech firms including OpenAI, Anthropic, Microsoft, Google and Apple told organisations to upgrade 'as soon as possible'. Bitcoin fell to a two-year low and stocks slid, though the NSA said there is no immediate, widespread threat.",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 10,
+      "why": "Covered by 10+ outlets",
+      "context": "Encryption keeps bank transfers and messages private. Experts have long warned that future quantum computers could break today's encryption, and this summer the White House set 2030–2031 deadlines to switch to new methods; the fear now is that AI could find weaknesses sooner.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
+      ]
+    },
+    {
+      "headline": "Venezuelan opposition leader Edmundo González returns from exile",
+      "summary": "González, 77, landed in Caracas to crowds chanting 'elections now' after two years in Spain, greeted by ally María Corina Machado. The opposition is pushing for elections next year.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "González ran against Nicolás Maduro in July 2024 after Machado was barred; the US and many others recognised him as the winner, but Maduro claimed victory and González fled an arrest warrant. In January US troops removed Maduro, who is now jailed in New York, and an interim government under Delcy Rodríguez runs the country.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
+      ]
+    },
+    {
+      "headline": "Nepal declares 3,915 flood missing dead, toll rises to 5,366",
+      "summary": "Nepal formally declared dead thousands still missing after August's glacier-collapse flood, making it one of its deadliest disasters; 623 foreigners are among them. The move lets families get death certificates and compensation.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "In August a glacier and rock wall collapsed near Langtang Lirung, sending a wave of water, ice and debris down a valley on the Nepal-China border and washing away villages without warning.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3133021/per-rugpjucio-potvyni-nepale-zuvusiu-zmoniu-skaicius-padidintas-iki-5-366"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=6234ddee0bddf54412165d4703a7146d"
+      ]
+    },
+    {
+      "headline": "Norway's ruling party ousts Nobel Peace Prize chair",
+      "summary": "Jørgen Watne Frydnes will leave at year's end, the first chair in the prize's 125-year history not to have his term renewed; Labour nominated theologian Sturla Johan Stålsett instead. The committee warned about its independence, and Trump said the move proves the prize is political.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Norway's parliament appoints the five-member committee. Frydnes, who became its youngest chair in 2025, faced criticism over finances at the Utøya organisation he once ran.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU1B4NTBBdU1aWk1hQjZHWkhzeDdNMnlaME5YYlkwOFliLXlpYXpZbWZ3b0tHQjNURGg1REhuajdlY0JtaDNVUWloV1VGS0Y0SUotbkc3OWJRcmdqczF2Y0k4LVBlellBN190dlhFVWVuNU50V09zMUtZZG0xRENGSWJkazRZU3drenZlOVBn?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "EA finally shows Marvel's Iron Man game",
+      "summary": "Four years after its announcement, EA Motive released a three-minute trailer: an origin story with open-world flight over Chicago, Obadiah Stane as a foe and deep suit customisation. It comes to PS5, Xbox Series X|S and PC in 2027.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5+ outlets",
+      "context": "Motive is the Montreal studio behind the Dead Space remake.",
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+        },
+        {
+          "name": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmNZYURHXzVMMUYzTGM0NWFkeDZXMDZnRG85OEx5bXo0VjVOa2JOb19Cbkl2Q3BIT01Wa3RxX3ZnWFliQW9aOVpvTmJ3cjFFWk02dXdWSEw4WnQ0V0VtZzJacU1LdjJleHdRYklxX0tjS0prUGpLLTlnWUZURy0xSFl2akdCQmpTTTY4?oc=5"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ]
+    },
+    {
+      "headline": "Tiger Woods shoots 77 in first PGA Tour event in two years",
+      "summary": "Woods, 50, finished five over par and last after the first round of the Hero World Challenge in the Bahamas, saying he felt like he 'was racing all day'. Matt Fitzpatrick leads on seven under.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Woods has had back surgeries, a 2021 car crash and a ruptured Achilles, and stepped away this year after a DUI arrest.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/ckx27y6231yxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0RnQ0k4WHEyMWZwVk52YlU2S1JjcGpuRkFmZF9MekM4R0gwVDJTbHJzdExMTzhvZDJfSHhtU1FsOGY0RXVPTjlHNWlSaVlZOElNYmNYZlpmY3RrRm5tRVNTTUN1QUt1emRxaGpENmRJSUpGOUR4ckIydW12bC1ja1hLSDdOZTBLOGdWQkJqSVNZV3RkZGVpUzdFcw?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba76/live/bbc878b0-ef47-11f1-ac9e-c777e43aa98b.jpg"
+      ]
+    },
+    {
+      "headline": "China wants to stop people falling in love with robots",
+      "summary": "Proposed rules would make humanoid robots keep reminding users they are not human, require consent before physical contact and include a one-click switch to turn off their 'emotional mode'.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Covered by BBC and The Guardian",
+      "context": "China is the world's largest maker of humanoid robots and expects to produce over 100,000 this year.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+        },
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+      ]
+    },
+    {
+      "headline": "Two intact 1,650-year-old Maya royal tombs found in Guatemala",
+      "summary": "Untouched by looters, one tomb held a jade pendant and the earliest Teotihuacan-style griddle found at a Maya site; the other held remains of over 100 people, some beheaded. The finds suggest the rival Teotihuacan civilisation brutally dominated the Maya.",
+      "category": "science",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUZUOTdMZTJSRXlON2RjdTVkSy1ZanJCZnlGQ2lsdXIweTl4c0Z4V1NYYmZadkwxcW5uUk45al9hYXFIcExOcnJZeGFlUlBtMDE0Wm9MOERhXzZCajBoay0yZ1JrS2JSYmFfT3pkSnZua0tHeHc3Wk5WSTNKSGFqbGZZcTd5NllKSjBYYTVaUmsxcHNSNTRr0gGXAUFVX3lxTE1HTXpzak5oUzRxYXBTNnZoZlF6cW41MnJCZ2FDdGhiT01rVU14NHFsR041d0hpY1kxNTVwMFBNVW5FUzdDbm04cGh3LTZSTlpLZzZoTkllUy1xRURDM1BOWG5WQkpELVRiV05fOFBqSV9aczltMlpDNGtNdnFYR2pEdk1CZk15Q1pfUk1lMVNyMDU3cmtpSWc?oc=5"
+        }
+      ],
+      "images": [
+        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "„Daddy Was a Milkman“",
+      "when": "Gruodžio 8 d., 19:00",
+      "where": "LVSO koncertų salė",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "Paulina Paukštaitytė koncertas",
+      "when": "Gruodžio 11 d., 20:00",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "France and UK host 40-nation talks on Russia's shadow fleet",
+      "when": "Today",
+      "where": "France/UK",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/prancuzija-ir-jk-rengia-derybas-del-kovos-su-rusijos-seseliniu-laivynu-57-2820938?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ]
+    },
+    {
+      "title": "The Game Awards, with an expected Witcher 4 showing",
+      "when": "Next week",
+      "where": "Online",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "A Russian drone hit a shopping centre in Kyiv's Obolon district, killing at least five as the capital was bombed for a third day; Kyiv holds a day of mourning today. Germany will send more IRIS-T air-defence missiles after the strike near its embassy.",
+      "context": "Russia launched its full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Ukraine pushed Russian troops back from Kyiv that spring, and the war has since become a grinding front-line fight with heavy Russian missile and drone attacks on cities; Putin has rejected all ceasefire proposals.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/atnaujintas-rusijos-smugiu-ukrainoje-auku-skaicius-57-2820910?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/9c22c7d65ea006718807e991feb077b4d867b80a/0_0_4516_3613/master/4516.jpg?width=700&quality=85&auto=format&fit=max&s=5dfbb44cfc3fe884632538f83dcd0262"
+      ]
+    },
+    {
+      "id": "nvidia-ceo-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "In a three-hour Senate hearing Jensen Huang admitted chips are being smuggled into China via customers but denied knowing Alice Huang was a spy; Sen. Warren said he lied and should be referred for prosecution, and Trump backed a congressional probe.",
+      "context": "Huang's affair with Alice Huang, a former executive at Malaysian chip buyer Megaspeed and an alleged Chinese spy, came to light this autumn. He resigned as CEO, but Nvidia's board reinstated him 11 days later at Trump's urging; Megaspeed is under US investigation for diverting Nvidia chips to China.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Syria's navy chief and three other Syrian officers were killed at a Saudi base, which Syrian officials blame on a Houthi missile strike; the Houthis also claimed attacks on Riyadh's airport, an oil pipeline station and a power plant.",
+      "context": "The Iran-backed Houthis seized Yemen's capital in 2014 and a Saudi-led coalition intervened in 2015. Fighting flared again this year alongside the US-Iran war, with Houthi missiles hitting Saudi cities and Syria sending military advisers after a November defence pact with Riyadh.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Washington says its naval blockade has cost Iran over $33 billion and believes Tehran is 'running out of time'.",
+      "context": "Tensions between the US and Iran over Tehran's nuclear programme and regional proxies escalated into open war this year, with fighting spreading to shipping in and around the Strait of Hormuz and a US naval blockade of Iran.",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDlscE5JN1BNeEpXX0JsSXJhOVdOUUF3TnN3azVwTXN0UlZtdnQ1MUk4OENOOENMVGNzV3RyTllHNExCMi1qUUUxX29OSVBqTVlZRUpCT3FEb085Y09qekpOWWlva2ZFRGlDRTNtRVpRYXI1aGRMYjRja045bndxMkNJRGxJa1A2ZEQtS2NxQWRNOGhzcGc5Q0lR?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "The US commander of the International Stabilization Force said 500 troops could deploy to Israeli-held areas of Gaza within 60 days. Floods displaced over 4,900 families and a five-year-old boy drowned.",
+      "context": "The war began after Hamas's attack on Israel on 7 October 2023, followed by a devastating Israeli offensive. A nominal ceasefire under Trump's peace plan came over a year ago, but Israeli strikes have since killed over 1,400 Palestinians and reconstruction has not started.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUFDUjNPX3JiRlp6NWcyMkk5T1RtZDV3Yk1ya0JGRTM3aGlfUXNJa2h3ZVFIZ3JJSkNrR2t3bGFEY0RWZ2xFUUpTNTZjeEdWaHY4NEdwTHZpOXdSZjFWTzY4bTJ1VXpqUWFNMUQ5RzJRaG9rNHpiWTdhS2RzcVhMMV82UkNhWEV2VEFsY3ZsVTVoUjR4UmhyNXlsX0ZpREpHVHBUelBLMTBLZnFPSnRQSUtTLU_SAboBQVVfeXFMT1dtdnZiRS1ucVB2SjI0eG9WU2pESlRDcEstY2lZbHRBYzlDTDZBdUJINVFqaW1TVU81TDB0N2t4VVd2d3ZRREZQMlhIOHN0Rnd6alhTNTNBNFI5YkQ5MFFPLWlHMnBqM1JhTUpRZF83Vm1qeEwxbWpZQk9RSExUZDdjTzBCVFZfdzQwNklHQUdkNXZLMHh5SEppeHdLaW9oVHp2MmRmQ0ZHQjAyOVJuOHZ0VnM1eXF3QzJB?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/924d/live/b2527c00-ef23-11f1-99a1-253766e7ad8b.jpg"
+      ]
+    },
+    {
+      "id": "israel-west-bank",
+      "title": "Violence in the West Bank",
+      "update": "Israeli settlers tried to burn St George church in Taybeh, the West Bank's only fully Christian village, and attacked another church; Pope Leo called it racist and Israel's president condemned it.",
+      "context": "Israel has occupied the West Bank since 1967, and settlements there have grown steadily. Settler violence against Palestinians rose sharply after the Gaza war began in 2023 and has now spread to Christian sites.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132321/vakaru-krante-ispuoliai-pries-baznycias-rodo-nauja-naujakuriu-terorizmo-eskalacija"
+        },
+        {
+          "name": "Responsible Statecraft",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jVVhGYUZFS1hUWEFFX2JYMmVWT3FZQncyWG5GTC1XSThLTEVMWUxrNjFjUi1MYThfcWZRWUlEbHFZTmQydnBDTkxlWXd0MUJQckczQ0FpUDlxb1pnaGV5MFlYbkt2UQ?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "Sudan civil war",
+    "Cyber-attacks on European refrigeration systems",
+    "Protests across France and Europe",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 592,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
+    ]
+  }
+}
