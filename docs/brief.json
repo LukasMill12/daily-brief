@@ -1,317 +1,296 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:03:36+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:03:35+00:00",
   "weather": {
-    "min": 2,
+    "min": 1,
     "max": 3,
-    "precipitation_mm": 0.0,
-    "wind_max_kmh": 12,
-    "code": 45,
+    "precipitation_mm": 0.4,
+    "wind_max_kmh": 9,
+    "code": 51,
     "rain_from": null,
-    "text": "Vilniuje 2…3 °C, rūkas."
+    "text": "Vilniuje 1…3 °C, dulksna."
   },
   "fact": {
-    "text": "A New Zealand hedgehog tagged HH7 scampered a record 4 km in a single night – a huge trek for such a small, slow-looking animal.",
+    "text": "There is a video game called Jono that only one person in the whole world is able to play.",
     "sources": [
       {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry"
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Jono_(video_game)"
       }
     ]
   },
-  "lead_section": "world",
-  "widget_headline": "AI encryption alarm",
+  "lead_section": "lithuania",
+  "widget_headline": "Kaliningrado klastotė",
   "heads_up": [
-    "Sinoptikai vėl įspėja dėl plikledžio – keliuose ir šaligatviuose būkite atsargūs."
+    "Šeštadienį Vilniuje dėl kalėdinio bėgimo uždaromos gatvės, keičiasi autobuso maršrutas.",
+    "Nuo sausio degalinės privalės realiu laiku skelbti degalų kainų pokyčius."
   ],
   "lithuania": [
     {
-      "headline": "„Kilo“ skandalas: reklamose – netikri gydytojai, vadovas sako nežinojęs",
-      "summary": "Septynių šalių žurnalistų tyrimas išnagrinėjo daugiau nei 30 tūkst. su „Kilo Group“ susijusių reklamų: beveik pusėje jų – išgalvoti medikai ar mokslininkai arba nepagrįsti teiginiai apie sveikatą. Vadovas Žygimantas Surintas teigia apie tai nežinojęs, nors buvę darbuotojai sako gavę nurodymus meluoti apie savo išsilavinimą; premjerė Inga Ruginienė spėja, kad kaltė bus suversta žemesnės grandies darbuotojams.",
+      "headline": "Rusija kaltina Vakarus planuojant Kaliningrado blokadą – Lietuva ir sąjungininkai tai vadina melu",
+      "summary": "Remdamasi suklastota Macrono ir Burnhamo pokalbio „stenograma“, Rusija apkaltino Vakarus rengiant Kaliningrado blokadą ir galimą aneksiją, iškvietė Prancūzijos ir JK ambasadorius ir pagrasino „ryžtingais veiksmais“ Baltijos regione. Nausėda tai pavadino rusų paranoja ir sakė, kad papildomų karių prie Kaliningrado Lietuva nesiųs; Paryžius ir Londonas tai vadina grubia propaganda.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "„Kilo Group“ – lietuviška sveikatingumo technologijų įmonių grupė; Vartotojų teisių apsaugos tarnyba ir anksčiau gaudavo skundų dėl jos produktų prenumeratos spąstų.",
+      "coverage": 10,
+      "why": "Apie tai rašė daugiau nei 10 leidinių",
+      "context": "Kaliningradas – Rusijos eksklavas tarp Lietuvos ir Lenkijos, su likusia Rusija sujungtas tranzitu per Lietuvą. Nuo 2022 m. Rusijos invazijos į Ukrainą Maskva ne kartą grasino Lietuvai dėl tranzito apribojimų, o 2022 m. vasarą kilo ginčas dėl sankcionuotų prekių tranzito į Kaliningradą.",
       "sources": [
         {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3133138/kilo-group-leaders-deny-knowledge-of-misleading-advertising"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3134244/nauseda-apie-rusijos-kaltinimus-del-kaliningrado-tai-rusu-paranoja"
         },
         {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGwxWnhHa09tSWRKSkhuOHJEYVVIVE1ZajVSa3JXRE02dDFQVlZxNC1aYjFXQmNIQ3Q0U0YwRWIzdDk0RnhNeTd6QTZKVzQ4Y2JOZ2ZhUXRCdlprWDVyc09kdGhBb2dZSXMyNDlZUERjZ1lIVzJiVXRUaXJjVENNVjF0aHpBVW1EZFlERU5hYnFsVFM0ZXo3UUhNRFdUbHpfd2xxWDdBUVIwcm9nNzdaY0ZZTEk5bEoyQkw1bzNpM2M4SmgwYmJlZQ?oc=5"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3134028/del-netikros-macrono-ir-burnhamo-stenogramos-rusija-iskviete-pasiuntinius"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2026/11/20/2544607-1163-1287x836.jpg"
+        "https://www.lrt.lt/img/2026/10/29/2523956-166729-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/12/04/2556380-533262-1287x836.jpg"
       ]
     },
     {
-      "headline": "Nausėda abejoja naujuoju mokesčiu, kuris paliestų tik „Orlen“",
-      "summary": "Prezidentas Gitanas Nausėda mano, kad siūlomo mokesčio objektas iš esmės būtų tik „Orlen Lietuva“, todėl dėl jo konsultuosis su Konstitucijos ekspertais.",
+      "headline": "Nausėda: Baltarusijos trąšų tranzito klausimas dabar nekeliamas, bet „interesas tvyro ore“",
+      "summary": "Po lapkritį įvykusio neskelbto URM politikos direktoriaus Dariaus Skusevičiaus ir Baltarusijos viceministro Igorio Sekretos susitikimo – pirmojo tokio nuo 2020 m. – prezidentas teigia, kad trąšų tranzitas nebuvo keliamas, nors Minskas jo neabejotinai tikisi. Opozicijos lyderis Laurynas Kasčiūnas sako, kad vis dar neaišku, ko siekė Minskas.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Apie tai rašė 6 portalai",
+      "context": "Lietuva 2022 m. vasario 1 d. sustabdė „Belaruskalij“ trąšų tranzitą per Klaipėdos uostą dėl JAV sankcijų. Nuo tada santykiai su Minsku tik blogėjo: buvo uždaryti pasienio punktai, o Baltarusija spaudžia atnaujinti tranzitą.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3134285/nauseda-baltarusisku-trasu-tranzito-klausimas-dabar-nekeliamas-bet-interesas-tvyro-ore"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUzJ5M1BaTWxHbnh1U09ndzBBY2NVYlAtUnROSUJVM2M5SENMSkktczNpeEVNSGh3MlNYbFpqRGUtN1BPM1hBMjdVN2xrTks3eDNzd2xVejVOZC1vM3Z6eXY3MUhNYmVNTG1leDQ0X2VtX2ZndVBFUWgzQkxJenRwQjFFdEVxVkNKWFgwdjVCbXIxUUdyYUE2RlNpZHlITGJCeDhtVU9tRTY3YlhVZFRjN1IyMk1BbS02eTFwT3Bydk5FVmM4WnZsaHZnSHN1aGxtZk5KRDlyY0o4U3c1a0d3?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/09/07/2482070-260395-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Gynybos fondo 2 mln. eurų investicija į „Pulsetto“ – tikrinama",
+      "summary": "Iš Gynybos investicijų fondo „MILInvest“ schemos 2 mln. eurų gavęs „Pulsetto“ prietaisas, 15min tyrimo duomenimis, buvo reklamuojamas neegzistuojančiais mokslo tyrimais, o du jo įrenginiai Lietuvoje uždrausti. KAM teigia dėl investicijos nesprendusi, bet kreipsis į fondo valdytoją „ScaleWolf“, o ILTE aiškinasi investicijos pagrįstumą.",
       "category": "general",
       "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "„Orlen Lietuva“ valdo vienintelę Baltijos šalyse naftos perdirbimo gamyklą Mažeikiuose. Vyriausybė ieško papildomų pajamų biudžetui, todėl svarstomi nauji mokesčiai; prezidentas gali vetuoti įstatymą, jei jis prieštarautų Konstitucijai.",
+      "context": "„Pulsetto“ – lietuviškas startuolis, gaminantis ant kaklo nešiojamą klajoklio nervo stimuliatorių, kuris esą turėjo didinti karių atsparumą stresui.",
       "sources": [
         {
           "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWXpITHUxV1JaOWpyWkg1am9uZVZaMTE2SFd5TXlhWkFnUlZHSmRHUUlXMWdJcHEyNlg4LW13Z1BQZ3VpejlDUkRoMTJpOHkwS194STNQcEYyU2hrWk0yQk5RaWZ0YkFlTGxLXzJVclVrRU43STJrME43Q3paTEpFTDBmNGdJV3JKQzZKVHNOR3JXUEdlOUYtUFZoa29vaG1EY2hvQWp6SVQ0akxoaVlybzBIbnlxMDBfMGZFQTVvZXdqNEdfTFA5b1YtSU4?oc=5"
-        }
-      ],
-      "images": []
-    },
-    {
-      "headline": "Teismų darbuotojai protestavo prie Seimo dėl mažų algų",
-      "summary": "Keli šimtai teismų bendruomenės narių ketvirtadienį susirinko prie Seimo reikalauti didesnio teismų finansavimo ir atlyginimų. Jie sako, kad už darbą, kuriam reikia teisinio išsilavinimo, mokama vos daugiau už minimumą.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 4,
-      "why": "Apie tai rašė 4 portalai",
-      "context": "",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3133221/mes-irgi-esame-teisingumo-dalis-teismo-darbuotojai-prie-seimo-reikalauja-didesniu-algu"
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3134089/kam-apie-biudzeto-lesas-pulsetto-ministerija-del-sios-investicijos-nesprende"
         },
         {
-          "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXBwQ0lwMld0M0RSR0MzZVNkdTdkSGF2YUE1OWFmX2JHN0VRSW1XcG43Z3RKQ3BFamd6MlljSUtDNEFoRmxyVVN1V2RMZEpkaVlBR3VQdHpfMktZSTBQS3BWZ1lhLWF5RUJRME5kY3FXcFVhcG56RlFLbEFkMVUxaE1iZGRfeVpxZ1NXaUFIalA4ZVZuSlB5QjlrVklFZTdKX2dvUno2TjQtNUdrdG42WQ?oc=5"
+          "name": "Verslo žinios",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY09yNFV5MGd1Zi1ud2c2bXlMNXpVZ3VNLUpONC0zb1lDT3Fmc1pqNXZ0bEtQV0dYbEZmcWIwZzFDWFZzT3Y5V3pwcXh2dkUtNGlTSWdmRWYtV2R2RjNUeGw1YzE5TzFWZ3VNV3VIX3FRZkZLTVdVc1g5bmhoTmtOLVFnclpCNlBkWWUtbmE3bG5jTmtleF9YSWY2NWM0bFhRVktyekxCZTFJYm4taWg2VjlZMFRqS1p0S3BSYlRaQ0h1UQ?oc=5"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2026/12/03/2555618-423476-1287x836.jpg"
+        "https://www.lrt.lt/img/2026/11/20/2544555-612767-1287x836.png"
       ]
     }
   ],
   "world": [
     {
-      "headline": "NSA warns AI discoveries threaten encryption; bitcoin hits two-year low",
-      "summary": "The US National Security Agency said undisclosed discoveries by leading AI companies pose 'a significant threat' to encryption and urged an immediate switch to quantum-safe cryptography; eight tech firms including OpenAI, Anthropic, Microsoft, Google and Apple told organisations to upgrade 'as soon as possible'. Bitcoin fell to a two-year low and stocks slid, though the NSA said there is no immediate, widespread threat.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 10,
-      "why": "Covered by 10+ outlets",
-      "context": "Encryption keeps bank transfers and messages private. Experts have long warned that future quantum computers could break today's encryption, and this summer the White House set 2030–2031 deadlines to switch to new methods; the fear now is that AI could find weaknesses sooner.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
-      ]
-    },
-    {
-      "headline": "Venezuelan opposition leader Edmundo González returns from exile",
-      "summary": "González, 77, landed in Caracas to crowds chanting 'elections now' after two years in Spain, greeted by ally María Corina Machado. The opposition is pushing for elections next year.",
+      "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "summary": "Bolton, 78, got six months in prison on top of a $2.25m fine for sending diary notes containing top-secret information to his wife and daughter via private accounts, which Iran-linked hackers later breached. He pleaded guilty in June and apologised in court for his past criticism of others' security lapses.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "González ran against Nicolás Maduro in July 2024 after Machado was barred; the US and many others recognised him as the winner, but Maduro claimed victory and González fled an arrest warrant. In January US troops removed Maduro, who is now jailed in New York, and an interim government under Delcy Rodríguez runs the country.",
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Bolton was Trump's national security adviser in his first term until he was fired in 2019, then became a fierce critic and wrote a memoir about his time in the White House. He was charged over classified material in his diary notes and pleaded guilty in June.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5"
+          "name": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
       ]
     },
     {
-      "headline": "Nepal declares 3,915 flood missing dead, toll rises to 5,366",
-      "summary": "Nepal formally declared dead thousands still missing after August's glacier-collapse flood, making it one of its deadliest disasters; 623 foreigners are among them. The move lets families get death certificates and compensation.",
+      "headline": "Blast at Russia's main nuclear weapons research centre kills five",
+      "summary": "A 'powder charge' self-detonated at a non-nuclear production site of the VNIIEF centre in Sarov, 370km east of Moscow, killing five workers; Russia told the IAEA no fissile material was affected and radiation levels are normal.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "In August a glacier and rock wall collapsed near Langtang Lirung, sending a wave of water, ice and debris down a valley on the Nepal-China border and washing away villages without warning.",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Sarov is a closed town considered the birthplace of the Soviet atomic bomb and remains Russia's main nuclear weapons research centre, part of state corporation Rosatom.",
       "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
+      ]
+    },
+    {
+      "headline": "Truck fire in Chinese highway tunnel kills 26",
+      "summary": "A truck's tyre caught fire late on Friday in the Jikeng tunnel near Ningde in Fujian province; the driver unhitched his cab and drove away, leaving the burning trailer, and most of the 26 dead were on a bus trapped behind it. The driver has been arrested.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 3,
+      "why": "Covered by 3 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Trump names UN ambassador Mike Waltz as White House press secretary",
+      "summary": "UN ambassador Mike Waltz will become White House press secretary on 1 January, Trump announced. The post has been empty for seven weeks since Katie Zacharia resigned after five days in the job.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Waltz was Trump's national security adviser until he mistakenly added a journalist to a Signal chat about strikes in Yemen in March 2025, after which he was moved to the UN.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3133021/per-rugpjucio-potvyni-nepale-zuvusiu-zmoniu-skaicius-padidintas-iki-5-366"
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5"
         }
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=6234ddee0bddf54412165d4703a7146d"
-      ]
-    },
-    {
-      "headline": "Norway's ruling party ousts Nobel Peace Prize chair",
-      "summary": "Jørgen Watne Frydnes will leave at year's end, the first chair in the prize's 125-year history not to have his term renewed; Labour nominated theologian Sturla Johan Stålsett instead. The committee warned about its independence, and Trump said the move proves the prize is political.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Norway's parliament appoints the five-member committee. Frydnes, who became its youngest chair in 2025, faced criticism over finances at the Utøya organisation he once ran.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU1B4NTBBdU1aWk1hQjZHWkhzeDdNMnlaME5YYlkwOFliLXlpYXpZbWZ3b0tHQjNURGg1REhuajdlY0JtaDNVUWloV1VGS0Y0SUotbkc3OWJRcmdqczF2Y0k4LVBlellBN190dlhFVWVuNU50V09zMUtZZG0xRENGSWJkazRZU3drenZlOVBn?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "EA finally shows Marvel's Iron Man game",
-      "summary": "Four years after its announcement, EA Motive released a three-minute trailer: an origin story with open-world flight over Chicago, Obadiah Stane as a foe and deep suit customisation. It comes to PS5, Xbox Series X|S and PC in 2027.",
-      "category": "gaming",
+      "headline": "First trailer for 'Spider-Man: Beyond the Spider-Verse'",
+      "summary": "Sony unveiled the first trailer for the final film of the animated trilogy at CCXP in São Paulo; Miles Morales must save his dad with help from his Prowler double, and the film opens on 18 June 2027.",
+      "category": "film",
       "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5+ outlets",
-      "context": "Motive is the Montreal studio behind the Dead Space remake.",
+      "coverage": 3,
+      "why": "Big film reveal",
+      "context": "The series began with the Oscar-winning 'Into the Spider-Verse' (2018) and continued with 'Across the Spider-Verse' (2023).",
       "sources": [
         {
-          "name": "VGC",
-          "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/"
         },
         {
           "name": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNmNZYURHXzVMMUYzTGM0NWFkeDZXMDZnRG85OEx5bXo0VjVOa2JOb19Cbkl2Q3BIT01Wa3RxX3ZnWFliQW9aOVpvTmJ3cjFFWk02dXdWSEw4WnQ0V0VtZzJacU1LdjJleHdRYklxX0tjS0prUGpLLTlnWUZURy0xSFl2akdCQmpTTTY4?oc=5"
+          "url": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/"
+        },
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/"
         }
       ],
       "images": [
-        "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "https://variety.com/wp-content/uploads/2026/12/MixCollage-04-Dec-2026-03-06-PM-4037.jpg"
       ]
     },
     {
-      "headline": "Tiger Woods shoots 77 in first PGA Tour event in two years",
-      "summary": "Woods, 50, finished five over par and last after the first round of the Hero World Challenge in the Bahamas, saying he felt like he 'was racing all day'. Matt Fitzpatrick leads on seven under.",
-      "category": "sports",
+      "headline": "Tech giants sign 10 AI principles after meeting King Charles",
+      "summary": "Nvidia, Google, Microsoft and others signed the 'Dumfries House Principles', 10 rules for human-centred AI that include keeping humans in control and that 'power should not be unaccountable'; the King warned there is 'little time to lose'.",
+      "category": "ai",
       "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Woods has had back surgeries, a 2021 car crash and a ruptured Achilles, and stepped away this year after a DUI arrest.",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "They are named after an AI summit King Charles convened at Dumfries House in Scotland in September.",
       "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/golf/articles/ckx27y6231yxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0RnQ0k4WHEyMWZwVk52YlU2S1JjcGpuRkFmZF9MekM4R0gwVDJTbHJzdExMTzhvZDJfSHhtU1FsOGY0RXVPTjlHNWlSaVlZOElNYmNYZlpmY3RrRm5tRVNTTUN1QUt1emRxaGpENmRJSUpGOUR4ckIydW12bC1ja1hLSDdOZTBLOGdWQkJqSVNZV3RkZGVpUzdFcw?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba76/live/bbc878b0-ef47-11f1-ac9e-c777e43aa98b.jpg"
-      ]
-    },
-    {
-      "headline": "China wants to stop people falling in love with robots",
-      "summary": "Proposed rules would make humanoid robots keep reminding users they are not human, require consent before physical contact and include a one-click switch to turn off their 'emotional mode'.",
-      "category": "tech",
-      "highlight": true,
-      "coverage": 2,
-      "why": "Covered by BBC and The Guardian",
-      "context": "China is the world's largest maker of humanoid robots and expects to produce over 100,000 this year.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
-        },
         {
           "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/470e/live/e45acb50-efe9-11f1-94e8-f5fc2bd6120d.jpg"
       ]
     },
     {
-      "headline": "Two intact 1,650-year-old Maya royal tombs found in Guatemala",
-      "summary": "Untouched by looters, one tomb held a jade pendant and the earliest Teotihuacan-style griddle found at a Maya site; the other held remains of over 100 people, some beheaded. The finds suggest the rival Teotihuacan civilisation brutally dominated the Maya.",
-      "category": "science",
-      "highlight": false,
+      "headline": "Lithuanian swimmer breaks Rūta Meilutytė's record",
+      "summary": "Barbora Mileišytė swam the 50m freestyle in 24.86 seconds at the US Open in Austin, becoming the first Lithuanian woman under 25 seconds in a long-course pool and beating the 25.04 that Meilutytė set in 2018.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Lithuanian sports record",
+      "context": "Rūta Meilutytė is Lithuania's Olympic swimming champion.",
+      "sources": [
+        {
+          "name": "LRT Sport",
+          "url": "https://www.lrt.lt/naujienos/sportas/10/3134278/mileisyte-pagerino-astuonerius-metus-meilutytei-priklausiusi-lietuvos-rekorda"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWMwT1o5WXFSZ0t6aHBpdGZIOUtIRkQ4Yi05UjlkUzE1eGIyRkpNcHdMRnZ4THM0Nl9CbXdVZ2NIdTlfTmdENy1TZUY4Tjd0eHZETWlzclpSX1RZcDIzbDdXV0g0QW5FQnhiZnZCYmJSd09qVGk1WS1tWDNaeFd6VVR6Z3hxd1BpRnVnWWQ3UmQzUXh4YjZUd2l3?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/08/14/2462987-975481-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "eBay pulls video game auction after bids hit $100 million",
+      "summary": "A much-hyped video game auction on eBay was pulled by the site after bidding hit $100 million.",
+      "category": "gaming",
+      "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
       "context": "",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
-        },
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUZUOTdMZTJSRXlON2RjdTVkSy1ZanJCZnlGQ2lsdXIweTl4c0Z4V1NYYmZadkwxcW5uUk45al9hYXFIcExOcnJZeGFlUlBtMDE0Wm9MOERhXzZCajBoay0yZ1JrS2JSYmFfT3pkSnZua0tHeHc3Wk5WSTNKSGFqbGZZcTd5NllKSjBYYTVaUmsxcHNSNTRr0gGXAUFVX3lxTE1HTXpzak5oUzRxYXBTNnZoZlF6cW41MnJCZ2FDdGhiT01rVU14NHFsR041d0hpY1kxNTVwMFBNVW5FUzdDbm04cGh3LTZSTlpLZzZoTkllUy1xRURDM1BOWG5WQkpELVRiV05fOFBqSV9aczltMlpDNGtNdnFYR2pEdk1CZk15Q1pfUk1lMVNyMDU3cmtpSWc?oc=5"
+          "name": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2dTT3YxdlYxU2pwdldMLWZDTG1vUUs2QVVLQjhHLUtXSkhyNTBpVEtkaUgxUzlfSFl4SnczNlJyMHdnc0FQdnUwT0FMcGxtcjJsLW1PQjUxdnlaMGZGOHI2SFhKZWt4RTVjbFpJRXVBcUVsSzNTWGJkZXJfcUZ2bkJaelJ6azdfZzZsdk1BN2xxOFcwTHZla3FYb0FERnZJbW9wb2d5YWxOanU5d2c?oc=5"
         }
       ],
-      "images": [
-        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
-      ]
+      "images": []
     }
   ],
   "events": [
-    {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
-      "when": "Šią savaitę",
-      "where": "Kino teatras „Pasaka“",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "Pasaka",
-          "url": "https://www.pasaka.lt/repertuaras"
-        }
-      ]
-    },
-    {
-      "title": "„Daddy Was a Milkman“",
-      "when": "Gruodžio 8 d., 19:00",
-      "where": "LVSO koncertų salė",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "bilietai.lt",
-          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
-        }
-      ]
-    },
     {
       "title": "Paulina Paukštaitytė koncertas",
       "when": "Gruodžio 11 d., 20:00",
@@ -325,26 +304,42 @@
       ]
     },
     {
-      "title": "France and UK host 40-nation talks on Russia's shadow fleet",
-      "when": "Today",
-      "where": "France/UK",
-      "scope": "global",
+      "title": "Almodóvaro „Karčios šventės“ – premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/prancuzija-ir-jk-rengia-derybas-del-kovos-su-rusijos-seseliniu-laivynu-57-2820938?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
         }
       ]
     },
     {
-      "title": "The Game Awards, with an expected Witcher 4 showing",
-      "when": "Next week",
-      "where": "Online",
+      "title": "Abu Dhabi Grand Prix, F1 season finale",
+      "when": "Sunday, 6 December",
+      "where": "Yas Marina, Abu Dhabi",
       "scope": "global",
       "sources": [
         {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Deadline for Gadi Eisenkot to form a new Israeli government",
+      "when": "Sunday, 6 December",
+      "where": "Jerusalem",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+        },
+        {
+          "name": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTVPZUIxbk5tX1pBcGZDei1mOHVzeEc4MmxnOHgyNEhVcUtnQUJFb1h0dFBMMUNURFpQb2l3NmVfRndwcGVkSHBWSC04b1I5Njg0OWg5bUpzeTNSUmtLNlAtNnZveFE5SXFNMnJpMnJUVHZZTjJNcVMyUlZpWmtJdEdVdkdneTVEalo2TjhvSC1xQ1lwYkNTdS1TWDAzYXJKLUc3UFduRUpVWkx1NkJTekxfXzBfY3M?oc=5"
         }
       ]
     }
@@ -353,138 +348,83 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "A Russian drone hit a shopping centre in Kyiv's Obolon district, killing at least five as the capital was bombed for a third day; Kyiv holds a day of mourning today. Germany will send more IRIS-T air-defence missiles after the strike near its embassy.",
-      "context": "Russia launched its full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Ukraine pushed Russian troops back from Kyiv that spring, and the war has since become a grinding front-line fight with heavy Russian missile and drone attacks on cities; Putin has rejected all ceasefire proposals.",
+      "update": "Russian ballistic missiles hit homes in Kyiv on Friday evening, killing at least two people and wounding at least 11, after days of strikes on the capital. Trump said it is up to Poland and Ukraine whether to shoot down Russian missiles over Ukraine; the Kremlin threatened 'symmetrical measures'.",
+      "context": "Russia launched its full-scale invasion of Ukraine in February 2022, after annexing Crimea in 2014. Kyiv held off the initial assault, and the war became a grinding front-line fight in the east, with Russia regularly bombing Ukrainian cities and energy infrastructure. US-led peace efforts have so far failed to stop the fighting.",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
         },
         {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/atnaujintas-rusijos-smugiu-ukrainoje-auku-skaicius-57-2820910?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/donaldas-trumpas-del-raketu-peremimo-spres-kyjivas-ir-varsuva-57-2821816?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5"
         }
       ],
-      "images": [
-        "https://i.guim.co.uk/img/media/9c22c7d65ea006718807e991feb077b4d867b80a/0_0_4516_3613/master/4516.jpg?width=700&quality=85&auto=format&fit=max&s=5dfbb44cfc3fe884632538f83dcd0262"
-      ]
+      "images": []
     },
     {
       "id": "nvidia-ceo-affair",
       "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "In a three-hour Senate hearing Jensen Huang admitted chips are being smuggled into China via customers but denied knowing Alice Huang was a spy; Sen. Warren said he lied and should be referred for prosecution, and Trump backed a congressional probe.",
-      "context": "Huang's affair with Alice Huang, a former executive at Malaysian chip buyer Megaspeed and an alleged Chinese spy, came to light this autumn. He resigned as CEO, but Nvidia's board reinstated him 11 days later at Trump's urging; Megaspeed is under US investigation for diverting Nvidia chips to China.",
+      "update": "Released transcripts show Huang said 'I do not recall' 138 times and 'I do not know' 122 times in nearly 12 hours of closed-door House testimony; committee chairs accused him of 'wilful blindness'. Nvidia delayed its quarterly SEC report, admitting control failures and blaming the 'tone at the top', and Huang faces the House intelligence panel on 10 December.",
+      "context": "In late October it emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, a Megaspeed executive suspected of spying for China. He resigned on 12 November but returned 11 days later after Trump intervened. The scandal widened into questions about Nvidia chips being smuggled to China, and this week he was grilled in both the Senate and the House.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
-      ]
-    },
-    {
-      "id": "saudi-houthi-fighting",
-      "title": "Saudi Arabia-Houthi fighting",
-      "update": "Syria's navy chief and three other Syrian officers were killed at a Saudi base, which Syrian officials blame on a Houthi missile strike; the Houthis also claimed attacks on Riyadh's airport, an oil pipeline station and a power plant.",
-      "context": "The Iran-backed Houthis seized Yemen's capital in 2014 and a Saudi-led coalition intervened in 2015. Fighting flared again this year alongside the US-Iran war, with Houthi missiles hitting Saudi cities and Syria sending military advisers after a November defence pact with Riyadh.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
       ]
     },
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "Washington says its naval blockade has cost Iran over $33 billion and believes Tehran is 'running out of time'.",
-      "context": "Tensions between the US and Iran over Tehran's nuclear programme and regional proxies escalated into open war this year, with fighting spreading to shipping in and around the Strait of Hormuz and a US naval blockade of Iran.",
+      "update": "A US F-16 went down in the Strait of Hormuz, likely hit by a surface-to-air missile according to a US official; the pilot ejected near Oman and was rescued by a US drone boat. Iran said its seven conditions for reopening the strait are non-negotiable.",
+      "context": "The war began on 28 February 2026, when the US and Israel launched a joint attack on Iran. A preliminary deal to end it and reopen the Strait of Hormuz in June collapsed within weeks as Iranian attacks on shipping resumed and the US reinstated a naval blockade of Iranian ports. Talks on Iran's conditions for reopening the strait have since stalled.",
       "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWDlscE5JN1BNeEpXX0JsSXJhOVdOUUF3TnN3azVwTXN0UlZtdnQ1MUk4OENOOENMVGNzV3RyTllHNExCMi1qUUUxX29OSVBqTVlZRUpCT3FEb085Y09qekpOWWlva2ZFRGlDRTNtRVpRYXI1aGRMYjRja045bndxMkNJRGxJa1A2ZEQtS2NxQWRNOGhzcGc5Q0lR?oc=5"
-        }
-      ],
-      "images": []
-    },
-    {
-      "id": "gaza-war",
-      "title": "Gaza war",
-      "update": "The US commander of the International Stabilization Force said 500 troops could deploy to Israeli-held areas of Gaza within 60 days. Floods displaced over 4,900 families and a five-year-old boy drowned.",
-      "context": "The war began after Hamas's attack on Israel on 7 October 2023, followed by a devastating Israeli offensive. A nominal ceasefire under Trump's peace plan came over a year ago, but Israeli strikes have since killed over 1,400 Palestinians and reconstruction has not started.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
-        },
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUFDUjNPX3JiRlp6NWcyMkk5T1RtZDV3Yk1ya0JGRTM3aGlfUXNJa2h3ZVFIZ3JJSkNrR2t3bGFEY0RWZ2xFUUpTNTZjeEdWaHY4NEdwTHZpOXdSZjFWTzY4bTJ1VXpqUWFNMUQ5RzJRaG9rNHpiWTdhS2RzcVhMMV82UkNhWEV2VEFsY3ZsVTVoUjR4UmhyNXlsX0ZpREpHVHBUelBLMTBLZnFPSnRQSUtTLU_SAboBQVVfeXFMT1dtdnZiRS1ucVB2SjI0eG9WU2pESlRDcEstY2lZbHRBYzlDTDZBdUJINVFqaW1TVU81TDB0N2t4VVd2d3ZRREZQMlhIOHN0Rnd6alhTNTNBNFI5YkQ5MFFPLWlHMnBqM1JhTUpRZF83Vm1qeEwxbWpZQk9RSExUZDdjTzBCVFZfdzQwNklHQUdkNXZLMHh5SEppeHdLaW9oVHp2MmRmQ0ZHQjAyOVJuOHZ0VnM1eXF3QzJB?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/924d/live/b2527c00-ef23-11f1-99a1-253766e7ad8b.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+        "https://i.guim.co.uk/img/media/666e7dcd1a6fb50eaa1c41d249f340d6af5b0854/411_0_2388_1912/master/2388.jpg?width=700&quality=85&auto=format&fit=max&s=0523b1129eec62fb9d81f5962a8531f4"
       ]
-    },
-    {
-      "id": "israel-west-bank",
-      "title": "Violence in the West Bank",
-      "update": "Israeli settlers tried to burn St George church in Taybeh, the West Bank's only fully Christian village, and attacked another church; Pope Leo called it racist and Israel's president condemned it.",
-      "context": "Israel has occupied the West Bank since 1967, and settlements there have grown steadily. Settler violence against Palestinians rose sharply after the Gaza war began in 2023 and has now spread to Christian sites.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3132321/vakaru-krante-ispuoliai-pries-baznycias-rodo-nauja-naujakuriu-terorizmo-eskalacija"
-        },
-        {
-          "name": "Responsible Statecraft",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jVVhGYUZFS1hUWEFFX2JYMmVWT3FZQncyWG5GTC1XSThLTEVMWUxrNjFjUi1MYThfcWZRWUlEbHFZTmQydnBDTkxlWXd0MUJQckczQ0FpUDlxb1pnaGV5MFlYbkt2UQ?oc=5"
-        }
-      ],
-      "images": []
     }
   ],
   "quiet_ongoing": [
+    "Saudi Arabia-Houthi fighting",
+    "Gaza war",
+    "Violence in the West Bank",
     "Sudan civil war",
     "Cyber-attacks on European refrigeration systems",
     "Protests across France and Europe",
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 592,
+    "items_read": 606,
     "feeds": 31,
     "feed_problems": [
       "Lrytas: HTTPError: HTTP Error 403: Forbidden"
