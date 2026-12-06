@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:03:37+00:00",
+  "weather": {
+    "min": 1,
+    "max": 3,
+    "precipitation_mm": 1.3,
+    "wind_max_kmh": 13,
+    "code": 51,
+    "rain_from": "19:00",
+    "text": "Vilniuje 1…3 °C, dulksna, krituliai nuo 19:00."
+  },
+  "fact": {
+    "text": "In a 1980 NFL game, Green Bay kicker Chester Marcol had his field goal blocked, grabbed the ball himself and ran it in for the winning touchdown.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Green_Bay_Packers"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Fort Hood execution",
+  "heads_up": [
+    "Sekmadienį keliuose galimas plikledis – vairuotojams patariama būti atsargiems."
+  ],
+  "lithuania": [
+    {
+      "headline": "Žemaitaitis sieks Vilniaus mero posto",
+      "summary": "„Nemuno aušros“ lyderis Remigijus Žemaitaitis paskelbė kandidatuosiantis į Vilniaus merus kitų metų savivaldos rinkimuose ir vesiantis partijos sąrašą į tarybą; laimėjęs žada atsisakyti Seimo nario mandato ir atlikti miesto finansų auditą.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "R. Žemaitaitis „Nemuno aušrą“ įkūrė 2023 m., kai dėl antisemitinių įrašų jam buvo pradėta apkalta. 2024 m. Seimo rinkimuose partija tapo trečia ir pateko į valdančiąją koaliciją. Kitąmet ji pirmą kartą dalyvaus savivaldos rinkimuose; Vilniui dabar vadovauja konservatorius Valdas Benkunskas, kuris siekia perrinkimo, o mero posto siekia dar daugiau nei dešimt kandidatų.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3135147/zemaitaitis-sieks-vilniaus-mero-posto"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/remigijus-zemaitaitis-sieks-vilniaus-mero-posto-56-2822060?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/04/07/2362534-588184-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "„Telia“ atleis 107 darbuotojus",
+      "summary": "Užimtumo tarnybos duomenimis, „Telia“ įmonės nuo sausio iki kovo planuoja atleisti 107 darbuotojus.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "„Telia“ – viena didžiausių telekomunikacijų bendrovių Lietuvoje.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUZSNG5kX0dxdlJlNE83U3JFb1pEdEk5bkhtbHptOE1MZlp2LWJLQTNJcUt0Q01lWHJlNkNNM0daQVBqcTJWcnlnS0t6X1BzTzZ4WnZub1dReTEteU9GcWxaM2NpNHRDOEdrbTJVYkNzaF82aDFaMEwtUnNlQy15Y3BEZ3kzbWdvd3ZlU0JHWjliSFE0X25DVFlhNmRwdDc0SFFPajlCaGFzWFpNdGYyMDVLaU1ILVo2T1RoQkhHU1MwRWROTzk5UFVn?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "„Freedom24“ valdančiai įmonei – kaltinimai sukčiavimu",
+      "summary": "Investavimo platformą „Freedom24“ Lietuvoje valdanti įmonė sulaukė kaltinimų sukčiavimu.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 3,
+      "why": "Apie tai rašė 3 portalai",
+      "context": "",
+      "sources": [
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX3J3OUw5Z1U0SzItUk9yd0pRMG01NEZWWlA1cWFwWjRGbkxlMTZpWVEyN2VRVkFiNTVtLThhN3ZFZm9KQ1N4dHk2clZzZmJUM3FhLWw3MXh1UW9ZbGxOUXBKYWNEcDU5UHFmdnhpTWtvMUY0dnlTYVpZS3Y1SjZ4WmFqcTMxSm5iQTVucm9IQTA4LTQ2emZhOGZNcll1T2kzeW0tR1ZUTU5qbC1zYl92TjludkVFZW90MzlVRkdVVUg4MEVuMy1JWXFn?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "world": [
+    {
+      "headline": "US military executes Fort Hood gunman by firing squad",
+      "summary": "Nidal Hasan, who shot dead 13 people at Fort Hood in Texas in 2009, was executed on Saturday by 14 volunteer soldiers, four with live rounds, after his last appeal failed; it was the first US military execution since 1961 and the first military firing squad since 1945. Fifty-five victims and relatives watched, and Trump called it 'an act of justice'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 9,
+      "why": "Top story on BBC and Google News",
+      "context": "Hasan, a former army psychiatrist, was sentenced to death by court martial in 2013; Defence Secretary Pete Hegseth pushed for the firing squad, and a plan to livestream it was dropped after criticism.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+      ]
+    },
+    {
+      "headline": "MI6 chief warns of AI risks and says over 600,000 Russian soldiers have died",
+      "summary": "Speaking at the Doha Forum, MI6 head Blaise Metreweli said more than 600,000 Russian soldiers have died in Ukraine and 1.6 million have been killed or wounded, with about 50,000 lost each month. She warned of 'catastrophic risks' from AI and rising Russian cognitive warfare, but said conflict with Russia is not inevitable.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Metreweli became the first woman to lead MI6 in 2025. She cited this week's fake Russian story about a UK-French plan to seize Kaliningrad as an example of disinformation.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3135146/britu-zvalgybos-vadove-ukrainoje-jau-zuvo-daugiau-kaip-600-tukst-rusijos-kareiviu"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jk-zvalgyba-nuo-invazijos-pradzios-ukrainoje-zuvo-daugiau-nei-600-tukst-rusijos-kariu-57-2822064?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=700&quality=85&auto=format&fit=max&s=625580b843d5fac74f5f57c6b153b62d"
+      ]
+    },
+    {
+      "headline": "Militants kill eight, including three foreigners, at Pakistan mine",
+      "summary": "Separatists from the Balochistan Liberation Front stormed the Reko Diq copper and gold mine and took hostages; eight people, one Australian, two South Africans and five Pakistanis, were killed and 14 wounded. Co-owner Barrick suspended all operations, and Pakistan blamed India, which denied it.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Baloch separatists have fought Pakistan's government for decades, saying the resource-rich but poor province gains little from its minerals. Groups like the BLA and BLF often attack police, railways and foreign-linked projects. Reko Diq, one of the world's largest untapped copper deposits, is central to Pakistan's hopes of attracting foreign investment.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3135026/pakistano-kasykloje-ikaitais-paimta-apie-30-zmoniu-tarp-ju-du-australai"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/pakistano-kasykloje-kovotojai-nuzude-astuonis-ikaitus-tarp-ju-trys-uzsienieciai-57-2822052?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+      ]
+    },
+    {
+      "headline": "Hezbollah launches political campaign as protests turn violent",
+      "summary": "Hezbollah leader Naim Qassem said the group will protest 'indefinitely' but will not confront the army, after four days of protests over the government sending 13 people to trial for smuggling explosives. More than 80 soldiers and security personnel have been injured in clashes in Beirut.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Hezbollah was badly weakened by its 2023–2024 war with Israel. In March 2026 it fired at Israel during the US-Israel war on Iran, and Lebanon's government banned its military activity and vowed to disarm it. Israel still occupies a strip of southern Lebanon and says it will leave only once Hezbollah disarms.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "OpenAI and Anthropic find weaknesses in internet cryptography",
+      "summary": "OpenAI and Anthropic said weaknesses they found in the mathematics of internet encryption while testing unreleased models prompted this week's NSA warning; they say there is no immediate threat but will move their own systems to post-quantum cryptography in the first half of 2027.",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Post-quantum cryptography is a newer kind of encryption designed to resist future quantum computers; it does not share the flaws found.",
+      "sources": [
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg"
+      ]
+    },
+    {
+      "headline": "Fortnite live event breaks concurrent player record",
+      "summary": "The Out of Time live event, with a Drake performance, drew Fortnite's biggest-ever player count and launched Fortnite Infinite: winners now carry their loadout into another live match, and a first-person battle royale mode arrives for a limited time.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Fortnite turns 10 in 2027; Epic blamed a drop in engagement for layoffs in March.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+        },
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTVfeUc4NnZ2dkFDZEE2WF9fYnBhX2JabkdBWUh6Mnd0VFphR094N2dzMXNOYzMtZjhBRjJjR1lTZ2g4Rll1WFlXeWZjNGxmcTl3UXdVUnhIRUtwUzdDTWpOSlB0RWJVLUlYTDl3cDRjRloxX2Rad1N4ZnJ3X3p3OW5NZmNqWUJhRFlESlBzb0Voc3RtcWxzWWJ3YkRCOFJmV29ySXF6M1RxWElZUkhsTEVIVlNXSWxPS1NQalFKLXBTRU5LNnZj?oc=5"
+        }
+      ],
+      "images": [
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100"
+      ]
+    },
+    {
+      "headline": "Fan protest delays Man United game, then they win",
+      "summary": "Fans protesting against the club's owners blocked Manchester United's team bus at Carrington for three and a half hours, delaying the Coventry game by 95 minutes; United then won 3-1, their first league win since August and Pochettino's first as manager.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Fans are angry about the club's debt, ticket prices and a planned £2bn new stadium.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg"
+      ]
+    },
+    {
+      "headline": "Dominika Banevič wins breaking world silver",
+      "summary": "Lithuanian breaker Dominika Banevič won silver at the breaking world championship in Paris.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Lithuanian sports success",
+      "context": "Banevič, known as Nicka, is one of the world's top breakers.",
+      "sources": [
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOengzR1FudXNtZDNmM1UzOFliTk0zNFpyUTVuX1FxdEJsTzZCblRkQVVUdC1CQ3lWdVR0cWxYc2VvdVlISldQeTY1eHV0cVNWc1JmbGU1cVYxOFg3QVoyRzVaa1F2c29zam8wZGhYblNFekpoZ3lHYmp4cF9hMjdHbTByRU8yMDdINnpnelBiMXdkTTFhekN4WUFXMThTSWpCR09VaG5GYUY2WHhXTk1LczF5MA?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "events": [
+    {
+      "title": "Paulina Paukštaitytė koncertas",
+      "when": "Penktadienį, gruodžio 11 d., 20:00",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "Abu Dhabi Grand Prix, F1 season finale, Isack Hadjar on pole",
+      "when": "Today",
+      "where": "Abu Dhabi",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Deadline for forming Israel's new government",
+      "when": "Today, 6 December",
+      "where": "Israel",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Golden Globe nominations announced",
+      "when": "Monday, 7 December",
+      "where": "Los Angeles",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Russian missiles and drones killed at least 12 people across Ukraine on Saturday, four in Kyiv, and targeted the Kaniv hydroelectric dam; a drone hit people at Zaporizhzhia's Christmas tree, injuring five, including two small children. CIA chief John Ratcliffe said Putin is unlikely to consider a peace deal until spring.",
+      "context": "Russia launched its full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Ukraine pushed Russian troops back from Kyiv and later from Kharkiv and Kherson, but since 2023 the front has been largely static, with Russia striking cities and energy sites. US-led peace efforts in 2025–2026 have not produced a deal.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/cza-vadovas-ivardijo-kas-galetu-priversti-putina-sesti-prie-derybu-stalo-57-2822124?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3136003/karas-ukrainoje-ukraina-nakti-atakavo-rusijos-chemijos-gamykla-tveres-srityje"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/3e826a1e2d28f01c599e344ee96bbfca1c9970d6/0_0_5624_4500/master/5624.jpg?width=700&quality=85&auto=format&fit=max&s=5c71ea7a3db19b8b396c8d590547c550"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Iran's Revolutionary Guards said five tankers using 'unauthorised routes' in the Strait of Hormuz were hit by explosions and fires, after several attacks on tankers off the UAE. The CIA chief said Iran will lose all its oil revenue by the end of the year.",
+      "context": "The US and Israel went to war with Iran in February 2026. Iran responded by closing the Strait of Hormuz, a key route for the world's oil, and has set conditions for reopening it. Gulf states have pushed for diplomacy as attacks on shipping continue.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "A Houthi ballistic missile targeted a port on Saudi Arabia's Farasan Islands, causing minor damage, and the Saudi-led coalition launched a new operation against the Houthis.",
+      "context": "The Iran-backed Houthis seized Yemen's capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015 to back the government. A truce from 2022 largely held until July 2026, when fighting resumed as part of the wider Middle East war.",
+      "sources": [
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3135089/raudonosios-juros-uosta-saudo-arabijoje-atakavo-husiu-raketa"
+        },
+        {
+          "name": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/05/2557275-960082-1287x836.jpg"
+      ]
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "Israel says it killed Nafez Sabih, head of Hamas's military wing, in a strike on a residential building in Gaza City; at least four people died.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people. Israel's offensive has since killed more than 74,000 Palestinians, according to Gaza's health ministry. Ceasefires have repeatedly broken down, and Israel says Sabih is the fifth Hamas military chief it has killed.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/izraelis-skelbia-gazos-ruoze-nukoves-hamas-karini-vada-57-2822116?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMDU1OTImZGF0ZT0yMDI2JTJGMTIlMkYwNiwyNTY1ODMxOTI=/gaza-mahmoud-shalhameisipa-mahmoud-shalhameisipa-6b14fe59e99f4.jpg"
+      ]
+    }
+  ],
+  "quiet_ongoing": [
+    "Nvidia CEO's affair with alleged Chinese spy",
+    "Violence in the West Bank",
+    "Sudan civil war",
+    "Cyber-attacks on European refrigeration systems",
+    "Protests across France and Europe",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 524,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "AP: HTTPError: HTTP Error 503: Service Unavailable",
+      "VGC: no recent items"
+    ]
+  }
+}
