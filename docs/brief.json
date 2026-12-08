@@ -1,276 +1,302 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:03:44+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:03:34+00:00",
   "weather": {
-    "min": 2,
-    "max": 4,
-    "precipitation_mm": 0.0,
-    "wind_max_kmh": 18,
-    "code": 3,
-    "rain_from": null,
-    "text": "Vilniuje 2…4 °C, debesuota."
+    "min": 1,
+    "max": 3,
+    "precipitation_mm": 6.7,
+    "wind_max_kmh": 20,
+    "code": 71,
+    "rain_from": "10:00",
+    "text": "Vilniuje 1…3 °C, sniegas, krituliai nuo 10:00."
   },
   "fact": {
-    "text": "The Rollie Eggmaster, a gadget that cooks eggs into tubes, came with a recipe book one reviewer called \"a dossier of culinary hate crimes\".",
+    "text": "In December 2013 Metallica played a concert in Antarctica, making them the first band to have performed on all seven continents.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Rollie_Eggmaster"
+        "url": "https://en.wikipedia.org/wiki/Metallica"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "Netanyahu era ending",
+  "widget_headline": "Troop pullout threat",
   "heads_up": [
-    "Sinoptikai įspėja apie pustymą ir galimą pūgą kai kuriuose regionuose.",
-    "Gruodį ugniagesiai lankysis namuose ir tikrins priešgaisrinę saugą."
+    "„Grinda“ perspėja: Vilniuje gali gausiai prisnigti, keliai bus slidūs.",
+    "Nuo sausio brangs dyzelinas ir dalis kitų prekių, perspėja ekspertai."
   ],
   "lithuania": [
     {
-      "headline": "Lietuvos ir Baltarusijos diplomatai susitiko dėl tranzito",
-      "summary": "Lietuvos ir Baltarusijos diplomatai surengė susitikimą, kuris vertinamas kaip galimas pirmas žingsnis atnaujinant tranzitą tarp šalių.",
+      "headline": "„Kilo“ akcininkas Burgaila atsiprašė ir traukiasi iš pareigų",
+      "summary": "Didžiausias „Kilo Group“ akcininkas Tadas Burgaila atsiprašė vartotojų ir gydytojų bei traukiasi iš grupės valdybos pirmininko ir visų jos įmonių valdybų po tyrimo, atskleidusio apie 90 išgalvotų gydytojų ir tūkstančius netikrų atsiliepimų reklamose. Vadovas Žygimantas Surintas neigė slaptą rinkodaros schemą.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Santykiai su Baltarusija aštrūs nuo 2020 m., kai Lietuva parėmė Lukašenkos režimo nepripažinusią opoziciją. 2021 m. Minskas per sieną ėmė stumti migrantus, Lietuva pastatė tvorą ir uždarė dalį pasienio punktų, o 2022 m. sustabdė baltarusiškų trąšų tranzitą per Klaipėdą. Pasienio perėjų uždarymai ir tranzito ribojimai tapo nuolatiniu ginčo objektu.",
+      "coverage": 6,
+      "why": "Apie tai rašė 6 portalai",
+      "context": "„Kilo“ – sveikatos produktų grupė, 2025 m. uždirbusi 404 mln. eurų; „15min“ ir šešių užsienio redakcijų tyrimas apie jos reklamas paskelbtas šį rudenį.",
       "sources": [
         {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHR6QzUtc2pBOU1TNE05TXI2RjNOcS16ajJDOVRtcWgwSHdYUzZCNVozb3U5aVZDTmpmeW15MTJ0ZWQ3RmsyMjRNVjJGRlVnOEFfRF9DM1Z0ejFxLWc0Rm0wdnd2ZjhJOG1EZzUzQnlDejhkM3NTS3o1RjFvVWdqQ3hGTTExY2RtLXBBSWNZeFVGVndZTnc2cEo4VUZjdi14ZGlnUWxMVFlTbEtsNThJLXVZcjhXSzhMbzBnSEFMYmM?oc=5"
-        }
-      ],
-      "images": []
-    },
-    {
-      "headline": "Politikai kritikuoja Taivaniečių atstovybę dėl apmokėto interviu",
-      "summary": "Seimo URK pirmininkas Remigijus Motuzas pavadino kišimusi į vidaus reikalus tai, kad Taivaniečių atstovybė finansavo „Delfi“ projektą, kuriame jos vadovė Constance Wang teigė, jog atstovybės uždarymas pakenktų Lietuvos reputacijai ir kad Taipėjus nekeis jos pavadinimo.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "2021 m. Vilniuje atidaryta atstovybė su žodžiu „Taivaniečių“ pavadinime supykdė Kiniją, kuri sumažino diplomatinius santykius ir ėmė blokuoti lietuviškas prekes. Dabartinė valdžia siekia santykius su Pekinu atkurti, todėl spaudžia atstovybę pakeisti pavadinimą, o Taipėjus atsisako.",
-      "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/nekorektiska-gincu-ikarstyje-taivanieciu-atstovybe-finansuoja-lietuvos-ziniasklaidos-projekta-56-2822472?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        }
-      ],
-      "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsMTAxMHg1MTcsNjE2MzQ0LG9yaWdpbmFsLCxpZD02MjQyMDAwJmRhdGU9MjAyMSUyRjExJTJGMTgsMjcyNDA1NDIwNQ==/taivanieciu-atstovybe-61963373a6b06.jpg"
-      ]
-    },
-    {
-      "headline": "Automagistralėse greitį bus galima didinti iki 140 km/val.",
-      "summary": "Automagistralėse leistiną greitį bus galima padidinti iki 140 km/val., o keliuose atsiras trys nauji kelio ženklai.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Šiuo metu automagistralėse paprastai leidžiama važiuoti iki 130 km/val.",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWkR0NUlDYlRLNlRZUWtxb2xmLWxIN1FCQ3g3cXNCZTlJX1VTNG5yaGgxMjVOZmluSnpCVmJqTGJoUmg4ZUs0YUNzS0tiZjVoRjFxU2dBSEhGSnpQYmFYRXJ4X0V2OUlCWmEzOVVXTXNOcnlCeWRFSUl6bDJmX0toSGJHcWtuYmt6NnpUQVpuSTh1ajdSSU9sT0hfUUZ3VUIxLW5BcFdZYlZBMjFQMkNWX09wdlFiMmlXU1Y5cFpYUVZ4Zw?oc=5"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3137222/kilo-group-s-largest-shareholder-apologises-over-misleading-product-ads"
         },
         {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVB5NXJBdXEyZUVuSDdNRDNLTUY4R0VZUmpCaS1qVlp6UmRneGtMNUFfekc4TDQweXZPN21HeDZTbzNlLXJtNUJERHlqZ0hVb1dSVWhnbjRzNmctX2xHYThNREdkTFpoc2NFN2kzQU5JVnFpVllpS3Z0OTVEdTVHaDE4OHZscExBZFA1cFc1aF92dzN1eGQwcjM5ZU9kVUIzQUh0VFlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3NMOW9XN3dueWhGUUstZkZiMmZQSW1DbDZSQVcyX0tzTlhNcjZkUlBVTy1TT1h2a3ZMNFhVUXhNZWpvcHJvZVk5WFZZdmwwWE5yUUJzVGpNS1ZqR3RUV0tDNERJMTctY010eE8wcmRtUVhucTZMa3lYTm9FQlBJSkFTNm9icUU3X3JBbTZKUGtzcjlLWF9WT3ppVzQxY3N4M3NZSlJoWUI3VVVKQU41WW9MdUc?oc=5"
         }
       ],
-      "images": []
+      "images": [
+        "https://www.lrt.lt/img/2026/11/20/2544607-1163-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Seimo narys prašo premjero patikrinti valstybės investiciją į „Pulsetto“",
+      "summary": "Konservatorius Vytautas Juozapaitis prašo premjero Mindaugo Sinkevičiaus įvertinti, kodėl buvusio viceministro Edvino Kerzos vadovaujamas fondas „ScaleWolf“ investavo 2 mln. eurų, iš jų beveik 1,5 mln. valstybės lėšų, į „Pulsetto“, o Kerza vėliau tapo bendrovės valdybos pirmininku. Jis klausia ir apie galimus ryšius su socialdemokratais.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Apie tai rašė 6 portalai",
+      "context": "„Pulsetto“ gamina klajoklio nervo stimuliatorius, o jos pagrindinė akcininkė – skandalo apimta „Kilo“ grupė.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3137126/juozapaitis-kreipesi-i-premjera-del-fondo-scalewolf-investiciju-skaidrumo"
+        },
+        {
+          "name": "Lietuvos Respublikos Seimas",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3R21Ybkc5TXY1azdPVUYxMHZiRWRvTGFhQjNnanhYZGtUbjNkSDcxV0g0UUV1NXhBcVRkTkJ1VVU5X0Rfdk9qVHZTd2tidG9hTGhaOHBGVE1KZGFqOFVhd20wVGhTZ29xOHlpX3FR?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/01/28/2300235-567736-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "MRU nerado plagijavimo Skaistės disertacijoje",
+      "summary": "Mykolo Romerio universitetas, ištyręs 2016 m. apgintą Gintarės Skaistės daktaro disertaciją, nenustatė plagijavimo ar kitų etikos pažeidimų, tik neesminius citavimo trūkumus, kuriuos rekomendavo ištaisyti.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Gintarė Skaistė – konservatorė, buvusi finansų ministrė; skundas dėl jos disertacijos gautas rugpjūtį.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3137163/tyrima-atlikes-mru-nenustate-akademines-etikos-pazeidimu-gintares-skaistes-disertacijoje"
+        },
+        {
+          "name": "15min.lt",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMVoyOFRlWUwtek93NFc4bUhWT3ZyZ3A0WGY0T2E0My1JanFidWlDdWFpamY4TGIzSTJtWjFISTkwTDNEYnBWY0hUdjFyOUpoUXBrU2pZSE1iS0tfSEdUY19IVHpTOGZTNXVzMHdwSkdWZFhaM1FxSFVaY2hUenkyMkJHajFfU3BPNFRSNUV3T3pXSE1temZuSnBWd3k0NWxNVmI0eEhpWXRzVkZTNGMzU2NaRDdLZWF3ZEtwY09uZzVHY3lYeENza216RGdXQVlMajBFYVhmQ1NtSFV2VEE?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/02/05/2307292-898374-1287x836.jpg"
+      ]
     }
   ],
   "world": [
     {
-      "headline": "Eisenkot forms government set to unseat Netanyahu",
-      "summary": "Gadi Eisenkot told President Herzog he has formed a minority 'emergency government', which needs a simple majority in a Knesset confidence vote within seven days; talks with ultra-Orthodox parties continue.",
+      "headline": "Pentagon readies Europe troop pullout and Ukraine aid halt if US shuts down",
+      "summary": "Defence Secretary Pete Hegseth drafted a directive to halt all US support to Ukraine and begin pulling some of the 80,000–100,000 US troops out of Europe if Congress fails to pass a funding bill by Friday's 11 December deadline. Trump made the same threat on Truth Social, blaming Democrats.",
       "category": "general",
       "highlight": false,
-      "coverage": 9,
-      "why": "Covered by 9 outlets",
-      "context": "Netanyahu has led Israel almost continuously since 2009. In October's election his Likud bloc won 53 seats against 48 for Eisenkot's Yashar and three allied parties, but President Herzog gave Eisenkot the first chance to govern after Arab-led parties, with a record 19 seats, backed him. Eisenkot, a former army chief who left Netanyahu's war cabinet in 2024, broke a deadlock when six lawmakers from Naftali Bennett's faction defied their leader to join talks.",
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Republicans control Congress until January but need Democratic votes to pass funding; Democrats, who won a landslide in November's midterms, want to cut money for the Iran war. Trump has overseen the three longest shutdowns in US history, including last year's 43-day one, and has already been drawing down US troops in Europe.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
         },
         {
           "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3136152/eisenkotas-ketina-formuoti-mazumos-vyriausybe-ir-veliau-isplesti-jos-sudeti"
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3138014/pentagone-grasinimas-isvesti-jav-karius-is-europos"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
       ]
     },
     {
-      "headline": "Death toll from Nigeria village attacks rises to 98",
-      "summary": "Coordinated attacks on Berom villages in Plateau State's Barkin Ladi area on Thursday and Friday killed at least 98 people, with 11 still missing and over 1,000 homes destroyed; the governor banned motorcycles after 5pm.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 3,
-      "why": "Covered by 3 outlets",
-      "context": "Plateau State, in Nigeria's Middle Belt, has seen years of deadly clashes between mostly Christian farmers and mostly Muslim Fulani herders over land, water and grazing. Climate change has deepened the competition, and each side blames the other for the latest killings.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWpIT09Pcno2OWdzMmJ6Q2Y1bEJsZmVDYUF1QXNpdzNoc0VSRnRsSjQzc091UFdic0FoampabjhOS19lclNkVGZGZC1oQ2RWZ1d0bGZmS25NNnh2bjRRTlZJOFliZnBiNVU1MzJKVTRjeVZfUGFZR1pDNUVUbzcwbHVkWlFxdGdUXy1pVEFrTGlONDJvYmRpNHAtdy13QU5Fc25LVV9STmE?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg"
-      ]
-    },
-    {
-      "headline": "Fire in Chinese road tunnel kills 26",
-      "summary": "A truck's tyres caught fire in a tunnel in Ningde, Fujian province, and the smoke killed 26 passengers on a long-distance bus stuck behind it; the truck driver, who unhitched the burning trailer and drove off, was detained.",
+      "headline": "Far-right AfD could take power in a German state for the first time",
+      "summary": "Saxony-Anhalt's parliament votes on Tuesday on a new premier; the AfD, with 39 of 83 seats, needs three extra votes for its candidate Ulrich Siegmund, while the CDU, SPD and Greens have united behind the CDU's Tamara Zieschang to stop him.",
       "category": "general",
       "highlight": false,
       "coverage": 6,
       "why": "Covered by 6 outlets",
-      "context": "",
-      "sources": [
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3136013/per-gaisra-kinijos-susisiekimo-tunelyje-zuvo-26-zmones"
-        },
-        {
-          "name": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC1VMnNkMGZoX1BWeEhSQ2hKNWhNWXVhQWg3QnVJWjBPeVp1WVp2eHNGWGNJUVdlbG9TVTNHakJhc0FvRGstbnNRbFVQZTloSXRxcmNuSHFrN3VhMmFQc1BuVTNaOFpWQUtOZmx6VFJBWmZnd3otYWV3YTlGaVRnZXNLM181Ri14N1BCWVdWalRVbl9kVnF0T1NnWQ?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/01/14/2288265-810699-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Search for missing MH370 resumes",
-      "summary": "Ocean Infinity has resumed searching the southern Indian Ocean for the Boeing 777 that vanished with 239 people in 2014, in a 60-day effort; it gets $70m only if it finds the wreck.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Flight MH370 disappeared on 8 March 2014 between Kuala Lumpur and Beijing. A multinational search ended in 2017, and Ocean Infinity's attempts in 2018 and 2025 found nothing.",
+      "context": "The anti-immigration AfD was founded in 2013 and has grown fastest in Germany's former communist east, where it is classed as right-wing extremist in several states. Mainstream parties keep a 'firewall' against working with it. In September it won nearly 44% in Saxony-Anhalt, just short of a majority.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
         },
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3137058/malaizija-paskelbe-atnaujinusi-dingusio-lektuvo-skridusio-reisu-mh370-paieskas"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/prie-vokietijos-zemes-vairo-pirma-karta-nuo-naciu-laiku-gali-stoti-krastutiniai-desinieji-57-2823384?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f62/live/d7c70cb0-f25e-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "headline": "Tesla and SpaceX call off mega-merger",
+      "summary": "Tesla and SpaceX, each worth over $1 trillion, ended talks on what would have been one of the biggest mergers in history after failing to agree on valuation. Tesla shares fell 11.8%.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Both companies are led by Elon Musk; they set up special committees in October to explore a tie-up after SpaceX merged with xAI in February.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
+      ]
+    },
+    {
+      "headline": "UK social media ban for under-16s to start in May 2027",
+      "summary": "Under-16s in the UK will be barred from social media accounts from 26 May 2027; services like YouTube, TikTok, Instagram and Reddit are expected to be covered, and platforms that fail to comply face fines of up to 10% of global revenue. Games, messaging and music apps are exempt.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 4,
+      "why": "Covered by 4 outlets",
+      "context": "The UK follows Australia, which became the first country to ban under-16s from social media in December 2025.",
+      "sources": [
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Man City ruling says chairman approved £920m 'sham' deals",
-      "summary": "The unredacted 958-page Premier League judgement says City inflated finances by £920m, mostly via £830m of disguised sponsorship, and was 'left in no doubt' chairman Khaldoon Al Mubarak approved it; City's appeal may start the week of 14 December.",
-      "category": "sports",
-      "highlight": true,
-      "coverage": 4,
-      "why": "Covered by 4 outlets",
-      "context": "An independent commission found City guilty in September of breaching financial rules; only a 40-page redacted summary had been published.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkFINDFiZkV6cDJYd0JLZlBfRVF1WjRIdE1WeG9sdlpWRkZveXlQMG41cHF5bHJDYnRlTmg2M0FPVWJlSHEzR1JMMGg3SnhZWXBKRndhRUZpYUV1U3E5dzZLdmhUSG04aEd4U3ZPc0dzaVd4VGs2RzZrRXNQcUFRSGRQSkZ3Z21ESmczZWVUc3h3OVQ4dUV2N0RrX3ZYM1E?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg"
-      ]
-    },
-    {
-      "headline": "YouTube demonetizes AI-generated music",
-      "summary": "YouTube will exclude fully AI-generated tracks from subscription payouts and extend its likeness-detection tool to singing voices, so artists can flag AI imitations.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 1,
-      "why": "Major platform policy change",
-      "context": "Tidal and Deezer already removed most fully AI-made music from their royalty pools.",
+      "headline": "NASA's Roman telescope sends its first images",
+      "summary": "NASA released the first seven images from the Nancy Grace Roman telescope, including a 10-gigapixel view of the Milky Way's centre; its field of view is 100 times larger than Hubble's or Webb's and it could find over 100,000 exoplanets.",
+      "category": "science",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Roman launched on 30 August for a five-year mission studying dark energy, dark matter and planets beyond the Solar System.",
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
         }
       ],
       "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0,0,100,100"
       ]
     },
     {
-      "headline": "James Russell, uncredited father of the CD, dies",
-      "summary": "James T. Russell came up with storing music digitally and reading it with a beam of light in 1964 and patented it in 1970, but Sony and Philips, who launched the CD in 1982, never credited him.",
-      "category": "tech",
+      "headline": "'The Odyssey' leads Golden Globe nominations",
+      "summary": "'The Odyssey' led the 2027 Golden Globe film nominations with nine nods and 'Beef' topped TV with five; Zendaya, Sandra Hüller and Michelle Pfeiffer were among actors nominated twice.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominees-actors-multiple-nominations-1236771188/"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTU0Q0pheF9ST2dHRUNVV0g0QlNpWEpwd3ViR183QW5uM1pWUXZjdFBLaGJiaVFLa0lRdkNZYVJjRm1BTkwyWmtVbXNiUW4yRG84aEoxT01uMjFVNHBWX3oyQktPU0NyR3g2UDNPVndKNklOTlRlWWpqMlVjbm9mYW9kR0ZCcHVzcDdZMTdpZWV1Z2JPLU1ONFRYZnVpU0dMWXVIUUQ0ajRYdkdxamfSAbMBQVVfeXFMUEQ4aTREVUhSQURFeUFCQ0hSZjY4MHRnR1FjYXoxaWVTZmhnbjduX1RPV2hBYXQ5N2V1LWltY1R2UGo5ZlBKeWk1YkJ3ckVULS0wWTF3UDYtalVnOVlZRk5HTkxSVG1PdWs5MV9DdDZxQjdBV0RrQi1hYU81YTRGQ0MzYU9EWkZoSExKWnlYa1ZCdHZKUE1KdTc0V2E5ZndDdWNpWVpaQi1fSWVNN0o5ZUEtdEU?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "New York Times buys Letterboxd for $330m",
+      "summary": "The New York Times is buying film-rating site Letterboxd for $330 million in cash, its biggest deal since The Athletic; Letterboxd, with over 35 million members, stays free and keeps running from New Zealand.",
+      "category": "film",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
       "context": "",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
         },
         {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrTThucmpTaGVkZWYzOUVSMlJaUGYtOTJXRzEySGluRWRya2c1cEI2OHhoa1hRVHk0WGptdjhPa1MtTWMyRVFEa0ZGUVZZRHFlanVrN2xueTdiV0tsaDdIZGloTS1ORlVySGw1cWFyM0NqYk8w?oc=5"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "Bethesda lets terminally ill fan play The Elder Scrolls 6 early",
-      "summary": "Bethesda gave a terminally ill fan a chance to play The Elder Scrolls 6 before release.",
-      "category": "gaming",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "The Elder Scrolls 6 is Bethesda's long-awaited next fantasy role-playing game, first teased in 2018.",
-      "sources": [
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ25RWkRqQ2ZHSVJmRzhCU1hwY0t1azhWTzg1UE1nOEJiY29TcVZNZUpndHU2UG5mR3VqZ09VSGcxeDdDRVgwTmhqaUhvQ3gtYTB1LS0yZ2lzamVobXJGNU9nWXJFekh4Vnd0R3NSRVNmSnRYbnVSamkwbE0tcGgtWjZhdW03dWZtOUpHcE0zNXFjVWZ0TUw4R01rY2pYZw?oc=5"
+        },
         {
-          "name": "Polygon.com",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uTE5tOHJiakZSZVJBOFYyeGVGcDQzUU0wWXRnRDBuMWR4Z28wTElxWkg1V0VBRXl0ekpULVdDaC1xMzlRbFd0bkpFWGpKZWl2eFZIMVVBTDI2REVKcGt0WmpEQ2t1bEk?oc=5"
+          "name": "The Economist",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkNJazlvRU1pU2lGU0p3c3lVS2ktd3hNcXdkakdUTS1HNmE4bFdpamdwbFU1SWU5azJVcVZXRGNTcjA0blRaaWM2aWctWXBnRWlMSS1Dc2Y1SGNJWWlPdEwyRW1UVURfN3ZPYWZFUjhKWGZrLWItQ29JLXluY3lWWlpScU84X2NEaTFGaWhqRERLLUdPLUNONGhXRQ?oc=5"
         }
       ],
       "images": []
+    },
+    {
+      "headline": "Retatrutide beats tirzepatide in head-to-head obesity trial",
+      "summary": "In Eli Lilly's 80-week phase 3 trial, people with obesity on retatrutide lost 29% of their body weight on average, versus 23.5% on tirzepatide (Zepbound).",
+      "category": "science",
+      "highlight": false,
+      "coverage": 1,
+      "why": "Biggest result yet for weight-loss drugs",
+      "context": "Retatrutide mimics three gut hormones, one more than tirzepatide; Lilly makes both drugs.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+        }
+      ],
+      "images": [
+        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg"
+      ]
     }
   ],
   "events": [
     {
-      "title": "„Daddy Was a Milkman“",
-      "when": "Antradienis, gruodžio 8 d., 19:00",
+      "title": "„Daddy Was a Milkman“ koncertas",
+      "when": "Šiandien, 19:00",
       "where": "LVSO koncertų salė",
       "scope": "vilnius",
       "sources": [
@@ -282,7 +308,7 @@
     },
     {
       "title": "Paulina Paukštaitytė",
-      "when": "Penktadienis, gruodžio 11 d., 20:00",
+      "when": "Penktadienį, gruodžio 11 d.",
       "where": "Arena Vilnius",
       "scope": "vilnius",
       "sources": [
@@ -293,7 +319,7 @@
       ]
     },
     {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "title": "Almodóvaro „Karčios šventės“ – premjera",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -305,34 +331,34 @@
       ]
     },
     {
-      "title": "Golden Globe nominations announced",
-      "when": "Monday, 7 December",
-      "where": "Los Angeles",
-      "scope": "global",
-      "sources": [
-        {
-          "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/watch-2027-golden-globes-nominations-livestream-online-1236769197/"
-        },
-        {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/"
-        }
-      ]
-    },
-    {
-      "title": "US Federal Reserve rate decision",
+      "title": "US Federal Reserve interest-rate decision",
       "when": "This week",
       "where": "Washington",
       "scope": "global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Knesset confidence vote on Eisenkot's government",
+      "when": "Within the next seven days",
+      "where": "Jerusalem",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5"
         }
       ]
     }
@@ -341,66 +367,58 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Visiting the UK, Zelensky warned that Russia 'hates' Britain and will try to destroy its financial markets with hybrid attacks; Ukraine's army chief said the front has stabilised, with Russia gaining under 20 sq km in November, so there is no reason for concessions.",
-      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Kyiv repelled the attack on the capital, recaptured territory in late 2022, and the war then settled into a grinding front in the east, with Russia pounding cities and energy infrastructure. US-led efforts to broker peace talks have so far failed.",
+      "update": "During Zelensky's visit to London, PM Andy Burnham said the UK will give Ukraine a significant new package of Storm Shadow long-range missiles next month; NATO chief Mark Rutte estimated Russia has lost about 700,000 soldiers.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022, after annexing Crimea in 2014. Ukraine pushed Russian troops back from Kyiv and later from Kharkiv and Kherson, but the front has since turned into a grinding war of attrition. Western countries have supplied weapons and money while US-led peace efforts have repeatedly stalled.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3136157/ukrainos-kariuomenes-vadas-frontas-stabilizavosi-nuolaidu-rusijai-daryti-nereikia"
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3137371/burnhamas-per-zelenskio-vizita-jk-tieks-ukrainai-tolimojo-nuotolio-raketas"
         },
         {
-          "name": "The Telegraph",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmd4Qk4wT3BjVU1IeTBlZmZUUE9WWTRqcndHeTVVci1NNnBIWlVwbVdMaXBITEtLR3FSbXR3cjloUEc2UWtkRk9QTzg5QmxwblpkNEo3eWE5Tm1DNTRNWHk0RXpNY3N4QmdKU2tiWmNyQmxwNzkzc3UwQjlHMFdYNTdJTzN2NEdqVmpxU09NUTJNNmhN?oc=5"
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdWx4b1VQejNEVFEtWHNCSVhNMTJ6bHh3YkdwSXhrbUFqNFVBQ1RXZE1GZUFodEJNaFdjSXZPQzllZ1M5QkdkSFZHVW85WmY0MXcwVkI1b2M2QmxibFB5M1RyRTRXeWFacXMweEpiSjJOVEkyeVRWUjVaYmNnbkhXQkpmdW9RQmlRQ19Oel9pZGptdHMxdEJKQTNiYWdyOUEybmJSRWJMUFA0UWcxVG9Za2UydGc1VmFRdVdmeS1GNHNZeVFJ?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7ba/live/7405ab90-f1fb-11f1-b9ff-8defe6d40c34.jpg"
+        "https://www.lrt.lt/img/2026/12/07/2558399-480268-1287x836.jpg"
       ]
     },
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "US Central Command said the F-16 lost near the Strait of Hormuz on Friday was downed by 'incorrect targeting' from another US aircraft; the pilot was rescued by a drone boat. The US also disabled an Angola-flagged tanker trying to break its blockade of Iran.",
-      "context": "The war began on 28 February 2026, when the US and Israel launched a joint attack on Iran. A preliminary deal in June to end it and reopen the Strait of Hormuz collapsed within weeks after Iran resumed attacks on shipping and the US reimposed a naval blockade of Iranian ports.",
+      "update": "Iran's Revolutionary Guards claim to have captured the US drone boat that rescued the F-16 pilot, posting video of it beached; Iran also said three oil tankers hit mines in Hormuz, and Trump said the US no longer needs to deal with Tehran.",
+      "context": "Tensions over Iran's nuclear programme turned into open conflict when the US and Israel struck Iran. Since then the US has blockaded Iranian shipping and fighting has centred on the Strait of Hormuz, a key route for the world's oil.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
+        "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
       ]
     },
     {
       "id": "saudi-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "A Houthi drone hit Riyadh's 267-metre Al Faisaliah Tower, causing limited damage and no injuries, and the group also struck a power plant on Farasan Island, calling it retaliation for a Saudi strike on Sana'a.",
-      "context": "Yemen's Iran-backed Houthis seized Sana'a in 2014 and a Saudi-led coalition intervened in 2015. A truce held for several years, but it broke down recently, and the Houthis have since hit Saudi oil sites, airports and skyscrapers.",
+      "update": "The Houthis said Saudi air raids on Monday killed nine people in Sanaa and three other provinces, and a Houthi missile was intercepted over Riyadh on Monday night.",
+      "context": "The Iran-backed Houthis seized Yemen's capital Sana'a in 2014, and a Saudi-led coalition intervened in 2015. A truce from 2022 largely held until fighting resumed this year, with the Houthis now striking targets inside Saudi Arabia.",
       "sources": [
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3137027/jemeno-husiai-smoge-saudo-arabijos-dangoraiziui-ir-elektrinei-raudonosios-juros-saloje"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
         }
       ],
       "images": [
@@ -408,59 +426,56 @@
       ]
     },
     {
-      "id": "sudan-civil-war",
-      "title": "Sudan civil war",
-      "update": "A drone strike on 4 December on a vehicle carrying civilians home from a community event in West Kordofan killed 23 people, including five children; the RSF-led alliance blamed the army and said 30 died.",
-      "context": "Sudan's army and the paramilitary Rapid Support Forces have been fighting since April 2023 in a war that has killed tens of thousands and displaced millions. Both sides increasingly use drones, which the UN says killed over 1,100 people in the first half of this year.",
+      "id": "nvidia-spy-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Nvidia delayed its quarterly SEC filing over 'material weaknesses' tied to Jensen Huang's undisclosed affairs and its shares fell nearly 6%; an investor sued the board, and Huang returns to Congress on Thursday for a closed-door hearing.",
+      "context": "It emerged in recent weeks that Nvidia CEO Jensen Huang had an affair with Alice Huang, who is alleged to have spied for China. Congress questioned Huang and Nvidia's top lawyer, while the company's China chip sales came under scrutiny.",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/sudane-per-drono-smugi-zuvo-23-zmones-57-2822474?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3137030/sudane-per-drono-smugi-zuvo-23-zmones"
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
         }
       ],
       "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMDY4MTAmZGF0ZT0yMDI2JTJGMTIlMkYwNywzODYzMTg3NjQy/smugio-padariniai-kordofane-afp-6b164b6db29db.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
       ]
     },
     {
-      "id": "nvidia-spy-affair",
-      "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "US Attorney General Todd Blanche said there is no evidence Nvidia broke criminal laws, while the FBI is reportedly investigating Alice Huang for foreign-agent violations.",
-      "context": "The scandal broke after reports that Nvidia CEO Jensen Huang had an affair with a woman alleged to be a Chinese spy. Huang was grilled by House and Senate committees this week, with Senator Elizabeth Warren suggesting he lied to Congress, amid probes into how Nvidia servers reach China.",
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "The worst storms of the winter flooded or damaged at least 103,600 tents of displaced Palestinians, and local authorities declared over 1,000 camps disaster areas.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people and taking hostages. Israel's offensive devastated Gaza and displaced most of its people. A ceasefire under Trump's peace plan halted major fighting in October 2025, but almost all of Gaza's 2 million people remain in tents and damaged buildings in about a third of the territory.",
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmV5d2F4N3hOT2ZVYXdjZU94ZmpDY2piTFZwcnlfcHNSanNpZkEteldYMmI0OTZiWm80RlJOVTJYaS0xSlVVSnV5aHM4eUY0YzM0SEZVOHlnSXpQek1QdV9wX19WMkJmRnRRX1RFSXBnVzlhYi02bFY0NGtmZkZxRkZ0QjlTa0xWUWtrXzVkREJhdTJBekZpVFFscVZzMzRSX01aeHU5aEtpaVRfMVdkUXNCdzNzRm8?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
         }
       ],
-      "images": []
+      "images": [
+        "https://i.guim.co.uk/img/media/99e1233375f4889725444592e94ed5b46938893e/560_0_5600_4480/master/5600.jpg?width=700&quality=85&auto=format&fit=max&s=8c84a8e68a7588e25d01bf5b0864cc6a"
+      ]
     }
   ],
   "quiet_ongoing": [
-    "Gaza war",
+    "Sudan civil war",
     "Violence in the West Bank",
     "Cyber-attacks on European refrigeration systems",
     "Protests across France and Europe",
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 516,
+    "items_read": 595,
     "feeds": 31,
     "feed_problems": [
-      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
-      "Google News Top: HTTPError: HTTP Error 503: Service Unavailable"
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
 }
