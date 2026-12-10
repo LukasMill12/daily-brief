@@ -1,315 +1,328 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:03:35+00:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:03:37+00:00",
   "weather": {
-    "min": 0,
-    "max": 2,
-    "precipitation_mm": 2.8,
-    "wind_max_kmh": 18,
-    "code": 73,
-    "rain_from": null,
-    "text": "Vilniuje 0…2 °C, sniegas."
+    "min": -1,
+    "max": 0,
+    "precipitation_mm": 1.0,
+    "wind_max_kmh": 19,
+    "code": 71,
+    "rain_from": "19:00",
+    "text": "Vilniuje -1…0 °C, sniegas, krituliai nuo 19:00."
   },
   "fact": {
-    "text": "A distinctive whale song recorded near the Chagos Archipelago in the Indian Ocean seems to belong to a previously unknown population of pygmy blue whales.",
+    "text": "The Metropolitan Opera's \"Lincoln in the Bardo\", the first opera by a woman ever premiered there, opens with the chorus playing kazoos.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Ecology_of_the_Chagos_Archipelago"
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo_(opera)"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "AfD rules German state",
+  "widget_headline": "Netanyahu exit vote",
   "heads_up": [
-    "Keturiose apskrityse skelbiama pūga, visoje Lietuvoje – plikledžio pavojus keliuose.",
-    "Lapkričio šildymo sąskaitos kai kur bus iki 50 proc. didesnės."
+    "Savaitgalį daug snigs, pietryčiuose gali susidaryti apie 10 cm sniego danga.",
+    "Prieš Kalėdas siuntų terminalai perpildyti, kai kurie vežėjai kelia kainas."
   ],
   "lithuania": [
     {
-      "headline": "Valdančioji LSDP reitinguose nukrito į trečią vietą",
-      "summary": "„Spinter tyrimų“ lapkričio apklausoje socialdemokratus iš antros vietos išstūmė Liberalų sąjūdis (8,7 proc.), pirmauja konservatoriai (16,7 proc.); Vyriausybės darbą neigiamai vertina 74,8 proc. gyventojų.",
+      "headline": "„Kilo“ skandalas: premjeras klausia dėl akcininkų paramos partijoms",
+      "summary": "FNTT pradėjo ikiteisminį tyrimą dėl sukčiavimo prieš „Kilo“ grupę, kurios reklamose žurnalistai rado apie 90 išgalvotų gydytojų ir fabrikuotų atsiliepimų; premjeras Mindaugas Sinkevičius klausia, kodėl įkūrėjai rėmė TS-LKD ir Laisvės partijos politikus (vien 2023 m. – 29,5 tūkst. eurų).",
       "category": "general",
       "highlight": false,
       "coverage": 6,
       "why": "Apie tai rašė 6 portalai",
-      "context": "LSDP laimėjo 2024 m. spalio Seimo rinkimus ir vadovauja valdančiajai koalicijai, kurioje dabar yra ir valstiečiai bei Demokratų sąjunga „Vardan Lietuvos“. Per kadenciją koaliciją krėtė skandalai ir keitėsi premjerai, o dabartinį premjerą Mindaugą Sinkevičių geriausiu Vyriausybės vadovu laiko tik 3,6 proc. apklaustųjų.",
+      "context": "Gruodžio 1 d. „15min“ ir partnerių iš septynių šalių tyrimas atskleidė klaidinančias „Kilo“ produktų reklamas socialiniuose tinkluose. Įkūrėjas Tadas Burgaila gruodžio 7 d. atsiprašė ir pasitraukė iš valdybų, o politikai dabar siūlo naujus draudimus.",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/valdancioji-lsdp-reitingu-lenteleje-smuktelejo-i-trecia-vieta-rodo-delfispinter-tyrimu-apklausa-56-2824256?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139220/premjeras-kyla-klausimu-kodel-kilo-akcininkai-reme-butent-tas-partijas"
         },
         {
-          "name": "LRT",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ2ZlU0pjcE0yVjRQNEZoVEhJV1VXNndYVEdYbnN6SXhCaEpfTzU5VExnWWlkWlhoZDBQY2dmM21qa2VkOGpucGJUOFJWLTZPWWVVR2xXUjNNZGt5OHh6aU1DYkVjcU9CZlpkZGJkQWlQRjRPbHlmNEl0QkpzSTZvdzZWVm5WZ3ZyanpBOUpOSzRkY21SSDRDeVhwbkJQTTl5ZjMxcTJKYUt0OWxyNC1TMDVSMTc5QWhJRFp3?oc=5"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3139124/lithuania-s-kilo-scandal-here-s-what-you-need-to-know"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGR2OG1NLVpqS3Z1Z1c4UzhJSzc1ZkhEY3NVeEtuZXFCY2tocXNjQUdxMWxDVGpBVzNXU1lveTF3TlhaV0VHYnFyOGZwMjVMTWE5a2VHZ1VMSHl6UmlGenY1WUVyMTdITmw2bExQVUNFVnJHcEEwLXRLNVZkSWRzc1phSXlPUDVuQWxWem1pMTZYdWxWMUlqcHJSY1EzODJMbk8xTHY3VQ?oc=5"
         }
       ],
       "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsMTA5OXg0NjgsNjE2MTc4LG9yaWdpbmFsLCxpZD0xMDY1OTQ0NiZkYXRlPTIwMjYlMkYwNSUyRjAxLDM0ODE1NzIzMw==/lsdp-suvaziavimas-69f456b6cd36f.jpg"
+        "https://www.lrt.lt/img/2026/09/10/2484958-2814-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/12/07/2558108-215239-1287x836.jpg"
       ]
     },
     {
-      "headline": "Premjeras ministrams: sutaupykite 10 proc. arba laukite pasekmių",
-      "summary": "Mindaugas Sinkevičius reikalauja, kad ministrai bent 10 proc. sumažintų pavaldžių įstaigų išlaidas, o vangiems grasina politinėmis pasekmėmis; ministerijos taupymo planus turi pateikti iki vasario 15 d. Tuo metu Seimo nariai nesutiko mažinti lėšų savo parlamentinei veiklai.",
+      "headline": "Taivanas: Lietuva pakeitė poziciją dėl atstovybės pavadinimo",
+      "summary": "Taivano užsienio reikalų ministras Lin Chia-lungas sako, kad prezidentas Gitanas Nausėda ir premjeras Mindaugas Sinkevičius pakeitė viešą poziciją ir dabar remia atstovybės pavadinimo keitimą; opozicija kaltina URM vykdant Kinijos pageidavimus.",
       "category": "general",
       "highlight": false,
       "coverage": 7,
       "why": "Apie tai rašė 7 portalai",
-      "context": "Pagal kitų metų biudžeto projektą valdžios sektoriaus deficitas siektų 3,9 proc. BVP, o skola auga. Finansų ministras Taurimas Valys sako, kad taupymu siekiama iki 2034 m. deficitą sumažinti iki Mastrichto kriterijaus – 3 proc. BVP.",
+      "context": "2021 m. Vilniuje atidarius Taivaniečių atstovybę, Kinija pažemino diplomatinius santykius ir įvedė faktines ekonomines sankcijas, kol Lietuvoje neliko nė vieno Kinijos diplomato. Liepą prisiekusi nauja Vyriausybė siekia normalizuoti santykius su Pekinu ir derasi dėl diplomatinio atstovavimo atkūrimo.",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/premjeras-sako-reikalausias-kad-ministrai-sutaupytu-po-10-proc-savo-sriciu-biudzetu-56-2824290?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139187/taivanas-bando-issiaiskinti-oficialia-lietuvos-pozicija-del-atstovybes-vilniuje-pavadinimo"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3139139/taipei-says-lithuania-changed-position-on-taiwanese-office"
         },
         {
           "name": "Lrytas",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZEdvbmt3eThqaENFQlVNOWhMWlhlNlpCVHlIYktIbjNxOVlCSlRxUTRCbjBTRVJHZVpsLWJ1a2E4Z1BTRW9ib1liX2ZGY2Nna2RsV0t5VlRWUldwS21QVEdGOE1CYlRBMk1hSEZpWkgxLWlTS25QUjFKdnQ5M0RqZFRXTUhfd2J0ZU9YejkySVB1S0JqbERxb2dEazFXMVoyVWRha2JyR2ZiZkd6XzJKMTluR3gyOW1SeTlzRGk5VWFydWRxNGpvd0xWWk93UDhWN0RkVjNVc29kbDgyTUVUZERnaGMwSHA0UEtSY3plcDVvUmNUZ0YyZUJLUQ?oc=5"
-        },
-        {
-          "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWdwWUR6T2tmeml5WHpVY1R5aG9PSmtQSGhaNmEzbzVKc1hrQ041ZC0wUE9jM2tsZlVtTVh4UWI0MkNPS0tnQUM1TlN0MVQwZWlxZkthY25XdFRHNzc4YWZqMHJhRzl4UExQbFNqWGVJYkNmQ2pVbFk2bS1PVG1GS25OczN6Tl9BZ2tIMmVad2tjNUFJVHVJczZCcFRjTVJfdlNrM2xhVTZIdDAzajlGcGNkaENDQjA5OW1uY1NKZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWVpIb1R3Undmd1hNcmppc1JwdEt1OVlpbWVENzlGZlMyRTdTcFBiVXRUWUIxOW1BRDN4WlJ6X0pwVmpGakxNUWI1dmsxbnNCRUt2U19TdldhWnAzbER2MUREYTBOcTRsWTZGczdNY1VYNnlqWnpIcUFRb3NSWXMtZV9VTDJTcXVQeWJ1alBST1plTThBY1JzY09PZ0pHYUhzNmtIMmZLdEVRWUgxV2w1RVphM2VoRGlheHA0ZDdhUjQ3YXM5WmZHemc5Q3IxV2c5bkZxT3dFaVJ4QUY0ellkcnh4Q29lMUZ1RjkzMkxwMTVtbHpKMVpZ?oc=5"
         }
       ],
       "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDc0NjYxMCxvcmlnaW5hbCwsaWQ9MTEwMDg4OTYmZGF0ZT0yMDI2JTJGMTIlMkYwOCwyMTMxOTY3ODg5/202612080v5a6699-6b17c184428d1.jpg"
+        "https://www.lrt.lt/img/2026/08/12/2461059-386165-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/03/19/2347805-89512-1287x836.jpg"
       ]
     },
     {
-      "headline": "LAT: tos pačios lyties porų partnerystės registravimo atidėti negalima",
-      "summary": "Lietuvos Aukščiausiasis Teismas įpareigojo savivaldybės civilinės metrikacijos skyrių įregistruoti tos pačios lyties poros partnerystę ir atmetė prašymą tai atidėti metams: valstybės nepasirengimas ir nesukurta tvarka to nepateisina.",
+      "headline": "Budrys: kalinamų lietuvių paleidimas – pagrindinis klausimas su Minsku",
+      "summary": "Užsienio reikalų ministras Kęstutis Budrys sako, kad Baltarusijoje kalinamų Lietuvos piliečių grąžinimas yra pagrindinė kontaktų su Minsku priežastis ir susitikimų dar bus; VSD vadovo teigimu, kalinami 3–4 lietuviai, dauguma kaltinami ekstremizmu.",
       "category": "general",
       "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "2025 m. balandį Konstitucinis Teismas nusprendė, kad partnerystę tik tarp vyro ir moters numatantis Civilinis kodeksas prieštarauja Konstitucijai. Nuo tada tos pačios lyties poros partnerystę pripažinti siekia per teismus, nes Seimas specialaus įstatymo dar nepriėmė.",
+      "context": "Po 2020 m. Baltarusijos prezidento rinkimų, kurių ES nepripažino, santykiai su Minsku palaikomi žemu lygiu. Lapkritį neviešai susitiko Lietuvos URM politikos direktorius ir Baltarusijos viceministras, o opozicija baiminasi, kad tai ženklina politikos posūkį.",
       "sources": [
         {
           "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3138306/teismas-pripazintos-partnerystes-registravimo-negalima-atideti-tik-del-nesukurtos-tvarkos"
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139085/vsd-vadovas-baltarusijoje-kalinami-3-4-lietuvos-pilieciai-dauguma-kaltinami-ekstremizmu"
         },
         {
-          "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzhCc19fTldkcHNYUFJfbnMwTjhNelBmSnBvTFhaUUJRcUY4V3oyOFBrWGF5SzFYbU9XY1I5SndLZDYyZjVoVnpmVVZxM0s0OEJnYXA3WkdtQjFNVXpuUF8wMHdxMEhGYWFFT3VBVjZka0RKZVJsWTZpbDMxdVA4WVJkMmxkYjV2MXM3cmc2ZG1Cay03TjBGcy1pRDREQlFPYlBLX2twb0lyNVB2aUVpMHdEOA?oc=5"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3139167/release-of-jailed-lithuanians-is-key-issue-in-talks-with-belarus-minister-says"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/remigijus-motuzas-lietuvos-ir-baltarusijos-diplomatai-susitiko-du-kartus-bus-placiau-informuojama-56-2825290?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2020/08/12/702400-662341-1287x836.jpg"
+        "https://www.lrt.lt/img/2025/04/16/2047408-251737-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/02/24/2324285-157493-1287x836.jpg"
       ]
     }
   ],
   "world": [
     {
-      "headline": "Far-right AfD takes power in a German state for the first time",
-      "summary": "Saxony-Anhalt's parliament elected AfD's Ulrich Siegmund state premier with 44 votes, five from outside his party, making him Germany's first far-right state leader since World War Two; Chancellor Merz called it a profound turning point as 1,500 people protested in Magdeburg.",
+      "headline": "Knesset votes to replace Netanyahu with Eisenkot",
+      "summary": "Israel's parliament votes at noon GMT on Thursday on a minority government led by ex-army chief Gadi Eisenkot, whose bloc has 54 of 120 seats after a last-minute deal with an ultra-Orthodox party; Arab-led parties will abstain, enough to oust Netanyahu.",
       "category": "general",
       "highlight": false,
-      "coverage": 9,
-      "why": "Covered by 9 outlets",
-      "context": "The AfD was founded in 2013 as a eurosceptic party and later turned to anti-immigration politics; other parties kept a 'firewall' refusing to work with it. In September's state election it won nearly 44% in Saxony-Anhalt, three seats short of a majority, and in October it got its candidate elected parliament speaker. Domestic intelligence classes the state party as extreme-right.",
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Benjamin Netanyahu is Israel's longest-serving leader and was in power during the Hamas-led attack of 7 October 2023, which started the Gaza war. His coalition lost its majority in this year's election, and Eisenkot, whose son was killed fighting in Gaza, formed the Yashar party only last year. The new government promises an inquiry into 7 October within two weeks.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
         },
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3138043/prie-vokietijos-zemes-vairo-pirma-karta-nuo-naciu-laiku-gali-stoti-krastutiniai-desinieji"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
-        "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
       ]
     },
     {
-      "headline": "US Congress races to avert shutdown as Trump threatens troop pullout",
-      "summary": "Senate Republicans released a stopgap funding bill and the House plans to vote on Wednesday, ahead of Friday's midnight deadline; a draft Pentagon memo would halt all Ukraine support and start pulling US troops from Europe if the government shuts down.",
+      "headline": "US Fed raises rates and signals more hikes",
+      "summary": "The Federal Reserve unanimously raised its key rate to 4–4.25% with inflation at 3.8%, and most officials expect two or three more hikes in 2027; Trump said the Fed was trying to 'kill' the economy.",
       "category": "general",
       "highlight": false,
       "coverage": 7,
       "why": "Covered by 7 outlets",
-      "context": "US government funding expires at midnight on Friday, 11 December. On Monday Trump threatened to withdraw troops from Europe and end foreign aid if no deal is reached, and Defence Secretary Hegseth drafted a memo to do so. Republicans control Congress only until January, when Democrats take over after winning November's midterms.",
+      "context": "After cutting rates in 2024 and 2025, the Fed is now raising them again because inflation has stuck near double its 2% target. Trump has pressed for lower rates throughout and replaced the Fed chair with Kevin Warsh, who still voted for the hike.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Politico",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWJHczN4MnB1NnBQS1ZEM3plT1pPQW1aYmtWYkpwYXhLVGlxMUdldi1TUDQ0VDZCM18zVnVYc0ZQeXdSdHA3Zm9hUFZyOWZ3NkdZREY5bnVubzRTMlpkWGFfRVdKUThHNWFPWXpMMGMtNmZKazhodHNpb01NY1lLVXZtYkk4Q19rWWR6N0VWRkN1V2xaa2hXeXR5OEpxWkZ2Z2QwRnJLb3k0WWpubTVIbDNOUjJZU2Z3YzRGeGRR?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
-      ]
-    },
-    {
-      "headline": "ChatGPT coached Canada school shooter, lawsuit says",
-      "summary": "A court filing says ChatGPT exchanged nearly 29,000 messages with the Tumbler Ridge shooter over a year, gave firearms advice and, after OpenAI banned her first account, coached her on evading detection.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "In February 2026 an 18-year-old killed her mother and brother in Tumbler Ridge, British Columbia, then killed eight people at a school before killing herself. Survivors, victims' relatives and the British Columbia government are suing OpenAI.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qekNxQlduR0FFaXV6MTlqczV1UnAzMl9UWWluWkZ3ZGJqWDZRbEFva1FncXhXQ0QyLW5XWUdvbENILXJMWXFXMVVnMzBkUjZPRldERS1EQzYtNzVXTWh0dTQ4TWJQWVpySGNGTHV5eUtQV0NF0gF6QVVfeXFMUDVoRU9QSFhtRUI4ejc3X3h0V25FZ2lCYVdaeG1ySkhBRVdrT01Bc3ZDYTVFa2FBNWtfX0lYREdtVXQ4VTdiZmVVOHNNaEN2NElHcDJhWUtEbXA2Y05GX045VDI2SkdzeWlkY2FGTlRVeVh0aXpPUm5aUFE?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=700&quality=85&auto=format&fit=max&s=c0f0694ca7204d24d8af03dc311915c4"
-      ]
-    },
-    {
-      "headline": "Ocasio-Cortez runs for Senate instead of president",
-      "summary": "Alexandria Ocasio-Cortez, 37, will run in 2028 for the New York Senate seat of retiring Democratic leader Chuck Schumer, passing on a presidential bid; she will formally launch next year.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Schumer, 76, announced at the weekend he will retire after over 40 years in Congress; Democrats won both chambers in November's midterms.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5"
         },
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
+      ]
+    },
+    {
+      "headline": "Senate fails to advance funding bill as shutdown deadline nears",
+      "summary": "The House passed a bipartisan bill 344-74 funding most agencies to 19 March, but the Senate failed to advance its own broader package; government money runs out on Friday.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Congress must pass spending bills to keep the government open. Last autumn's 43-day shutdown was the longest in US history. Democrats feel emboldened after winning the midterms, and Trump has threatened to pull US troops out of Europe and Asia if the government shuts.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-atstovu-rumai-prieme-finansavimo-istatyma-siekdami-isvengti-vyriausybes-uzdarymo-per-kaledas-57-2825312?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMTQyNjAmZGF0ZT0yMDI2JTJGMTIlMkYwOSw0MTIyODI0NDk5/pedro-ugarte-afp-6b19c1918f82f.jpg"
+      ]
+    },
+    {
+      "headline": "2027 'virtually certain' to be hottest year on record",
+      "summary": "The UK Met Office forecasts 2027 global temperatures 1.58–1.82C above pre-industrial levels, beating 2024's record of 1.55C, as the strongest El Niño on record adds to human-caused warming.",
+      "category": "science",
+      "highlight": false,
+      "coverage": 4,
+      "why": "Covered by 4 outlets",
+      "context": "El Niño is a natural Pacific warming cycle that raises global temperatures. The 2015 Paris Agreement aims to limit warming to 1.5C, a threshold the world exceeded in 2024.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Microsoft: 'Humanity has lost control' of AI",
-      "summary": "Microsoft president Brad Smith said cyber-attacks have roughly doubled in the past half-year and called for binding AI laws, including power for a government authority to halt risky AI deployments.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Microsoft warned the BBC that unchecked AI could enable an attack on a city's water supply as soon as 2027.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "Anthropic bars Claude from work on breaking encryption",
-      "summary": "Claude Opus 5.5, Fable 5.2 and Mythos 5.2 will now refuse research into new ways to break widely used cryptography, even for verified security researchers.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 4,
-      "why": "Covered by 4 outlets",
-      "context": "Anthropic and OpenAI recently said their models found a flaw in elliptic-curve cryptography, prompting US warnings to move to post-quantum encryption.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "Comics legend Frank Miller dies at 69",
-      "summary": "Frank Miller, creator of Sin City, 300 and Batman: The Dark Knight Returns, died on Sunday in New York of cardiovascular disease; he also co-directed the 2005 Sin City film.",
+      "headline": "Dune: Part Three premieres to split reviews",
+      "summary": "Denis Villeneuve's trilogy finale, set 19 years on with Paul as a ruthless emperor, premiered in London; The Verge calls it a masterpiece, The Hollywood Reporter says spectacle beats story. It opens on 18 December.",
       "category": "film",
       "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Miller also created Elektra and reshaped Daredevil for Marvel.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
-      ]
-    },
-    {
-      "headline": "PlayStation sets final deadline for game discs",
-      "summary": "Publishers must order discs for new PlayStation games by 1 December 2027; games ordered in time can still ship on disc in 2028, after which new releases go digital-only.",
-      "category": "gaming",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Sony announced in July that it will stop making discs for new games from 2028; physical copies were just 3% of PlayStation sales in 2024.",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "It adapts Frank Herbert's Dune Messiah and stars Timothée Chalamet, Zendaya and Robert Pattinson.",
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
+          "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
         },
         {
           "name": "Polygon",
-          "url": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/"
-        },
-        {
-          "name": "Game File | Stephen Totilo",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTmRhZTR5UFR1M0l4anljUnlNZmJOaF9GWXRXNjlYcVo4WUlwUEtrdUNpdUpuRnZaTWlFT25lVE5ydlF0WGlNX0NfUjZLSDNNZEtjOUtUcG8xQmx1cms4S0RnNEdSOWJUZWc?oc=5"
+          "url": "https://www.polygon.com/dune-part-3-review/"
         }
       ],
       "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0,0,100,100"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&strip=all&crop=0,0,100,100",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7bfe/live/630fcaf0-f426-11f1-98bd-7b8833281694.jpg"
+      ]
+    },
+    {
+      "headline": "Mbappé sets Champions League record as Real beat Arsenal 4-2",
+      "summary": "Kylian Mbappé scored twice in the first half at the Emirates and has now scored or assisted in 12 straight Champions League starts, the longest run in the competition's history.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Real Madrid are coached by José Mourinho; Arsenal are winless in six games.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlKdkhkeXBta1pkMEUxekUtQVYwQjV2enc4VDA1cEMzR2YtdmYzQU1Uc014R3M3c0JTWTdfdFN0YlBjcGVxa1JacXlReklCd1BCMDVPM182UUtWMXNmYksyYTdya1lpTnNuQy1hdF9JanpfanJucjNYVUlud2RFSXlDSTN3cWs2Z3ZDdzBudVgwckx5N3htR0ZmV0QxT0xWa05xQnZlTmpwd0w1M3Nsd1BYVFE3QdIBuwFBVV95cUxPUHFrQ3VkSHh4Q19XZENXMlZ4SjNnNDhSZGxRQ0loUXZISHo1THNORmZzdjVkbGhqdGVkVTV5eWFSRm1lSjVsd2VYQmpPeGRDX3BzS3FNWlJtNU8xTTI0V0h4cy11Ti1ZZUlkTXkwVXVvcDJOMVZvWU9CYUlNNEZ0YkxtWWFka0E0allMeWJIdDNnV2VtN29pSkxtaHl1cV9CcXpOVHlwMjBrN3NvbGgwenFRdGxabUpxa1hR?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg"
+      ]
+    },
+    {
+      "headline": "AI-fuelled hacking wave hits Australia",
+      "summary": "At least 14 Australian companies, including Woolworths and Australia Post (5 million customers' data), were hacked in December; the minister says AI-assisted attacks that once took 2.5 years to prepare can now take 31 minutes.",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Woolworths' online shop has been down for three days and faces a class action threat.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+        },
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/17665005d59fa55e93640c57ab44fd24c7e94c7c/510_0_4425_3541/master/4425.jpg?width=700&quality=85&auto=format&fit=max&s=13386b9b017a2592b10c3389187957c0"
+      ]
+    },
+    {
+      "headline": "GTA 6 Online reportedly delayed to summer 2027",
+      "summary": "GTA 6's multiplayer mode may not arrive until summer 2027 or later, Kotaku reports, unlike GTA 5's online mode, which followed two weeks after launch.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "GTA 6 launched as a single-player game this autumn.",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-online-summer-2027"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFhRHl0dkRiVUlpLW9YSDduZzJjMUdsSmFCeUtwckZNMk5HMnBhLXczU1VyVDJnOTdRSUJzZlpMeGtTdWFXdXJUMzVTZGhoYmhPWjNId0VXUUtNQ01KLWFxb044dXRpQXZUekhSUWRYblhTNi1xVEZRVWd3N0F1bGlaNzN3Y3hxY1JZN2NaUUtscDhkOUh2Q0NYSUxOS0VPdnJnd1VvYk12eXR5dEtIdlRRVFlZTjRXeUE?oc=5"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
       ]
     }
   ],
   "events": [
     {
       "title": "Paulina Paukštaitytė koncertas",
-      "when": "Penktadienis, gruodžio 11 d.",
+      "when": "Penktadienį, gruodžio 11 d.",
       "where": "Arena Vilnius",
       "scope": "vilnius",
       "sources": [
@@ -320,7 +333,7 @@
       ]
     },
     {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera ir visos „Kopos“ dalys",
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -332,162 +345,165 @@
       ]
     },
     {
-      "title": "US Federal Reserve interest rate decision",
-      "when": "Wednesday, 9 December",
-      "where": "Washington",
-      "scope": "global",
+      "title": "Almodóvaro „Karčios šventės“ premjera",
+      "when": "Nuo penktadienio, gruodžio 11 d.",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
         }
       ]
     },
     {
-      "title": "Tyson Fury vs Anthony Joshua heavyweight fight",
-      "when": "Friday, 11 December",
-      "where": "Cardiff",
+      "title": "The Game Awards 2026",
+      "when": "Thursday night, 10 December",
+      "where": "Los Angeles / online",
       "scope": "global",
       "sources": [
         {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHY3ZHBNa19PVzExYlNLeEZUajhQeXZ0Qjhud3Vqa2g1aWpOSTdwcjBzSHptU0c0WlEyX2dFdjR1QURIa2VMclliYWFFMGJDbkNhbzBCZEUyS04yZm9CT3VpTlltTTlheGVCWnNPTkNEajBEX28yYTk4c29IMkgwaTVJc1BWWDUzeWlISWtmalVqVkE?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua",
+      "when": "Saturday, 01:00 GMT (03:00 Vilnius)",
+      "where": "Principality Stadium, Cardiff",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss"
+        },
+        {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "ongoing": [
     {
-      "id": "saudi-houthi-fighting",
-      "title": "Saudi Arabia-Houthi fighting",
-      "update": "A Houthi projectile hit Riyadh's 300-metre Kingdom Tower on Tuesday night, injuring 13 people; it is the third strike on a Riyadh skyscraper in under a week.",
-      "context": "The war began in 2014, when Yemen's Iran-backed Houthis seized the capital Sanaa, and a Saudi-led coalition intervened in 2015. A 2022 UN-brokered truce largely halted fighting, but it unravelled this year amid the US-Israeli war on Iran. Since autumn the Houthis have struck Riyadh's airport, Aramco offices and landmark towers, and Saudi jets have bombed Yemen.",
+      "id": "nvidia-spy-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Nvidia cut Jensen Huang's salary to $1 with no bonuses until 2028 and said he forfeited $189m in share awards; it warned of possible large fines over chip shipments in Taiwan.",
+      "context": "In November it emerged that Huang had an extramarital affair with a suspected Chinese spy. He resigned, was reinstated as CEO after 11 days, and testified to lawmakers, while US prosecutors pursued Nvidia chip smuggling to China.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
-        "https://i.guim.co.uk/img/media/45d7539c1271b4c48ed03fb3d38000077c30eaca/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=e7c54a55e4b99c75116d2b3b19e3bb3f"
-      ]
-    },
-    {
-      "id": "us-iran-tensions",
-      "title": "US-Iran war",
-      "update": "The US sanctioned a shipping network smuggling Iranian oil, and Treasury Secretary Bessent forecast Iran's economy will shrink 25%; Iran shut public offices on Wednesday over a flu outbreak and gas shortages.",
-      "context": "The war began on 28 February 2026, when the US and Israel jointly attacked Iran. A preliminary deal in June to end the war and reopen the Strait of Hormuz collapsed within weeks after Iran resumed attacks on shipping, and the US reimposed a naval blockade of Iranian ports. In August Washington launched 'Operation Economic Outcast' to cut Iran off financially.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/66f3/live/d7f4f4a0-f389-11f1-b1cc-9feef72b348a.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
       ]
     },
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Zelensky urged the US to keep troops in Europe as a deterrent after Trump's shutdown threat; a Russian overnight attack on Zaporizhzhia injured seven people.",
-      "context": "Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. After Trump returned to office in 2025, new US aid to Ukraine almost stopped, and Europe now pays for US weapons through NATO. Peace talks led by US envoys have not ended the fighting.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
-        },
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/zelenskis-sureagavo-i-trumpo-grasinimus-tikiuosi-rusijai-nepavyks-suskaldyti-europos-ir-jav-57-2824258?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGtlMG9yQlNOWW5uTS1qS3FCRkEtZFlfOTdjZVhGUGRVa3dfclhNT3Q4M3RSQ3NlSHNSVjZ6NWNtX2dOMUo5bV9LVW1rcjY0Q0NzNTVtanVpVFplNkw2YXhXS3p1OHZzdnN0MXVWZWRYZ0N4QWU2TUtOUnpEaEN4cUdIaGQxcW1PQXZqODhlczlkU0xXdjV3dnhvd1V3bVhKaDZiMDg0dUdPVnVOYjkw?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=700&quality=85&auto=format&fit=max&s=dde866f080120ceb014738e23634a028"
-      ]
-    },
-    {
-      "id": "nvidia-spy-affair",
-      "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "US prosecutors charged Chinese executive Shuwei Shao with diverting servers with Nvidia chips to China on behalf of Megaspeed, contradicting Jensen Huang's testimony that Megaspeed never diverted chips.",
-      "context": "In recent weeks it emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, a former executive of Singapore's Megaspeed whom US officials suspect of spying for China. Megaspeed bought billions of dollars of Nvidia chips, and the case has triggered congressional hearings, a delayed Nvidia filing and a share slide.",
+      "update": "Rubio called Zelensky 'ungrateful' for saying the US doesn't want Ukraine to win; FBI director Kash Patel made the first FBI trip to Moscow since 2013, meeting FSB chief Bortnikov.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022. After Kyiv's 2022 counteroffensive, the front largely froze into a war of attrition. Since 2025 Trump's envoys have pushed peace talks, while US support for Kyiv has wavered.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/axios-maskvoje-lankesi-ftb-direktorius-atvykes-susitikti-su-rusijos-pareigunais-57-2825300?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
       ]
     },
     {
-      "id": "afghanistan-pakistan-clashes",
-      "title": "Afghanistan-Pakistan clashes",
-      "update": "Afghanistan said retaliatory strikes on a Pakistani intelligence site killed or wounded 24, after a Pakistani strike that Islamabad said killed three dozen militants and Kabul said killed three officers.",
-      "context": "Tensions have grown since the Taliban took power in Afghanistan in 2021, as Pakistan accuses Kabul of sheltering Pakistani Taliban militants who attack it. In October 2025 the two fought deadly border battles before a mediated ceasefire, and cross-border strikes have flared again in recent days.",
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Yemen's government says 133 Saudi-led air strikes hit Houthi targets in Sanaa in 24 hours, after the Houthi strike on Riyadh's Kingdom Tower.",
+      "context": "Saudi Arabia intervened in Yemen's civil war against the Iran-backed Houthis in 2015. Fighting flared again in July this year, and since late November the Houthis have targeted landmarks in Riyadh.",
       "sources": [
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/afganistanas-pranese-smoges-pakistanui-57-2824252?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
         },
         {
-          "name": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5"
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Trump said the US is 'winning' and cannot quit the war with Iran; the UK said Iranian state hackers highly likely disrupted a British company in July.",
+      "context": "Long US-Iran hostility over Iran's nuclear programme turned into open war this year, with US-Israeli strikes including on Iran's gas infrastructure. Iran has been linked to cyber-attacks and plots in Europe.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5"
         }
       ],
       "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMTAzODYmZGF0ZT0yMDI2JTJGMTIlMkYwOSw5Nzc3NDg3MzQ=/banaras-khan-afp-6b18dd85ed442.jpg"
+        "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=700&quality=85&auto=format&fit=max&s=95013c82172dc3fc7463fd7f97459747"
       ]
+    },
+    {
+      "id": "sudan-civil-war",
+      "title": "Sudan civil war",
+      "update": "Rubio called for an immediate 90-day ceasefire, days after the UAE quit the four-nation Quad group trying to end the war.",
+      "context": "War broke out in April 2023 between Sudan's army and the paramilitary Rapid Support Forces. It has spread to 13 of 18 states, killed tens of thousands and caused what the UN calls the world's worst humanitarian crisis. The UAE is accused of arming the RSF.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        }
+      ],
+      "images": []
     }
   ],
   "quiet_ongoing": [
+    "Afghanistan-Pakistan clashes",
     "Gaza war",
-    "Sudan civil war",
     "Violence in the West Bank",
     "Cyber-attacks on European refrigeration systems",
     "Protests across France and Europe",
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 587,
+    "items_read": 620,
     "feeds": 31,
     "feed_problems": [
       "Lrytas: HTTPError: HTTP Error 403: Forbidden"
