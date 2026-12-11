@@ -1,328 +1,278 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T07:03:37+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:03:37+00:00",
   "weather": {
-    "min": -1,
-    "max": 0,
-    "precipitation_mm": 1.0,
-    "wind_max_kmh": 19,
-    "code": 71,
-    "rain_from": "19:00",
-    "text": "Vilniuje -1…0 °C, sniegas, krituliai nuo 19:00."
+    "min": 0,
+    "max": 2,
+    "precipitation_mm": 9.7,
+    "wind_max_kmh": 15,
+    "code": 73,
+    "rain_from": "07:00",
+    "text": "Vilniuje 0…2 °C, sniegas, krituliai nuo 07:00."
   },
   "fact": {
-    "text": "The Metropolitan Opera's \"Lincoln in the Bardo\", the first opera by a woman ever premiered there, opens with the chorus playing kazoos.",
+    "text": "The owners of Los Angeles's famous glass-walled Stahl House had to add a swimming pool before a bank would lend them money to build it.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Lincoln_in_the_Bardo_(opera)"
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Stahl_House"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "Netanyahu exit vote",
+  "widget_headline": "Eisenkot takes office",
   "heads_up": [
-    "Savaitgalį daug snigs, pietryčiuose gali susidaryti apie 10 cm sniego danga.",
-    "Prieš Kalėdas siuntų terminalai perpildyti, kai kurie vežėjai kelia kainas."
+    "Savaitgalį snigs ir lis, vietomis lijundra ir plikledis – keliuose slidu.",
+    "Penktadienį kraujo donorams penkiuose miestuose dovanos 800 kalėdinių eglučių."
   ],
   "lithuania": [
     {
-      "headline": "„Kilo“ skandalas: premjeras klausia dėl akcininkų paramos partijoms",
-      "summary": "FNTT pradėjo ikiteisminį tyrimą dėl sukčiavimo prieš „Kilo“ grupę, kurios reklamose žurnalistai rado apie 90 išgalvotų gydytojų ir fabrikuotų atsiliepimų; premjeras Mindaugas Sinkevičius klausia, kodėl įkūrėjai rėmė TS-LKD ir Laisvės partijos politikus (vien 2023 m. – 29,5 tūkst. eurų).",
+      "headline": "Taivanas svarsto uždaryti atstovybę Vilniuje",
+      "summary": "Taivaniečių atstovybės vadovė Constance Wang interviu BNS sakė, kad Taivanas neatmeta galimybės pats pasitraukti iš Lietuvos, jei aplinka taps „itin toksiška“. Premjeras Mindaugas Sinkevičius tai pavadino eskalacija ir politikavimu, o ekonomikos ministras Edvinas Grikšas teigė, kad Taivanas neįvykdė ekonominių pažadų.",
       "category": "general",
       "highlight": false,
-      "coverage": 6,
-      "why": "Apie tai rašė 6 portalai",
-      "context": "Gruodžio 1 d. „15min“ ir partnerių iš septynių šalių tyrimas atskleidė klaidinančias „Kilo“ produktų reklamas socialiniuose tinkluose. Įkūrėjas Tadas Burgaila gruodžio 7 d. atsiprašė ir pasitraukė iš valdybų, o politikai dabar siūlo naujus draudimus.",
+      "coverage": 3,
+      "why": "Apie tai rašė 3 portalai, daugiausia straipsnių",
+      "context": "2021 m. Lietuva leido atidaryti atstovybę Taivaniečių, o ne Taipėjaus vardu, todėl Kinija pažemino diplomatinius santykius ir galiausiai Lietuvoje neliko nė vieno Kinijos diplomato. Dabartinė Vyriausybė siekia atkurti atstovavimą su Pekinu ir jau kelis mėnesius prašo Taivano pakeisti atstovybės pavadinimą, tačiau Taivanas atsisako. Šią savaitę Vyriausybė oficialiai pakeitė savo poziciją dėl pavadinimo.",
       "sources": [
         {
           "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139220/premjeras-kyla-klausimu-kodel-kilo-akcininkai-reme-butent-tas-partijas"
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3140185/taivanieciu-atstovybes-vadove-jei-viskas-taps-toksiska-neatmetame-pasitraukti-patys"
         },
         {
           "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3139124/lithuania-s-kilo-scandal-here-s-what-you-need-to-know"
-        },
-        {
-          "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGR2OG1NLVpqS3Z1Z1c4UzhJSzc1ZkhEY3NVeEtuZXFCY2tocXNjQUdxMWxDVGpBVzNXU1lveTF3TlhaV0VHYnFyOGZwMjVMTWE5a2VHZ1VMSHl6UmlGenY1WUVyMTdITmw2bExQVUNFVnJHcEEwLXRLNVZkSWRzc1phSXlPUDVuQWxWem1pMTZYdWxWMUlqcHJSY1EzODJMbk8xTHY3VQ?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/09/10/2484958-2814-1287x836.jpg",
-        "https://www.lrt.lt/img/2026/12/07/2558108-215239-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Taivanas: Lietuva pakeitė poziciją dėl atstovybės pavadinimo",
-      "summary": "Taivano užsienio reikalų ministras Lin Chia-lungas sako, kad prezidentas Gitanas Nausėda ir premjeras Mindaugas Sinkevičius pakeitė viešą poziciją ir dabar remia atstovybės pavadinimo keitimą; opozicija kaltina URM vykdant Kinijos pageidavimus.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Apie tai rašė 7 portalai",
-      "context": "2021 m. Vilniuje atidarius Taivaniečių atstovybę, Kinija pažemino diplomatinius santykius ir įvedė faktines ekonomines sankcijas, kol Lietuvoje neliko nė vieno Kinijos diplomato. Liepą prisiekusi nauja Vyriausybė siekia normalizuoti santykius su Pekinu ir derasi dėl diplomatinio atstovavimo atkūrimo.",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139187/taivanas-bando-issiaiskinti-oficialia-lietuvos-pozicija-del-atstovybes-vilniuje-pavadinimo"
-        },
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3139139/taipei-says-lithuania-changed-position-on-taiwanese-office"
-        },
-        {
-          "name": "Lrytas",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWVpIb1R3Undmd1hNcmppc1JwdEt1OVlpbWVENzlGZlMyRTdTcFBiVXRUWUIxOW1BRDN4WlJ6X0pwVmpGakxNUWI1dmsxbnNCRUt2U19TdldhWnAzbER2MUREYTBOcTRsWTZGczdNY1VYNnlqWnpIcUFRb3NSWXMtZV9VTDJTcXVQeWJ1alBST1plTThBY1JzY09PZ0pHYUhzNmtIMmZLdEVRWUgxV2w1RVphM2VoRGlheHA0ZDdhUjQ3YXM5WmZHemc5Q3IxV2c5bkZxT3dFaVJ4QUY0ellkcnh4Q29lMUZ1RjkzMkxwMTVtbHpKMVpZ?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/08/12/2461059-386165-1287x836.jpg",
-        "https://www.lrt.lt/img/2026/03/19/2347805-89512-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Budrys: kalinamų lietuvių paleidimas – pagrindinis klausimas su Minsku",
-      "summary": "Užsienio reikalų ministras Kęstutis Budrys sako, kad Baltarusijoje kalinamų Lietuvos piliečių grąžinimas yra pagrindinė kontaktų su Minsku priežastis ir susitikimų dar bus; VSD vadovo teigimu, kalinami 3–4 lietuviai, dauguma kaltinami ekstremizmu.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Po 2020 m. Baltarusijos prezidento rinkimų, kurių ES nepripažino, santykiai su Minsku palaikomi žemu lygiu. Lapkritį neviešai susitiko Lietuvos URM politikos direktorius ir Baltarusijos viceministras, o opozicija baiminasi, kad tai ženklina politikos posūkį.",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3139085/vsd-vadovas-baltarusijoje-kalinami-3-4-lietuvos-pilieciai-dauguma-kaltinami-ekstremizmu"
-        },
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3139167/release-of-jailed-lithuanians-is-key-issue-in-talks-with-belarus-minister-says"
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140271/taiwan-may-close-vilnius-office-if-things-turn-toxic-representative-says"
         },
         {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/remigijus-motuzas-lietuvos-ir-baltarusijos-diplomatai-susitiko-du-kartus-bus-placiau-informuojama-56-2825290?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/liberalu-lydere-atrodo-kad-apie-taivaniecius-pradedame-kalbeti-kaip-kinijos-ruporas-56-2826374?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2025/04/16/2047408-251737-1287x836.jpg",
-        "https://www.lrt.lt/img/2026/02/24/2324285-157493-1287x836.jpg"
+        "https://www.lrt.lt/img/2026/12/10/2561362-520723-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/12/10/2561361-373731-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Premjeras pristatė pirmininkavimo ES Tarybai programą",
+      "summary": "Mindaugas Sinkevičius Seimui pristatė Lietuvos pirmininkavimo ES Tarybai 2027 m. pirmąjį pusmetį programą su penkiais prioritetais: saugi ir atspari Europa, ES plėtra, konkurencinga ekonomika, vidaus saugumas ir socialiai atsakinga Europa. Lietuvai teks ir derybos dėl 2028–2034 m. ES biudžeto, o šūkis – „Sąjunga veikia, veikiame Sąjungoje“.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 2,
+      "why": "Apie tai rašė 2 portalai",
+      "context": "ES Tarybai pirmininkaujančios šalys keičiasi kas pusmetį; Lietuva perims pirmininkavimą iš Airijos ir pirmininkaus antrą kartą po 2013 m.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3140391/premjeras-seimui-pristate-pirmininkavimo-es-tarybai-programa-isskirti-5-prioritetai"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/09/2560091-936019-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Iš Latvijos atvežti 120 migrantų grąžinti, vairuotojas suimtas",
+      "summary": "Pasvalio rajone sunkvežimyje sulaikyti 120 migrantų iš 11 šalių grąžinti į Latviją, o juos vežęs 23 metų Serbijos pilietis suimtas trims mėnesiams. Šiemet iš Latvijos atvykusių sulaikyta apie 2 300 migrantų, dvigubai daugiau nei pernai, tačiau prezidentas Gitanas Nausėda sako nenorintis griežtinti pasienio kontrolės su Latvija.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 2,
+      "why": "Apie tai rašė 2 portalai",
+      "context": "Nuo 2021 m. Baltarusija stumia migrantus į Lietuvą, Latviją ir Lenkiją; Lietuva pastatė tvorą, tad dalis migrantų patenka per Latviją ir keliauja toliau į Vakarų Europą.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140171/lithuania-returns-120-migrants-to-latvia-after-truck-interception"
+        },
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3140311/teismas-120-migrantu-vezes-serbijos-pilietis-suimtas-trims-menesiams"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2021/06/17/991965-970603-1287x836.jpg"
       ]
     }
   ],
   "world": [
     {
-      "headline": "Knesset votes to replace Netanyahu with Eisenkot",
-      "summary": "Israel's parliament votes at noon GMT on Thursday on a minority government led by ex-army chief Gadi Eisenkot, whose bloc has 54 of 120 seats after a last-minute deal with an ultra-Orthodox party; Arab-led parties will abstain, enough to oust Netanyahu.",
+      "headline": "Eisenkot holds first cabinet meeting, gets White House invite",
+      "summary": "Israel's new prime minister Gadi Eisenkot chaired his first cabinet meeting, promising to serve all Israelis, and said Trump has invited him to the White House. His minority coalition won with 58 votes, and he is lining up a state inquiry into the 7 October failures, while Netanyahu vowed to bring the government down.",
       "category": "general",
       "highlight": false,
-      "coverage": 8,
-      "why": "Covered by 8 outlets",
-      "context": "Benjamin Netanyahu is Israel's longest-serving leader and was in power during the Hamas-led attack of 7 October 2023, which started the Gaza war. His coalition lost its majority in this year's election, and Eisenkot, whose son was killed fighting in Gaza, formed the Yashar party only last year. The new government promises an inquiry into 7 October within two weeks.",
+      "coverage": 10,
+      "why": "Top story on BBC and Google News",
+      "context": "Benjamin Netanyahu, Israel's longest-serving prime minister, led the country through the war that followed Hamas's 7 October 2023 attack while facing a corruption trial and an ICC warrant. An inconclusive general election six weeks ago left no clear majority, and former military chief Eisenkot built a coalition from right to left that the Knesset approved on Thursday, making him Israel's first Mizrahi prime minister.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
+        "https://i.guim.co.uk/img/media/9bf231ed755eb2b877f7485db696b92922a221b8/290_137_3447_2758/master/3447.jpg?width=700&quality=85&auto=format&fit=max&s=66195ff23d6c70b1860434648309a8d9"
       ]
     },
     {
-      "headline": "US Fed raises rates and signals more hikes",
-      "summary": "The Federal Reserve unanimously raised its key rate to 4–4.25% with inflation at 3.8%, and most officials expect two or three more hikes in 2027; Trump said the Fed was trying to 'kill' the economy.",
+      "headline": "Wall Street's worst day: Dow drops 1,500 points",
+      "summary": "The S&P 500 sank 2.9% and the Dow fell about 1,500 points on Thursday as inflation stayed high and worries about AI financing grew. Futures dipped again on Friday.",
       "category": "general",
       "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "After cutting rates in 2024 and 2025, the Fed is now raising them again because inflation has stuck near double its 2% target. Trump has pressed for lower rates throughout and replaced the Fed chair with Kevin Warsh, who still voted for the hike.",
+      "coverage": 5,
+      "why": "Covered by 5+ outlets",
+      "context": "This week the US Federal Reserve raised interest rates and signalled more hikes to fight stubborn inflation.",
       "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5"
-        },
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
         }
       ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
-      ]
+      "images": []
     },
     {
-      "headline": "Senate fails to advance funding bill as shutdown deadline nears",
-      "summary": "The House passed a bipartisan bill 344-74 funding most agencies to 19 March, but the Senate failed to advance its own broader package; government money runs out on Friday.",
+      "headline": "Canada launches its first foreign spy agency",
+      "summary": "Prime Minister Mark Carney said Canada, the only G7 country without a foreign spy service, has quietly started building one inside its CSIS security service, with a law due next year and full operation expected by 2030. He said it would give Canada \"greater strategic autonomy\" after decades of relying on US and British intelligence.",
       "category": "general",
       "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Congress must pass spending bills to keep the government open. Last autumn's 43-day shutdown was the longest in US history. Democrats feel emboldened after winning the midterms, and Trump has threatened to pull US troops out of Europe and Asia if the government shuts.",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Since Trump returned to office in 2025 and talked about annexing Canada, Ottawa has tried to reduce its reliance on the US.",
       "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-atstovu-rumai-prieme-finansavimo-istatyma-siekdami-isvengti-vyriausybes-uzdarymo-per-kaledas-57-2825312?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5"
-        }
-      ],
-      "images": [
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMTQyNjAmZGF0ZT0yMDI2JTJGMTIlMkYwOSw0MTIyODI0NDk5/pedro-ugarte-afp-6b19c1918f82f.jpg"
-      ]
-    },
-    {
-      "headline": "2027 'virtually certain' to be hottest year on record",
-      "summary": "The UK Met Office forecasts 2027 global temperatures 1.58–1.82C above pre-industrial levels, beating 2024's record of 1.55C, as the strongest El Niño on record adds to human-caused warming.",
-      "category": "science",
-      "highlight": false,
-      "coverage": 4,
-      "why": "Covered by 4 outlets",
-      "context": "El Niño is a natural Pacific warming cycle that raises global temperatures. The 2015 Paris Agreement aims to limit warming to 1.5C, a threshold the world exceeded in 2024.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png"
+        "https://i.guim.co.uk/img/media/d61f22e00f5eff25540aa5df96f091acb3e0cf69/682_0_6818_5455/master/6818.jpg?width=700&quality=85&auto=format&fit=max&s=ab9da2454ee498e9bfd010aa15a5141b"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Dune: Part Three premieres to split reviews",
-      "summary": "Denis Villeneuve's trilogy finale, set 19 years on with Paul as a ruthless emperor, premiered in London; The Verge calls it a masterpiece, The Hollywood Reporter says spectacle beats story. It opens on 18 December.",
-      "category": "film",
+      "headline": "GTA 6 sweeps The Game Awards",
+      "summary": "GTA 6 won Game of the Year and eight awards in total at The Game Awards in Los Angeles, including best narrative and best score; co-op game Big Walk took three prizes.",
+      "category": "gaming",
       "highlight": true,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "It adapts Frank Herbert's Dune Messiah and stars Timothée Chalamet, Zendaya and Robert Pattinson.",
+      "coverage": 8,
+      "why": "Covered by 8+ outlets",
+      "context": "",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
         },
         {
           "name": "Polygon",
-          "url": "https://www.polygon.com/dune-part-3-review/"
+          "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
         }
       ],
       "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&strip=all&crop=0,0,100,100",
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7bfe/live/630fcaf0-f426-11f1-98bd-7b8833281694.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3630/live/ab08cc50-f52d-11f1-8195-9b194497d3ab.jpg"
       ]
     },
     {
-      "headline": "Mbappé sets Champions League record as Real beat Arsenal 4-2",
-      "summary": "Kylian Mbappé scored twice in the first half at the Emirates and has now scored or assisted in 12 straight Champions League starts, the longest run in the competition's history.",
-      "category": "sports",
-      "highlight": true,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Real Madrid are coached by José Mourinho; Arsenal are winless in six games.",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlKdkhkeXBta1pkMEUxekUtQVYwQjV2enc4VDA1cEMzR2YtdmYzQU1Uc014R3M3c0JTWTdfdFN0YlBjcGVxa1JacXlReklCd1BCMDVPM182UUtWMXNmYksyYTdya1lpTnNuQy1hdF9JanpfanJucjNYVUlud2RFSXlDSTN3cWs2Z3ZDdzBudVgwckx5N3htR0ZmV0QxT0xWa05xQnZlTmpwd0w1M3Nsd1BYVFE3QdIBuwFBVV95cUxPUHFrQ3VkSHh4Q19XZENXMlZ4SjNnNDhSZGxRQ0loUXZISHo1THNORmZzdjVkbGhqdGVkVTV5eWFSRm1lSjVsd2VYQmpPeGRDX3BzS3FNWlJtNU8xTTI0V0h4cy11Ti1ZZUlkTXkwVXVvcDJOMVZvWU9CYUlNNEZ0YkxtWWFka0E0allMeWJIdDNnV2VtN29pSkxtaHl1cV9CcXpOVHlwMjBrN3NvbGgwenFRdGxabUpxa1hR?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg"
-      ]
-    },
-    {
-      "headline": "AI-fuelled hacking wave hits Australia",
-      "summary": "At least 14 Australian companies, including Woolworths and Australia Post (5 million customers' data), were hacked in December; the minister says AI-assisted attacks that once took 2.5 years to prepare can now take 31 minutes.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Woolworths' online shop has been down for three days and faces a class action threat.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
-        },
-        {
-          "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/17665005d59fa55e93640c57ab44fd24c7e94c7c/510_0_4425_3541/master/4425.jpg?width=700&quality=85&auto=format&fit=max&s=13386b9b017a2592b10c3389187957c0"
-      ]
-    },
-    {
-      "headline": "GTA 6 Online reportedly delayed to summer 2027",
-      "summary": "GTA 6's multiplayer mode may not arrive until summer 2027 or later, Kotaku reports, unlike GTA 5's online mode, which followed two weeks after launch.",
+      "headline": "Lady Gaga joins The Witcher 4",
+      "summary": "Lady Gaga appeared on stage at The Game Awards to reveal she will play Orellia, the villainous governor of Cintra, in CD Projekt Red's The Witcher 4, due in 2028.",
       "category": "gaming",
       "highlight": true,
       "coverage": 6,
       "why": "Covered by 6 outlets",
-      "context": "GTA 6 launched as a single-player game this autumn.",
+      "context": "CD Projekt Red previously cast Keanu Reeves in Cyberpunk 2077.",
       "sources": [
         {
           "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-online-summer-2027"
+          "url": "https://www.eurogamer.net/lady-gaga-witcher-4-cd-projekt-red"
         },
         {
-          "name": "Kotaku",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFhRHl0dkRiVUlpLW9YSDduZzJjMUdsSmFCeUtwckZNMk5HMnBhLXczU1VyVDJnOTdRSUJzZlpMeGtTdWFXdXJUMzVTZGhoYmhPWjNId0VXUUtNQ01KLWFxb044dXRpQXZUekhSUWRYblhTNi1xVEZRVWd3N0F1bGlaNzN3Y3hxY1JZN2NaUUtscDhkOUh2Q0NYSUxOS0VPdnJnd1VvYk12eXR5dEtIdlRRVFlZTjRXeUE?oc=5"
+          "name": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHBTblNQSTNLQVByQlowMmdvRGxDVWNYRGxjTDdqU3Q0QUV2LTdNbmNDUHdJbmpXbFFBUnp1Ui1hZFowRGl1N0dPRzMtUVlsS0s1V2dGd2tSN0dfbVFycC1oWXFqYWlDeVFiRllKZmEwMEFLdHRWTmNEV24wYjJzMWRnUjdHYVd6SmxLSUpNRThCeEhw?oc=5"
         }
       ],
       "images": [
-        "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp"
       ]
+    },
+    {
+      "headline": "Dario Amodei is Time's Person of the Year",
+      "summary": "Time named Anthropic chief executive Dario Amodei its 2026 Person of the Year, calling him \"the author of this dizzying moment\" in AI. The same day, Anthropic raised its own assessment of catastrophic risk from automated AI research from \"low\" to \"uncertain\".",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Big AI recognition",
+      "context": "Amodei, 43, left OpenAI and co-founded Anthropic, maker of the Claude models, in 2021.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
+      ]
+    },
+    {
+      "headline": "Sindarov, 21, becomes world chess champion",
+      "summary": "Uzbekistan's Javokhir Sindarov, who turned 21 this week, drew game 13 in Geneva to beat India's Gukesh Dommaraju 7.5–5.5 and become the 19th undisputed world chess champion, winning $1.45m.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 2,
+      "why": "New world champion",
+      "context": "Gukesh became the youngest undisputed champion at 18 when he beat Ding Liren in 2024.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVpCc1lOSUZoTjBhMjdfazc1NjhIdmJVczJzN1hsSUhWZHhmdThCbFFLT01ySS0xdk9IWnZMUjI0NnRzUHFNQ3F3RmZNQXdWN0JEY296UW9waFg2ZmlOOGpUcXVWYURoT2RQTVhBbHJnVGZOdE5iUlBITEdVeHNzWU9tWVdfWldwdnlwSGFYVF9Gekl1MFp3YW5xWXN0NDdOQkJ0MUNVX2RhT2JL?oc=5"
+        }
+      ],
+      "images": []
     }
   ],
   "events": [
     {
-      "title": "Paulina Paukštaitytė koncertas",
-      "when": "Penktadienį, gruodžio 11 d.",
+      "title": "Paulinos Paukštaitytės koncertas",
+      "when": "Šiandien, gruodžio 11 d.",
       "where": "Arena Vilnius",
       "scope": "vilnius",
       "sources": [
@@ -333,7 +283,7 @@
       ]
     },
     {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "title": "20-asis Vilniaus trumpųjų filmų festivalis",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -345,153 +295,156 @@
       ]
     },
     {
-      "title": "Almodóvaro „Karčios šventės“ premjera",
-      "when": "Nuo penktadienio, gruodžio 11 d.",
-      "where": "Kino teatras „Pasaka“",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "Pasaka",
-          "url": "https://www.pasaka.lt/repertuaras"
-        }
-      ]
-    },
-    {
-      "title": "The Game Awards 2026",
-      "when": "Thursday night, 10 December",
-      "where": "Los Angeles / online",
-      "scope": "global",
-      "sources": [
-        {
-          "name": "Polygon",
-          "url": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/"
-        },
-        {
-          "name": "Variety",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHY3ZHBNa19PVzExYlNLeEZUajhQeXZ0Qjhud3Vqa2g1aWpOSTdwcjBzSHptU0c0WlEyX2dFdjR1QURIa2VMclliYWFFMGJDbkNhbzBCZEUyS04yZm9CT3VpTlltTTlheGVCWnNPTkNEajBEX28yYTk4c29IMkgwaTVJc1BWWDUzeWlISWtmalVqVkE?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Tyson Fury vs Anthony Joshua",
-      "when": "Saturday, 01:00 GMT (03:00 Vilnius)",
-      "where": "Principality Stadium, Cardiff",
+      "title": "US government shutdown deadline",
+      "when": "Friday, 11 December",
+      "where": "Washington",
       "scope": "global",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
         },
         {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua heavyweight fight",
+      "when": "Saturday, 12 December",
+      "where": "Cardiff",
+      "scope": "global",
+      "sources": [
+        {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
   ],
   "ongoing": [
     {
-      "id": "nvidia-spy-affair",
-      "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "Nvidia cut Jensen Huang's salary to $1 with no bonuses until 2028 and said he forfeited $189m in share awards; it warned of possible large fines over chip shipments in Taiwan.",
-      "context": "In November it emerged that Huang had an extramarital affair with a suspected Chinese spy. He resigned, was reinstated as CEO after 11 days, and testified to lawmakers, while US prosecutors pursued Nvidia chip smuggling to China.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
-      ]
-    },
-    {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Rubio called Zelensky 'ungrateful' for saying the US doesn't want Ukraine to win; FBI director Kash Patel made the first FBI trip to Moscow since 2013, meeting FSB chief Bortnikov.",
-      "context": "Russia launched a full-scale invasion of Ukraine in February 2022. After Kyiv's 2022 counteroffensive, the front largely froze into a war of attrition. Since 2025 Trump's envoys have pushed peace talks, while US support for Kyiv has wavered.",
+      "update": "In his annual phone-in Putin said conquering eastern Ukraine is \"inevitable\"; Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour, and a Ukrainian strike on Taganrog killed 14.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022, after annexing Crimea in 2014. Ukraine pushed Russian troops back from Kyiv and later Kharkiv and Kherson, but the front has since become a grinding war of attrition, with US-led peace efforts stalling.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/axios-maskvoje-lankesi-ftb-direktorius-atvykes-susitikti-su-rusijos-pareigunais-57-2825300?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/zelenskis-rusija-per-maziau-nei-valanda-i-kyjiva-ir-dnipra-paleido-16-balistiniu-raketu-57-2826296?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "The US House voted 213-208 for a resolution demanding an end to the war unless Congress authorises it, with four Republicans joining Democrats; it sets no deadline and is largely symbolic. Tehran closed some schools to save energy.",
+      "context": "US-Iran hostility dates back to the 1979 revolution and deepened over Iran's nuclear programme. After US and Israeli strikes on Iranian nuclear sites in June 2025, the US and Israel launched a full war on Iran on 28 February 2026, which has dragged on for nine months.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/reiksdami-priekaista-donaldui-trumpui-jav-atstovu-rumai-reikalauja-nutraukti-kara-su-iranu-57-2826336?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "nvidia-spy-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "In a third congressional hearing, Jensen Huang said Nvidia will keep ownership of the AI systems it sells abroad to stop chips reaching China, but lawmakers from both parties left unconvinced.",
+      "context": "It emerged recently that Nvidia CEO Jensen Huang had an affair with a woman suspected of spying for China; he stepped down and was reinstated 11 days later. He then admitted Nvidia chips had been smuggled into China, and the board cut his salary to $1.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
       ]
     },
     {
       "id": "saudi-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "Yemen's government says 133 Saudi-led air strikes hit Houthi targets in Sanaa in 24 hours, after the Houthi strike on Riyadh's Kingdom Tower.",
-      "context": "Saudi Arabia intervened in Yemen's civil war against the Iran-backed Houthis in 2015. Fighting flared again in July this year, and since late November the Houthis have targeted landmarks in Riyadh.",
+      "update": "Saudi Crown Prince Mohammed bin Salman will skip next week's G20 summit in Florida as Houthi attacks on the kingdom escalate.",
+      "context": "Saudi Arabia went to war against Yemen's Houthi rebels in 2015 after they seized the capital Sanaa; a truce largely held from 2022. Fighting flared again recently, culminating in a Houthi strike on Riyadh's Kingdom Tower and Saudi air strikes on Sanaa.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWZyLUxuTXNlSUFjdXlxaXdPaDZ5Z0M5bm1IeGpGRkdXa2pBOUNaRmtOOTZXRE84N3BsaGlJNHhQYnloSnZ5NEFJWk5keVBxbG9SMVgyUXc1blVteGN3RlkwT2JRbEhJM2Zlc2c3RnZWSVZWRF9adWhtbm92RVE4TGFBcTVNZ1lpYklNakhfYjJmdlRteUMwa2FmNW55RENBSFJoSTFTSXhFNjhzLU1xMGhNVW0wREE2UEh4cQ?oc=5"
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw?oc=5"
         }
       ],
       "images": []
-    },
-    {
-      "id": "us-iran-tensions",
-      "title": "US-Iran war",
-      "update": "Trump said the US is 'winning' and cannot quit the war with Iran; the UK said Iranian state hackers highly likely disrupted a British company in July.",
-      "context": "Long US-Iran hostility over Iran's nuclear programme turned into open war this year, with US-Israeli strikes including on Iran's gas infrastructure. Iran has been linked to cyber-attacks and plots in Europe.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGZNQWRZUGdlX0pWNS1sMjNiWExKWU5zaWkxYUw3RjZyNktlaW9ZNkFBOHEzYWhFOGQ2NDR5NVJqSENsQTA1aGRqVy1NTEhvWlBKM1diSk91ZjhXWGVRNEtvMDFqRjlqdmN4TTdSM3pNUnFtV2U0WUZCekFvWFpUeFdJbmFFVG11VTBsbmxkbU96c2FPR1R4YnVTc0VwazF4QXhqVkZkd0NfUG1kQ1REaQ?oc=5"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=700&quality=85&auto=format&fit=max&s=95013c82172dc3fc7463fd7f97459747"
-      ]
     },
     {
       "id": "sudan-civil-war",
       "title": "Sudan civil war",
-      "update": "Rubio called for an immediate 90-day ceasefire, days after the UAE quit the four-nation Quad group trying to end the war.",
-      "context": "War broke out in April 2023 between Sudan's army and the paramilitary Rapid Support Forces. It has spread to 13 of 18 states, killed tens of thousands and caused what the UN calls the world's worst humanitarian crisis. The UAE is accused of arming the RSF.",
+      "update": "AP found traces of a massacre that the accused group is trying to erase, and the Guardian reported the UAE tried to bully a UN investigator over arms smuggled into Sudan.",
+      "context": "War broke out in April 2023 between Sudan's army and the paramilitary Rapid Support Forces. It has killed tens of thousands, displaced millions and caused famine, while foreign backers, including the UAE, are accused of arming the sides.",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
-        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09BazIzMnBwcnZkTFhsRGRGdUN3LXBpR2JkQVdqMTVraDlNeWVkeTZEbjJxTDZySFdjVjh5dFJMdjZ1TXkyVTl3R1RmZzBPOHptS2huMHJabWhKbnBMTFR6SzVVaVE2cHRFNndLUGw3dnRHRkt5Q244cWpuUGhxcjZUZEZRb1hkWEZWUHI0VzA5X3BFYUl3dVBoaDV1aUFwdXdwTWJB?oc=5"
         }
       ],
-      "images": []
+      "images": [
+        "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=700&quality=85&auto=format&fit=max&s=09d58e3cb877f5b976d74ec4b8b41fa9"
+      ]
+    },
+    {
+      "id": "australia-cyber-attacks",
+      "title": "Cyber-attacks on Australia",
+      "update": "PM Anthony Albanese said he will press the leaders of Anthropic, Google and OpenAI at next week's G20; Woolworths has been offline since Tuesday, and Bunnings and the attorney general's department confirmed data breaches.",
+      "context": "A wave of cyber-attacks, in which officials say AI has been a major factor, has hit Australian firms and agencies in recent weeks, including a Woolworths breach of 14 million customers' data.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/034f/live/bf69fbd0-f50d-11f1-8182-3d078ed85d92.jpg"
+      ]
     }
   ],
   "quiet_ongoing": [
@@ -503,10 +456,13 @@
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 620,
+    "items_read": 509,
     "feeds": 31,
     "feed_problems": [
-      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
+      "Delfi: HTTPError: HTTP Error 503: Service Unavailable",
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Google News Lithuania: HTTPError: HTTP Error 503: Service Unavailable",
+      "Google News Sports: HTTPError: HTTP Error 503: Service Unavailable"
     ]
   }
 }
