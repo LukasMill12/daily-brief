@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:03:51+00:00",
+  "weather": {
+    "min": -1,
+    "max": 1,
+    "precipitation_mm": 7.4,
+    "wind_max_kmh": 16,
+    "code": 73,
+    "rain_from": "07:00",
+    "text": "Vilniuje -1…1 °C, sniegas, krituliai nuo 07:00."
+  },
+  "fact": {
+    "text": "Florida, hardly a winter-sports state, has the third-highest number of registered adult hockey players in the US.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Florida"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Serbian factory blast",
+  "heads_up": [
+    "Nuo šiandien iš Vilniaus kursuoja keleivinis traukinys į Latvijos Daugpilį.",
+    "Nuo sausio 1 d. gyventojai privalės pasiruošti ekstremalioms situacijoms."
+  ],
+  "lithuania": [
+    {
+      "headline": "Gausus snygis: be elektros apie 7 tūkst. vartotojų",
+      "summary": "Rytų ir pietų Lietuvoje sniego danga siekia 10–20 cm, sekmadienio rytą be elektros buvo apie 7 tūkst. ESO vartotojų, o ugniagesiai per parą 67 kartus šalino nuvirtusius medžius, daugiausia (44) Vilniaus apskrityje. Antradienį sniegą keis šlapdriba ir lietus, gali susidaryti lijundra.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Jau kelias dienas virš Lietuvos sukasi ciklonas, atnešęs gausų snygį.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3143011/lietuvoje-kai-kur-prisnigo-net-20-centimetru-bet-sinoptike-jau-zada-oru-permainas"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/ugniagesiai-pastaraja-para-67-kartus-vyko-salinti-nuvirtusiu-medziu-56-2827606?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/13/2563066-400102-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Seimas svarstys stabdyti dalies kuro akcizų didinimą",
+      "summary": "Seimas ėmėsi svarstyti siūlymą sustabdyti dalies kuro akcizo dedamųjų didinimą; tuo metu lietuviai vis dažniau važiuoja pigesnių degalų į Lenkiją.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Kuro akcizai Lietuvoje didinami pagal anksčiau priimtus mokesčių pakeitimus, o degalai kaimyninėje Lenkijoje pigesni.",
+      "sources": [
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1lRZ3N4SWs1Rk5NeV9wVDc5TGNBOVU2Z0hYajRtd05PY1MzSXZjYzhBb1l2MVNGa0ZhazVhNWI3RHZCckdZMG95RE85X3E3NXpROWpVcm5naS0zV2lrc1ZsbmtoUy1tWWQzQnNMNTJTVng0TkVqdVdGVl9hNEZmd1NCb25IYTBwdENwT2dDcTBZVTVIa3BKd1A4SDRiMVg4VlJKWDNVRXBMRy0yM0RjNTBFLXNuM09M?oc=5"
+        },
+        {
+          "name": "15min.lt",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSDVFdW9ZbmkyN1ZqLTlKbzE3WUhLRTEzQ2xuYnItdFZGYVZHcGhUNExsSEZoRmNwRnV2YmdmMXlKRnJrLXkzUkVaYlRkb0VJR3J3TjhnX215OEd2ZVlrdVJ5YVhXQXdMY3BNclhHcW1SdkdITm5Wc213NUhnZEFRSWZPZmtrNDE0TGdFRUl1QUJYR0lvZ3NGSXdoXzVEaUlEcW5xVGcxWnc0MVVvMW9qMTFuU0JFVWhpMW1US0NZNFV6NXZnekNXeng3Z2dnVXN5c2FMT0pCb2MwMFZ3SDVnUDBUN21ubEtHcURmVVVn?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Kaune, koncertų centro statybvietėje, rasta 250 kg aviacinė bomba",
+      "summary": "Penktadienį Kauno Aleksoto rajone, H. ir O. Minkovskių gatvėje, M. K. Čiurlionio koncertų centro statybvietėje rasta 250 kg aviacinė bomba; ji išvežta į Kazlų Rūdos poligoną ir sunaikinta.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Nuo karų likusių sprogmenų Lietuvoje randama nuolat, dažnai statybų ar žemės ūkio darbų metu.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3142033/kaune-rasta-250-kilogramu-aviacine-bomba"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcW93S3ptUlNHVDhaSkpfRmtGSVMzX2QxVzBTM1AxRWZfQnJoOEV1ZmJtMTFlMERmV0E4VEhadFhpTHpTUG1femZXSGlPczFUbTdFeHpqVHNVWGQ4NGZzYlVMeG1iVFVaUXZXaU9GaklxTnVDSWNmVUtrV1JkT1FnZVFfOGN5WGFweHRnX3lDV3JHQWtYZ2c?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/13/2539003-485998-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "Blasts at Serbian explosives factory kill 11, injure 1,770",
+      "summary": "Explosions levelled the Prva Iskra explosives factory in Barič near Belgrade at about 3am on Saturday, killing 11 people; 1,772 sought hospital treatment and thousands were evacuated. Organised-crime prosecutors are investigating and the defence minister is not ruling out sabotage; three days of national mourning began on Sunday.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 12,
+      "why": "Covered by 12 outlets, top of BBC and Google News",
+      "context": "Prva Iskra is a defence-industry plant that makes TNT and other high explosives in a town of about 6,600 people.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143018/po-11-gyvybiu-nusinesusiu-sprogimu-gamykloje-serbijoje-paskelbtas-nacionalinis-gedulas"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=53fe90d143349a1e709f9b4536c8a798",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
+      ]
+    },
+    {
+      "headline": "Belgian government collapses as De Wever resigns",
+      "summary": "King Philippe accepted Bart De Wever's resignation after his five-party coalition failed, after months of talks, to agree a budget saving €10bn by 2029; he stays on as caretaker, and a new coalition or snap elections may follow.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "De Wever, a Flemish conservative, took office less than two years ago. The socialist Vooruit party refused cuts to pensions and healthcare and wanted higher taxes on the rich, and the austerity plans set off national strikes. The king rejected his first resignation in early November, giving him until the end of the year to strike a deal.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142120/del-nesutarimu-del-biudzeto-atsistatydino-belgijos-premjeras"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
+      ]
+    },
+    {
+      "headline": "Canada and India agree free trade deal",
+      "summary": "During Narendra Modi's first official visit to Canada since 2015, Mark Carney said the two countries will cut or eliminate most bilateral tariffs; the deal includes farm tariff concessions and investment pledges, and aims to double trade to $70bn a year by 2030.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Relations collapsed in 2023 after Canada linked Indian government agents to the killing of a Sikh separatist leader on Canadian soil; both sides expelled diplomats and froze trade talks. Under Carney, who visited India in March, ties have recovered fast as both countries look to soften the impact of Trump's tariffs.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg"
+      ]
+    },
+    {
+      "headline": "Puigdemont returns to Spain after 9 years in exile",
+      "summary": "Carles Puigdemont, 63, flew into Barcelona from Brussels after nine years in exile and, in the Catalan parliament, renewed his call for independence; polls show 50% of Catalans now oppose it and 43% support it.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Puigdemont fled to Belgium in 2017 after his regional government held an independence referendum in defiance of Madrid and Spain imposed direct rule. In 2023 his party backed Pedro Sánchez in exchange for an amnesty law, which led courts to lift his arrest warrant this autumn. The PP and Vox, who won last month's election, have promised to repeal the amnesty.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142182/i-katalonija-grizes-puigdemontas-vel-ragina-siekti-nepriklausomybes"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "Game Awards: GTA 6 sweeps; BioShock 4 and KOTOR Remake revealed",
+      "summary": "Grand Theft Auto 6 swept the 2026 Game Awards, while the show's reveals included BioShock 4, a Lord of the Rings game and a Knights of the Old Republic remake; Nintendo's Ocarina of Time remake won Art Direction.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "The Game Awards is the gaming industry's biggest annual awards show and reveal event.",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/"
+        },
+        {
+          "name": "Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1ByRkxaNFBVeXpnVkpEcjNXR3VmMFpoajkycWlNOXhfTmVrMHN4LWp6VDMtWDFKamVJSEVxYXo1cnYxX1FCWDJyVWdxRXBYQTU3TUFUcmc0TXVtcUtSVkFGZ2hEZ1FnWkdLM3p0Z3lYQUFLaGRWTjlid0cyMWsyY0xWS1dndUhHSG1PMnZCcE5RVEc3dGNESlZpMDR1VUl3RS1OdGE0c0lKTndyM2tkRVE3cjkzcUhtdlcwNlFETFExUUdCX0xNOG5YdUhSSHpuLUJnbFVQQXA?oc=5"
+        },
+        {
+          "name": "Game Informer",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN1M3OFFqOEV4QkgxNXZvcXFHSDFlNDJyX3ZrYVoxTjFZcldBNWRQMW42VVg2OVB5OWxHRy1JUi1CU3Z5NXZhZGlmNDhLalc4YnlJUUxLOFpiREpHSlNqVkhvWFBSUmMtbmZjTlVYeF85X2tfUld4ZS1JNFpHTWVaYUpMN1FJa1NmNXBfeXkwOC1zMDh6X2tRYWFQT3lwcERMV3pFM3JRSTNWSXB0ZC1vMzNXaXlKT21raVdVMg?oc=5"
+        }
+      ],
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg"
+      ]
+    },
+    {
+      "headline": "Lopes knocks out Oliveira in 58 seconds",
+      "summary": "Diego Lopes knocked out champion Charles Oliveira with a left hand and hammer fists in 58 seconds to win the BMF title at UFC 335 in Las Vegas, his first win since moving up to lightweight.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Top story on Google News Sports",
+      "context": "The BMF belt is a special UFC title for its most exciting fighters; Lopes is its fifth holder since 2019.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjFjenczNjJQZHUwWXV1eUdpVEV5LTRnaGIyRUtZNkhuU3ZhZTByWXZSVlhRQV9GUnNkdlJaOUczcGFMNXkxb0U0RUYwSElpMUdlbVdKamViT1NleG5wRUs4eEpFdHBCRm53YjBncEVVX2pyMW9yckNpWV9JVFFZbVVuenhDdTFOWTdVMjM5YkpyNE8wYkpRRm1rRzZWUUhV?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/80a4/live/4d475860-f6b9-11f1-9b04-774d81fbcce5.jpg"
+      ]
+    },
+    {
+      "headline": "Celtics beat Wembanyama's Spurs to win NBA Cup",
+      "summary": "Boston beat San Antonio 94–84 in the NBA Cup final in Indianapolis; Paul George scored 22 and Jayson Tatum was named tournament MVP, while Victor Wembanyama had 30 points and 14 rebounds in defeat.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "The NBA Cup is the league's in-season tournament, now in its fourth year; the Spurs also lost last year's final.",
+      "sources": [
+        {
+          "name": "LRT Sport",
+          "url": "https://www.lrt.lt/naujienos/sportas/10/3142009/wembanyamos-vedama-spurs-ekipa-iveike-celtics-krepsininkai-nba-taures-cempionai"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFd2QUhIdnJ5eWpHZXJtX2Z4Zmg3c05GS2F2UXdrYTIzZUJWNHhhcGdFNFBGaUhQRkJIT1E0TDVWZzU4ZVlLQlBUcGxDbVJIMW1SMS1rRWx5NnJ0aE5nWWhXaDFhRTFZbnFmTi1xWFlOb0RtMmdiajV3R1h3NGJpU3JDZEx6d2s5bDl6WTN5TlpYM3pQcUpCM2ZJNWl2bUp5YnFXOEt6RUtnRXJXWV9HSkFHS185dXdiOEloRU5iYjVFRXExMjVrWQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/12/2562840-42431-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "NASA restores contact with Voyager 1 by rebooting it",
+      "summary": "Voyager 1 stopped sending data on 14 November; NASA restored it by resetting its flight data computer and fixing misconfigured settings, using records from 1981. The probe is now more than one light-day from Earth.",
+      "category": "science",
+      "highlight": false,
+      "coverage": 1,
+      "why": "A fun space story",
+      "context": "Launched in 1977, Voyager 1 is the farthest human-made object and entered interstellar space in 2012.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+        }
+      ],
+      "images": [
+        "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "„Vienas namuose“ koncertas su LVSO ir Kauno choru",
+      "when": "Gruodžio 19 d., 18:00",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "Rokas Yan – koncertas „Alkis“",
+      "when": "Gruodžio 18 d.",
+      "where": "Arena Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "G20 summit hosted by Trump",
+      "when": "From today, 13 December",
+      "where": "Miami, Florida",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143013/trumpas-rengia-g20-virsuniu-susitikima-putinas-prisijungs-nuotoliu"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/donaldo-trumpo-g20-susitikimo-planuose-vladimiras-putinas-nuotoliu-ir-vakariene-su-xi-jinpingu-57-2827610?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ]
+    },
+    {
+      "title": "Trump hosts Xi Jinping for dinner after the G20",
+      "when": "Tuesday, 15 December",
+      "where": "Miami, Florida",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-g20-susitikimo-majamyje-baltieji-rumai-pranesa-apie-donaldo-trumpo-ir-xi-jinpingo-vakariene-57-2827518?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142146/po-g20-susitikimo-majamyje-baltieji-rumai-pranesa-apie-trumpo-ir-xi-jinpingo-vakariene"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "In a tense 50-minute call, Trump reportedly raised his voice at Zelensky, questioned his will to end the war and urged him to go to Moscow; Zelensky invited Trump to Ukraine instead. The death toll from Russian strikes on buses in Zaporizhzhia rose to 27, and Moscow has confirmed only two of the three proposed holiday truces.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022. After early Russian retreats, the war settled into a grinding front-line fight with heavy missile and drone strikes on cities. Trump promised to end it quickly after winning the 2024 election, but talks have stalled and US-Ukraine relations have been strained.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142006/karas-ukrainoje-axios-per-itempta-pokalbi-trumpas-pakele-balsa-pries-zelenski"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/9af550fc5cb01bb1d5d3def43295e1ff45902af1/213_0_2563_2051/master/2563.jpg?width=700&quality=85&auto=format&fit=max&s=06e30cdc6a3c6cd7c52d78974ab5e625"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "The Houthis claimed attacks on Jeddah port and a Saudi oil pipeline after Saudi-led coalition strikes killed more than 50 people in Yemen, including 41 at a detention facility in Saada; Saudi air defences shot down ballistic missiles and drones aimed at Riyadh.",
+      "context": "The Houthis seized Yemen's capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015, starting a war that killed hundreds of thousands. After a four-year truce, fighting resumed in July, opening a new front in the regional war that began with US and Israeli strikes on Iran in late February.",
+      "sources": [
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142052/rijada-atakavus-husiu-raketomis-ir-dronais-saudo-arabijos-koalicija-juos-pereme"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Iran has expanded its attacks in an effort to throttle Gulf oil exports, the Financial Times reports.",
+      "context": "The war began in late February 2026 with US and Israeli strikes on Iran. Iran and its allies have since hit back across the region, including at shipping and oil infrastructure, and the fighting has spread to Yemen and Saudi Arabia.",
+      "sources": [
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY0JBY1dpaHVhRFk3LXUtYVZqM3Y4Q244RVBjNWotUEJGZ2pQSDhxd1hIclEyRVpLQ2JfbmJQbFQzS0JHbFhld1N1b3RFam9oWFNOUXlmajNRa0plWTB2S3d0SzdEdnNtbDhuUlRJblEyODNYLWZtS0g5U3ZyT1ljNjJXQVg?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "Israeli strikes have killed at least 15 people in Gaza in Gadi Eisenkot's first two full days as prime minister. Doctors in Khan Younis delivered a baby by emergency C-section after a strike killed his mother and father; he is in critical condition.",
+      "context": "The war began after the Hamas-led attack on Israel on 7 October 2023, which killed about 1,200 people. Israel's offensive has since killed more than 74,800 people, according to Gaza's health ministry. A ceasefire took effect in October 2025, but near-daily Israeli strikes have continued, and Netanyahu was replaced as prime minister by Eisenkot this week.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3142099/gelbetojai-gazos-ruoze-per-izraelio-smugius-zuvo-keturi-zmones"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/4ea42197112e783afa2f67d1606ed086568e92c7/391_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=54c68606d37f32677ee523d0e589a80c"
+      ]
+    },
+    {
+      "id": "australia-cyber-attacks",
+      "title": "Cyber-attacks on Australia",
+      "update": "Woolworths warned of gaps in groceries before Christmas, worst in south-east Queensland, Adelaide and inner Melbourne, after the attacks hit its distribution centres. At the G20, Albanese will tell AI company bosses they must be a solution to hacking, 'not an accelerant'.",
+      "context": "In the past fortnight, a wave of cyber-attacks has hit at least 20 Australian businesses and two government departments, exposing the personal data of tens of millions of people. Officials say hundreds of criminal groups are using AI in the attacks.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a2db44d63852b1611d43b522cd5fb9b4cee7618e/196_0_3779_3024/master/3779.jpg?width=700&quality=85&auto=format&fit=max&s=d2f9ec17ce7f69d9940afc9e390a9ac8"
+      ]
+    },
+    {
+      "id": "europe-protests",
+      "title": "Protests across France and Europe",
+      "update": "Protesters in Italy demanded Giorgia Meloni's government resign over the high cost of living, stagnant wages and education cuts, and Rome police used water cannon near the Colosseum.",
+      "context": "Anger over austerity budgets and the cost of living has fuelled protests and strikes across Europe in recent months, from France to Belgium, where national strikes against spending cuts cancelled hundreds of flights.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3hsQmgwSHY5RVNJOUl2a25fMjB1bnAwejdOVjJYdkZwY09VZ253bnpCNGxYTDJjYVpGR0ZjZFlLOHlaVXZXcUtLdmFzOW1wOWNaRV9wNlNwSjViZ21BbU1tZ3JkbHFHVjF2emw3elp0RXBxelFGN182b2x5emljUjRGMFNwaWV5QTl2aUNEU3VQQlNocWZRZEVPLXI0c3J3dWRfNE4wRHE?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "nvidia-spy-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Huang admitted and apologised for 'poor judgement about security' before US lawmakers, but said he was unsure whether he had held security clearance, leaving members of both parties asking more questions.",
+      "context": "Nvidia boss Jensen Huang had a secret affair with a tech executive now suspected of spying for China, and reportedly left his phone and computer in her presence. US prosecutors say Nvidia chips were meanwhile reaching China illegally, and Congress has called him to testify several times in recent weeks.",
+      "sources": [
+        {
+          "name": "BBC Tech",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWldLeGxXQ18xMnkxcXVpS1hJRnFUYU5PbmVuUGtSUDBnN3p5a1hDdjhtQlBlRVlDVGVURUpLa1kyNDhLbVJFS3UyYVpxUnhGMld5M1RZTFZIek5DUjdQZ3hiVDVNWnFVMjVZLVBid1RjNF9JT1MtQk0wLVh4ajZ5NzJmdHpTRUpjaUtodzIyRG45TVF1SmhPc0RYUXVfaWE3eHM4ZE9rejR5aFktV0xjVmo5YlVueTEzOF9Yby1mSldua0U4NlM4?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "Sudan civil war",
+    "Afghanistan-Pakistan clashes",
+    "Violence in the West Bank",
+    "Cyber-attacks on European refrigeration systems",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 533,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "VGC: no recent items"
+    ]
+  }
+}
