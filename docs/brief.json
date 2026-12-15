@@ -1,280 +1,298 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T07:03:34+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:03:38+00:00",
   "weather": {
     "min": -2,
-    "max": -1,
-    "precipitation_mm": 0.4,
-    "wind_max_kmh": 12,
-    "code": 71,
-    "rain_from": null,
-    "text": "Vilniuje -2…-1 °C, sniegas."
+    "max": 1,
+    "precipitation_mm": 1.7,
+    "wind_max_kmh": 13,
+    "code": 73,
+    "rain_from": "07:00",
+    "text": "Vilniuje -2…1 °C, sniegas, krituliai nuo 07:00."
   },
   "fact": {
-    "text": "Female African buffaloes hold a kind of 'vote' to decide where the whole herd goes to graze next.",
+    "text": "Before Hollow Knight: Silksong was revealed, fans hunted for 'clues' in Imagine Dragons, Napoleon's marriage and even a chocolate cake.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/African_buffalo"
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Hollow_Knight:_Silksong_pre-release_community"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "G20 meets in Miami",
+  "widget_headline": "G20 split on Ukraine",
   "heads_up": [
-    "Šylant sniegą keis lietus – keliai ir šaligatviai bus slidūs.",
-    "Nuo vasario maitinimo įstaigose įsigalioja naujos taisyklės."
+    "Policija pradeda intensyvius vairuotojų patikrinimus visoje Lietuvoje.",
+    "Sinoptikai perspėja apie pavojingus orus – sniegą keis lietus, būkite atsargūs."
   ],
   "lithuania": [
     {
-      "headline": "Vokietijoje apvirto iš Vilniaus važiavęs autobusas, žuvo du žmonės",
-      "summary": "Vokietijoje apvirto iš Vilniaus važiavęs keleivinis autobusas – žuvo du žmonės, aiškėja naujų nelaimės detalių.",
+      "headline": "Kariuomenė ir prezidentas: 40 tūkst. rusų karių Kaliningrade nėra",
+      "summary": "Kariuomenė paneigė Volodymyro Zelenskio teiginį, kad Rusija netrukus dislokuos Kaliningrade daugiau nei 40 tūkst. karių: ten esančios pajėgos kelis kartus mažesnės, o pagrindiniai Rusijos pajėgumai prikaustyti Ukrainoje. Prezidentas Gitanas Nausėda sakė, kad Ukraina „sutirštino spalvas“, o po Valstybės gynimo tarybos įspėta, kad invazijos grėsmė maža, bet šešėlinio karo – padidėjusi.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "",
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "Rusija Ukrainą plataus masto karu užpuolė 2022 m. vasarį, o Kaliningrado sritis – stipriai militarizuotas Rusijos eksklavas tarp Lietuvos ir Lenkijos. Neseniai Vladimiras Putinas pareiškė, kad Maskva stiprins pajėgas Kaliningrade, o Zelenskis, remdamasis Ukrainos žvalgyba, prabilo apie 40 tūkst. karių. Žiniasklaida taip pat pranešė apie gausius Rusijos karinių lėktuvų skrydžius į sritį.",
       "sources": [
         {
-          "name": "15min.lt",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTEpsWUZRQV9ESnZHaWYtUkhJVThwMjQ4SGRMLVRGTHA2a29KTTdmQVRvZzJpektMYktuaTdYaHA3NjhzcTJySXlXbTQ0TGN0MXBING5nU3h1Wk5TTXNWdkxtTF8wMXJkU1lkVTVvUDVrMm5qTkc1bVZIOXgteFR4VWVROVBQRVZKUndyekpJZDN5emdzQ1NvZWRPUUVrcmxJcVotV2ppczBHZng0eVFqTVVfcm9xUnNMMUZZTjdVZVktalVOdVd5R0Z0QW9QYVUwWnFjNF9oblpBNHdIV3lrOGJSZGRBbTFJWlNEME9lRFdnQVo5d2RJ?oc=5"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144455/lietuvos-kariuomene-apie-40-tukst-rusu-kariu-kaliningrade-ju-ten-nera-ir-negali-buti"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/gitanas-nauseda-ukraina-sutirstino-spalvas-del-rusu-kariu-kaliningrade-56-2828922?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ],
-      "images": []
+      "images": [
+        "https://www.lrt.lt/img/2025/06/06/2092470-368841-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/08/07/2457982-279476-1287x836.jpg"
+      ]
     },
     {
-      "headline": "Pradėjo kursuoti traukiniai Vilnius–Daugpilis–Ryga",
-      "summary": "Pradėjo kursuoti keleiviniai traukiniai maršrutu Vilnius–Daugpilis–Ryga, sujungiantys Lietuvos ir Latvijos sostines per Daugpilį.",
+      "headline": "Siūloma tranzitą į Kaliningradą riboti dviem maršrutais ir para",
+      "summary": "Vidaus reikalų ministras Martynas Katelynas siūlo, kad tranzitu vykstantys Rusijos piliečiai Lietuvą kirstų tik dviem privalomais maršrutais – nuo Medininkų arba Šalčininkų iki Kybartų – per 24 valandas, o nukrypusiems būtų skiriamos didesnės baudos. Priežastis – rusai pastebimi prie kritinės infrastruktūros objektų; siūlymą palaiko krašto apsaugos ministras Robertas Kaunas.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Tiesioginis traukinys tarp Vilniaus ir Rygos ilgą laiką nekursavo, o greitasis „Rail Baltica“ geležinkelis atidėtas iki 2034-ųjų.",
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "Rusijos piliečiai per Lietuvą į Kaliningradą keliauja pagal 2003 m. Lietuvos ir ES susitarimą dėl supaprastinto tranzito, kuriame nustatytas 24 valandų limitas. Po Rusijos invazijos į Ukrainą 2022 m. tranzito kontrolė griežtėjo, o šią vasarą Seimas atmetė opozicijos siūlymą tranzitą riboti 6 valandomis.",
       "sources": [
         {
-          "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkoxOXo0RlpocHdDeDRNeV9PSl9KRGhvVEI3T0NZY2p5WmpCMHVYdFYwb2NwLUNvU2tPUHJWVmViVlVQN2t1bUdreU54RjUwdlZJZlJkV3pBcXgwMVByOFZUcF9fYUlCWjJmUVFMN19xbWloS0o1ai1fcjh0XzB2eEVnbUc4SWpHVDg0UW45SzN6dWh1WXBHU3N1ZS05TDlid3pBVHNwemdvNGVnbmdjU0JTZVZUQQ?oc=5"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3144250/lithuania-considers-restricting-kaliningrad-transit-to-two-routes-and-24-hours"
+        },
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3144046/kaunas-palaiko-aiskius-kaliningrado-tranzito-marsrutus-negaletu-klaidzioti-po-lietuva"
         }
       ],
-      "images": []
+      "images": [
+        "https://www.lrt.lt/img/2026/10/13/2511021-804862-1287x836.jpg"
+      ]
     },
     {
-      "headline": "Dėl Taivaniečių atstovybės svarstomas dar radikalesnis scenarijus",
-      "summary": "Politikai ir žiniasklaida svarsto dar radikalesnį sprendimą dėl Taivaniečių atstovybės Vilniuje; apie tai rašė penki portalai.",
+      "headline": "„Orlen“ už 2026 m. sumokės bent 150 mln. eurų, mokestis taikomas tik 2027-iesiems",
+      "summary": "Vyriausybė nusprendė solidarumo įnašą naftos sektoriui taikyti tik už 2027 m. pelną, o ne už 2026–2027 m., kaip siūlyta; vietoj to „Orlen Lietuva“ pasirašė memorandumą už 2026 m. savanoriškai sumokėti bent 150 mln. eurų. Pinigai skirti Valstybės gynimo fondui.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "2021 m. Vilniuje atidarius Taivaniečių atstovybę, Kinija pažemino diplomatinius santykius su Lietuva ir įvedė prekybos apribojimus. Nuo tada Lietuvos valdžia ne kartą svarstė, ar keisti atstovybės pavadinimą, kad santykiai su Pekinu atšiltų.",
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai, „Google“ naujienų #2",
+      "context": "Valdančioji koalicija siūlė 2026–2027 m. naftos įmonių viršpelniui taikyti 33 proc. mokestį ir surinkti 150–500 mln. eurų gynybai. „Orlen“ tam aršiai priešinosi, o Seimo teisininkai įspėjo, kad apmokestinti 2026 m. pelną būtų neteisėta atgaline data.",
       "sources": [
         {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3144086/lithuanian-government-backs-down-on-windfall-tax-for-2026-oil-profits"
+        },
+        {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1BZTEFGZU5NcUNMeWRUYThpbWxJRERrVmVxWXRFNFFaU1FxZFNZakZCZ2U3QUFiRndyMGxldlNxaWxQQ0pfbDZHLUo5UXZWZHNuVERaX3VEbnpZNjBDRGlweW45ZEE2T29DWko3c19faUY4SDRRRXoxVXp3cTY4YS1fVGY3aXZyZzNiWnBXNkFGb19WZXNzMWk1bnNyNXJ1YlJjNEY0MA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUDN0cmZ6UWRRM1FYaFd6eUZ3b09TdHhpcmdRMHFJRU85dmd4c2M4SXRzSm9DLUJ2NWJGTHktSUhaVXY2SkNYTEppTHNZQXhrakJSdU9rbXRtODZxTGpoVHVZNE1ES1JQaG9VNkt0R1RkalNnbFV1bUFoTUhOWG1SX2I3dzRwYlZpMUVOUU9NYnVzSWZfSEk1bE1VQ08tMUFwT0c2NmFlUTFkcVZuTGc?oc=5"
         }
       ],
-      "images": []
+      "images": [
+        "https://www.lrt.lt/img/2026/11/12/2537800-228684-1287x836.jpg"
+      ]
     }
   ],
   "world": [
     {
-      "headline": "Trump hosts G20 leaders at his Miami golf resort",
-      "summary": "Trump is hosting G20 leaders, including Xi Jinping, Macron and Modi, at his Doral golf resort near Miami on Monday and Tuesday; Putin will join by Zoom and Zelensky was not invited. UK PM Andy Burnham says he will stay in the room and demand an immediate ceasefire in Ukraine, and Trump dines with Xi on Tuesday, when their trade truce may be extended.",
+      "headline": "G20 split on Ukraine after Putin addresses summit",
+      "summary": "Speaking to the G20 in Miami by video, Putin denied Russia had invaded Ukraine and questioned Kyiv's legitimacy, while European leaders and UK PM Andy Burnham blamed him for the killing; Trump said 'it takes two to tango' and Zelensky must work on peace too. Leaders were also split on trade and AI on the first day, and Trump meets Xi on Tuesday, the final day.",
       "category": "general",
       "highlight": false,
-      "coverage": 12,
-      "why": "Top story on Google News; covered by 12+ outlets",
-      "context": "The G20 brings together the world's 20 leading economies; Trump hosts it weakened at home after his Republicans suffered a heavy defeat in the November midterms.",
-      "sources": [
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/tvyrant-itampai-del-vladimiro-putino-dalyvavimo-nuotoliu-donaldas-trumpas-priima-g20-lyderius-57-2828054?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143013/trumpas-rengia-g20-virsuniu-susitikima-putinas-prisijungs-nuotoliu"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/44e5/live/e4bd47c0-f76a-11f1-a177-cdd300155b36.jpg",
-        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMjEwNDQmZGF0ZT0yMDI2JTJGMTIlMkYxNCwyNjY1ODk0MTk4/ap-6b1f91d97a3d1.jpg"
-      ]
-    },
-    {
-      "headline": "Earthquake in northwest China kills at least 61",
-      "summary": "A magnitude 5.8 earthquake struck Huining county in Gansu province early on Monday, killing at least 61 people and injuring 121; up to 44 are believed trapped, and rescue is slowed by snow and freezing temperatures. More than 6,300 houses were damaged.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 8,
-      "why": "Covered by 8 outlets",
-      "context": "A quake in Gansu killed about 150 people in December 2023.",
+      "coverage": 5,
+      "why": "Covered by 5+ outlets, top of BBC and Google News",
+      "context": "Russia launched its full-scale invasion of Ukraine in February 2022. Western leaders have since tried to isolate Putin, while Trump has pushed for a negotiated end to the war; Ukraine, not a G20 member, was not invited. This year's summit is held at Trump's own golf resort in Florida, and the UK takes over the G20 presidency next.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEs2U19jQXlCQmc0RnEyNEE2MGxvaUpieHJkejFhS0VJbFpTbVZlV3J6WW0ySGNzVVhqRC03QTdpaTNETWdmWTE4MnY2elVubjlDT3RCcVJFN2dZUXBNbVRuRDdBMUtiRzZaU1VLanAxY1A2eFA1cW8tclhGaVlWdVBsSXFGNlF1a0ZwVUtrNWV5YXdEVjZTRG1UWGlQNGVqc3RpQkhFSVBQLWZk?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-        "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=806f2fa93b324243858c3ee89a9d4776"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg"
       ]
     },
     {
-      "headline": "Netanyahu rallies supporters against Israel's new government",
-      "summary": "Ousted PM Benjamin Netanyahu applauded a violent anti-government protest in Tel Aviv where crowds chanted 'death to Arabs' and attacked police and journalists, while a larger rally backed new PM Gadi Eisenkot. Eisenkot is launching a state inquiry into the 7 October 2023 security failures on Monday and will meet Trump in Florida.",
+      "headline": "Judge dismisses leak case against ex-FBI chief James Comey",
+      "summary": "Judge Trevor McFadden dismissed the case accusing James Comey of having a 2016 leak of defence information to the New York Times arranged, ruling that prosecutors had missed the 10-year deadline because they never obtained a grand jury indictment. It was the third criminal case against Comey under Trump, who says it will be refiled.",
       "category": "general",
       "highlight": false,
-      "coverage": 8,
-      "why": "Covered by 8 outlets",
-      "context": "Netanyahu returned to power at the end of 2022 with the most right-wing government in Israel's history. After Hamas's 7 October 2023 attack, which killed nearly 1,200 people, he led the war in Gaza and long blocked a state inquiry into the failures. Former army chief Gadi Eisenkot replaced him last Thursday at the head of a fragile minority government.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143026/izraelyje-mitingai-uz-ir-pries-naujaja-vyriausybe-sulaikyta-16-zmoniu"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "images": [
-        "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=767b0a71484656dc814f9529bb43ace9",
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg"
-      ]
-    },
-    {
-      "headline": "Former Canadian PM Paul Martin dies at 88",
-      "summary": "Paul Martin, Canada's Liberal prime minister from 2003 to 2006 and the driving force behind the creation of the G20, died of natural causes on Sunday aged 88. As finance minister he turned a deficit of nearly 6% into the first surplus in almost three decades, and as PM he legalised same-sex marriage.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Often called 'the father of the G20', he was its first chair; this year's summit opens in Miami today.",
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Trump fired Comey as FBI director in 2017 during the Russia investigation, and Comey became one of his best-known critics. Since Trump returned to office, the Justice Department has repeatedly charged him; this is the second of those cases a judge has dismissed this year.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkpUeTZVX3I4VWVrT3FYa2thczBkOWlqRHUzOFBwcHJ0djUybFJIZHBOSHg2WjJId0ZFTXFsVWE5WnJNRjZsbVhyZVBsa3pyTy1BZnpBZlpiQnpPcW4ydTYyb1A0OHdNOXlHRkFteUhzMFpZMS1XVWhIUTlpNXYxV1Myb3V3STdPS1MwcEp5bm9odWpuYnBEblNjNEVWUmc5TldqN0M1WnFQX2VEVE00MFpIenFaQTk5azJBV2s1VGRoYWs?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg"
       ]
+    },
+    {
+      "headline": "Israel's new government orders inquiry into 7 October attack",
+      "summary": "Prime Minister Gadi Eisenkot's cabinet unanimously approved a five-member state commission of inquiry into the failures before the Hamas-led attack of 7 October 2023 and the war that followed, covering August 2014 to January 2026. Netanyahu, who long resisted such an inquiry, called it a 'whitewash'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "About 1,200 people were killed and 251 taken hostage on 7 October 2023, triggering the Gaza war. Netanyahu refused a state inquiry for years, saying it would be biased against him; Eisenkot, a former army chief, promised one before October's election and formed a government last Thursday.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+        },
+        {
+          "name": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg"
+      ]
+    },
+    {
+      "headline": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+      "summary": "President Abelardo de la Espriella formally severed relations with Cuba and Nicaragua and ordered their diplomats to leave, fulfilling a campaign pledge to turn towards the US and away from what he calls 'authoritarian' governments.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Cuba and Nicaragua are left-wing governments long at odds with Washington, while de la Espriella's right-wing government is moving Colombia closer to the US.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
+        }
+      ],
+      "images": []
     }
   ],
   "interesting": [
     {
-      "headline": "Video games like Tetris can derail AI cyberattacks",
-      "summary": "Security firm Tracebit planted games modelled on Tetris, Frogger and NetHack in a test AWS environment: AI hacking agents completed 21% fewer objectives and took 2.7 times longer, and one model spent 104 of its 120 minutes playing NetHack.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "AI-powered cyberattacks are a fast-growing threat; slowing attackers buys defenders time.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "Cinemas brace for record 'Dunesday' weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three both open on 18 December; forecasts put Doomsday at about $400m and Dune 3 at about $100m, twice Barbenheimer, and chains expect over 10% of their 2026 ticket sales that weekend.",
+      "headline": "First reactions to 'Avengers: Doomsday' after world premiere",
+      "summary": "Marvel's 'Avengers: Doomsday' premiered at LA's Intuit Dome, with first reactions calling it an action-packed, nostalgia-fuelled spectacle and Robert Downey Jr. 'genuinely terrifying' as Doctor Doom. It opens on 18 December, the same day as 'Dune: Part Three', and is tracking for a huge opening.",
       "category": "film",
       "highlight": true,
-      "coverage": 2,
-      "why": "Biggest box office weekend expected ever",
-      "context": "Barbenheimer was the July 2023 double release of Barbie and Oppenheimer.",
+      "coverage": 4,
+      "why": "Covered by 4 outlets",
+      "context": "It is the 39th film in the Marvel Cinematic Universe.",
       "sources": [
         {
-          "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/"
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
         }
       ],
       "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune-3-promo-image.jpg?quality=90&strip=all&crop=0,0,100,100"
+        "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_5dbbd3.jpg"
       ]
     },
     {
-      "headline": "Man Utd stay in relegation zone after losing to bottom side Palace",
-      "summary": "Jean-Philippe Mateta scored twice as bottom club Crystal Palace beat Manchester United, who stay in the relegation zone and could be bottom of the Premier League on Christmas Day.",
-      "category": "sports",
+      "headline": "OpenAI launches Skydive for voice-controlled computer use",
+      "summary": "OpenAI's Skydive lets the ChatGPT macOS app operate a computer by voice, which the company says is over 10 times faster than its earlier computer-use tools, clicking up to 300 times a minute. It is limited to Pro and Business users for now and is compute-hungry: the $100 plan allows about 5 hours a week.",
+      "category": "ai",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
       "context": "",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
         },
         {
-          "name": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWxaZ3FIdzZEMFhrMjUwdzZJTUo0UERUd0kzanUycjY1RDZfLWJVbm12SmhwbGJuWlJ6dlU5MWpYeXdyci1TUnpjVUNYbDRQM3VYUGNFTHFfY094MHVsek4wRHRhNk5xSG8tcWpiOVBQLUtfeS11N3pfREkxYWJYUVhKRENlQjRuVklEWDNCT3FfR2lCSnBueEpqbDIwcE5ZcHpwRGRjY0JNZjNRSHB6VDdxUzd3M0hkWUpQS0RRMA?oc=5"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98ce/live/5016d960-f738-11f1-a11e-7d1d67700488.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100"
       ]
     },
     {
-      "headline": "The Witcher 4 hits 1 million wishlists in under a day",
-      "summary": "The Witcher 4 passed 1 million wishlists in under 24 hours after its Game Awards trailer revealed Lady Gaga as Nilfgaardian governor Aurelia Vanderhoff; the game targets a 2028 release on PS5, Xbox and PC.",
-      "category": "gaming",
+      "headline": "Euro banknotes get first major redesign, with birds and rivers",
+      "summary": "The ECB picked a 'birds and rivers' design, chosen by almost 10 million voters, for its first full redesign of euro notes, with the white stork – Lithuania's national bird – on the €50. The notes are due to enter circulation by around 2031, with EU buildings on the reverse.",
+      "category": "design",
       "highlight": true,
-      "coverage": 1,
-      "why": "Big gaming record",
-      "context": "",
+      "coverage": 5,
+      "why": "Covered by 5+ outlets",
+      "context": "Euro banknotes first came out in 2002 with stylised windows, doorways and bridges.",
       "sources": [
         {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes"
+        },
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUFuZEdLWmlhT3U2TmNSbk83aklYOXZDSndQbWxpcW1qRVloN3Z2M1pqQ3BNd3lrY0lZUF9laUtreDdQWmpTeE03T3VKOGJHYlo0cmgzd3BFckttNGRwX3hWd1ZlNkpPci1qRk1JUFFQVHVCazBkWGU5QVU2Rlg5WDNQM2IzZ0tDcEQwcFdfQmxaMjFkMF9jU0Q1S1duVDVqTnZqUnJ4OUlMVHNuVkE?oc=5"
         }
       ],
       "images": [
-        "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp"
+        "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585"
+      ]
+    },
+    {
+      "headline": "Path of Exile 2 nears 1 million players at full launch",
+      "summary": "Path of Exile 2 left early access as a free-to-play 1.0 release and hit 958,000 concurrent players across platforms on its launch weekend, nearly 700,000 of them on Steam, a record for the game.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Record player count",
+      "context": "It is a challenging Diablo-style action RPG by Grinding Gear Games.",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp"
       ]
     }
   ],
   "events": [
     {
       "title": "„Vienas namuose“ koncertas su Lietuvos valstybiniu simfoniniu orkestru",
-      "when": "Šeštadienį, gruodžio 19 d., 18:00",
-      "where": "„Arena Vilnius“",
+      "when": "Gruodžio 19 d., 18:00",
+      "where": "Arena Vilnius",
       "scope": "vilnius",
       "sources": [
         {
@@ -284,7 +302,7 @@
       ]
     },
     {
-      "title": "20-asis Vilniaus trumpųjų filmų festivalis",
+      "title": "Filmo „Barakuda“ premjera ir susitikimas su kūrybine grupe",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -296,46 +314,30 @@
       ]
     },
     {
-      "title": "„Kopa. Trečia dalis“ – išankstinė premjera",
-      "when": "Šią savaitę",
-      "where": "Kino teatras „Pasaka“",
-      "scope": "vilnius",
+      "title": "Large Russia-Ukraine prisoner exchange in Belarus",
+      "when": "Tuesday–Wednesday, 15–16 December",
+      "where": "Belarus",
+      "scope": "global",
       "sources": [
         {
-          "name": "Pasaka",
-          "url": "https://www.pasaka.lt/repertuaras"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/baltarusijoje-antradieni-ir-treciadieni-vyks-didelis-maskvos-ir-kyjivo-apsikeitimas-belaisviais-57-2828978?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         }
       ]
     },
     {
-      "title": "Australia marks one year since the Bondi Hanukkah massacre",
-      "when": "Today",
-      "where": "Sydney Opera House and nationwide",
-      "scope": "global",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "UK grooming gangs inquiry begins public hearings",
-      "when": "This week",
-      "where": "United Kingdom",
+      "title": "Trump hosts new Israeli PM Gadi Eisenkot",
+      "when": "Next week",
+      "where": "Florida, USA",
       "scope": "global",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143137/trumpas-floridoje-priims-naujaji-izraelio-premjera"
         }
       ]
     }
@@ -344,37 +346,43 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "UK defence chief Sir Richard Knighton will warn that Putin is likely to step up 'below the threshold' hybrid attacks on NATO countries in 2027, while Putin said the Sarmat missile system has gone on combat duty.",
-      "context": "Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. After Ukraine pushed Russian troops back from Kyiv, the war settled into a grinding front line in the east and south, with long-range strikes on both sides. Since 2025 Trump has pressed both sides toward a deal, so far without a ceasefire.",
+      "update": "Russia confirmed three 48-hour ceasefires (24–25 December, 31 December–1 January and 6–7 January), and the largest prisoner exchange of the war is due in Belarus on 15–16 December. Zelensky complained US interceptor deliveries are being slow-walked, and Britain said Russia was behind a June cyber-attack on its energy sector.",
+      "context": "Russia invaded Ukraine in February 2022 after years of conflict that began with its 2014 annexation of Crimea. Ukraine pushed Russian forces back from Kyiv, but the war became a grinding front-line fight in the east. Peace efforts have repeatedly stalled.",
       "sources": [
         {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/jk-pajegu-vadas-vladimiras-putinas-2027-metais-ples-hibridines-atakas-pries-nato-salis-57-2828012?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/baltarusijoje-antradieni-ir-treciadieni-vyks-didelis-maskvos-ir-kyjivo-apsikeitimas-belaisviais-57-2828978?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         },
         {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
         }
       ],
-      "images": []
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
+      ]
     },
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "Iran's IRGC said it struck a US drone communications centre at Kuwait's Ali Al Salem airbase, its first known strike on Kuwait in weeks, and claimed mines hit five tankers in the Strait of Hormuz, which the US denies.",
-      "context": "The conflict erupted on 28 February 2026, when the US and Israel launched attacks on Iran. It widened to Iranian strikes on Israel and on Gulf Arab states that host US bases, and in November Iran stepped up attacks on Kuwait and Bahrain while asserting control over the Strait of Hormuz.",
+      "update": "The US said it fended off an Iranian strike on its forces in Kuwait, Iran said eight tankers hit mines in the Strait of Hormuz in a day, and the EU sanctioned Iranian state actors over cyber-attacks on French supermarkets.",
+      "context": "The US and Iran, hostile for decades over Iran's nuclear programme and regional influence, have been at war this year. Iran has struck US bases in the Gulf and disrupted shipping in the Strait of Hormuz with mines.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+          "name": "Fox News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec19JZmxRSmtfNXJ5TkZDd2pIajZqM3RMbXMtd0k0SXhnRzhFZkxLdjVMQW1PUEdudHY2a0s0dnlQY0ZnNFVFWTBtX29lakFRZzRwbFB5MFJKU2FXMjA4bFJ2OHdLRTRIUkE?oc=5"
         }
       ],
       "images": []
@@ -382,20 +390,16 @@
     {
       "id": "saudi-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "Trump said he was 'not happy' with Houthi attacks on Saudi Arabia, and the Saudi crown prince is skipping the G20 because of them; analysts say a UK-made Paveway IV guidance kit was used in the Saudi strike on a Saada detention centre that killed at least 57.",
-      "context": "The Houthis seized Yemen's capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015 to restore the government. A 2022 truce largely halted the fighting, but it resumed this summer, with Houthi missiles and drones now hitting Saudi cities, ports and pipelines.",
+      "update": "A boom was heard in Riyadh as the Saudi-led coalition said it intercepted a Houthi ballistic missile over the capital.",
+      "context": "Yemen's Houthi rebels seized the capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015. A truce largely held from 2022, but fighting between the Houthis and Saudi Arabia flared again this year.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
         }
       ],
       "images": []
@@ -403,46 +407,38 @@
     {
       "id": "gaza-war",
       "title": "Gaza war",
-      "update": "New foreign minister Yair Lapid called the suffering of 1.4 million Gazans living in tents a 'human tragedy' and vowed to fire ministers who call for starving civilians; at least 19 people have been killed in Israeli strikes since Eisenkot took office on Thursday.",
-      "context": "The war began on 7 October 2023, when a Hamas-led attack killed nearly 1,200 people in Israel and took 251 hostages. Israel's offensive has since killed more than 74,800 people, according to Gaza's health ministry. A ceasefire took effect in October 2025, but Israeli strikes have continued.",
+      "update": "Israel struck Hezbollah sites in Lebanon's Bekaa Valley, the first strikes approved by the new Eisenkot government, and Gaza's civil defence said Israeli strikes killed seven people on Sunday, including a seven-year-old girl.",
+      "context": "The war began on 7 October 2023 when Hamas-led fighters attacked Israel, killing about 1,200 people, and Israel's offensive devastated Gaza. A ceasefire took effect in October 2025, but Israeli strikes continue. Last Thursday Gadi Eisenkot replaced Benjamin Netanyahu as prime minister.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
         },
         {
           "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3143052/uzsienio-zurnalistai-ragina-naujaji-izraelio-premjera-atverti-gazos-ruoza-ziniasklaidai"
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3144044/gazos-ruozo-civilines-saugos-tarnyba-per-izraelio-smugius-zuvo-7-zmones-tarp-ju-mergaite"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5"
+          "name": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45QWlZbVphSmp4REduZjNuSFdDSWpZanhyMFZ2YkRWSGRhOGdHNlh3Ymdsci02cDlodUhESWhlcDRBQmprUUdaLWZrQzhtaW81a2RYRnMzVU5KQ0hzUGlpYWxWWFRWNThqbGF4WWJfa1BZM3FnNHhUSHFfYw?oc=5"
         }
       ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg"
-      ]
+      "images": []
     },
     {
       "id": "australia-cyber-attacks",
       "title": "Cyber-attacks on Australia",
-      "update": "Woolworths says the attack has cost it about A$180m in under a week and its online shop is still down, while stolen Australia Post customer data is being offered for sale; Albanese urged OpenAI, Anthropic and Google bosses to keep humans in control of AI.",
-      "context": "Over the past fortnight a wave of suspected AI-enhanced cyber-attacks has hit Australian retailers, banks, health firms and government bodies. The worst, on 8 December, knocked out Woolworths' online orders and more than 20 internal systems.",
+      "update": "Legal Aid and Tafe in New South Wales are the latest victims, with more than 20 companies reporting breaches in two weeks; Woolworths shelves still have produce gaps and its online shop remains down, costing supplier Ingham's up to A$20m.",
+      "context": "The hacking wave became public more than 10 days ago when Woolworths revealed an attack exposing data of millions of Australians, and it has since hit Australia Post, other firms and government agencies.",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5"
+          "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
         }
       ],
-      "images": []
+      "images": [
+        "https://i.guim.co.uk/img/media/b2fb573a71cc443651cd49a99162884e6e7f9aae/456_0_4546_3639/master/4546.jpg?width=700&quality=85&auto=format&fit=max&s=5074f0de1c418f84ad4e972d35b02b16"
+      ]
     }
   ],
   "quiet_ongoing": [
@@ -455,10 +451,11 @@
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 507,
+    "items_read": 557,
     "feeds": 31,
     "feed_problems": [
-      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Reuters: HTTPError: HTTP Error 503: Service Unavailable"
     ]
   }
 }
