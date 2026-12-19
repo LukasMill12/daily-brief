@@ -1,308 +1,298 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T07:03:44+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:03:34+00:00",
   "weather": {
     "min": 2,
-    "max": 2,
-    "precipitation_mm": 0.3,
-    "wind_max_kmh": 13,
-    "code": 51,
+    "max": 3,
+    "precipitation_mm": 0.0,
+    "wind_max_kmh": 16,
+    "code": 3,
     "rain_from": null,
-    "text": "Vilniuje 2…2 °C, dulksna."
+    "text": "Vilniuje 2…3 °C, debesuota."
   },
   "fact": {
-    "text": "Two of Saturn's moons, Epimetheus and Janus, share almost the same orbit, and astronomers spent twelve years thinking they were a single moon.",
-    "sources": [
-      {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
-      }
-    ]
+    "text": "An octopus has three hearts and blue blood: two hearts pump blood through the gills, and the third sends it around the rest of the body.",
+    "sources": []
   },
-  "lead_section": "world",
-  "widget_headline": "Epstein veto overridden",
+  "lead_section": "lithuania",
+  "widget_headline": "Įsilaužta į 15 įstaigų",
   "heads_up": [
-    "Lietuvoje plinta gripas: jau 20 mirčių, medikai prognozuoja dar didesnę bangą."
+    "Nuo sausio keičiasi „Via Toll“ tvarka važiuojantiems mokamais keliais – verta pasitikrinti.",
+    "Metų pabaigoje gali būti anuliuota dalis nepanaudotų kasmetinių atostogų."
   ],
   "lithuania": [
     {
-      "headline": "„Orlen“ po kibernetinės atakos Lenkijoje uždarė visas degalines Lietuvoje",
-      "summary": "Lenkijos energetikos bendrovė „Orlen“ ketvirtadienį prieš 11 val. laikinai sustabdė visų 30 savo degalinių Lietuvoje veiklą po didelės kibernetinės atakos prieš vieną pagrindinių grupės įmonių Lenkijoje. Lenkijos žiniasklaida spėja, kad atakai galėjo vadovauti rusų įsilaužėliai; kada degalinės vėl veiks, dar nežinoma.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Apie tai rašė 7 portalai",
-      "context": "„Orlen“ valdo ir Mažeikių naftos perdirbimo gamyklą – vienintelę Baltijos šalyse. Europoje pastaruosius du mėnesius smarkiai padaugėjo kibernetinių atakų.",
+      "headline": "Per „Microsoft“ spragą atakuota 15 Lietuvos organizacijų, tarp jų – krašto apsauga",
+      "summary": "Nacionalinis kibernetinio saugumo centras penktadienį skaičiavo jau 15 nukentėjusių organizacijų (ketvirtadienį – 11): devynias viešojo sektoriaus įstaigas, daugiausia savivaldybes (Trakų, Elektrėnų, Vilniaus rajono ir kt.), krašto apsaugos sistemos subjektus bei Vilniaus Centro ir Karoliniškių poliklinikas. Centras paprašė ES kibernetinio saugumo agentūros ENISA pagalbos ir ragina nedelsiant įdiegti „Microsoft“ saugumo atnaujinimus.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Tai pasaulinė „Microsoft“ programinės įrangos spraga; dėl jos buvo laikinai sustabdyta ir e. sveikatos sistema, tačiau, Registrų centro teigimu, duomenys nenukentėjo.",
       "sources": [
         {
           "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland"
+          "url": "https://www.lrt.lt/en/news-in-english/19/3148073/15-lithuanian-organisations-hit-by-cyber-incidents-linked-to-microsoft-vulnerability"
         },
         {
-          "name": "Kas vyksta Kaune",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0FMbDJTbV9mUW90dE5KUHFKNlFYWDk0RWdYWjlxdXJFYktvUGRPUVVnM3F0bTlsTjZqSXRSemNacUgwT1V2MUNDVzAzYk1EclZ3RVBHT1p3b2d5ZTcxeHlvbS00MHRkSC1HVUdaS010YWpOYWN4dWtmak9SSE9scGhPRkc1Zw?oc=5"
+          "name": "15min.lt",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzFKbGppUGR6YmNZdk00X25tTVBLbmtUbW1ESDZQTHR2WDBFeEVnNEE1dFBsYTdhem1JTEFEN0FGZnBCMWU5LWtSWnQwZnJRcVIxUVJpdEphTXQ4WWk3VGJFQzhveDBCOHRrTkFOc1cwTUZwUzk0WFozSDN4dVhyemFGTUdfZG83OXVlLUVqTmlBUWlZSlU0SUN2aUZ5SDhaTXZ1dVZnTGFPaERuM25mN0RxNTFWSmlKLWl1VXhEdFdZelk?oc=5"
         },
         {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlFlbEEtYjd0MHMtclpTd2VkSVpLMEZRdTE4ZUcyTTFEZ1Z1b043end4WXo5Z2pOSVZIQ1VMeFBJcGNKR3RXUGp0R0w2YXRMT3N4YWE1Q3FnaU5CM0psU0VmN3JPQkF2RmVkZEJMLUE5am5pVlVyMG1FN3h5RlBwdDNmSHdaSjBpanBUZ2EwT0trcmdqdkJiSlhSUUVfNEhLcEJUeDcxZ1BUWE5qcFoxQmpIZG9qZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQll1VmxxWW9NSUM1WVlTbUs2TE1CdU9YbS1CS05YWkJXTFhPV2ZiaHFLQzlCUUZqcXlSbDMtM2Y2MzlFWlo4MGFVM3NIdkxOM2lORzlDZGJCVTRhOXZ1c0lJemd2UllSQkZRYWdaZzFkdGlOMkFFR2ZnTGxwQUQzNHRrekFRM1FTdkV0bllUR1FVV25Ba0s2ME12ektpQVhRLW1uYTNyX09mdWNoSnBTWDU5eXV0Qi1HdnVlUkNpRVMtTkR3Q0ZCZA?oc=5"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2026/12/17/2566557-825821-1287x836.jpg"
+        "https://www.lrt.lt/img/2025/10/29/2225872-7535-1287x836.jpg"
       ]
     },
     {
-      "headline": "VRK: „Nemuno aušra“ šiurkščiai pažeidė įstatymą dėl Matjošaitytės paslaugų",
-      "summary": "Vyriausioji rinkimų komisija 7 balsais „už“ nutarė, kad „Nemuno aušra“ šiurkščiai pažeidė įstatymą, 2024 m. rudenį neatlygintinai gavusi advokatės, dabar VRK narės, Lauros Matjošaitytės konsultaciją ir bandžiusi tai nuslėpti; partija turės į biudžetą sumokėti 506,67 euro. Partijos lyderis Remigijus Žemaitaitis sprendimą vadina politiniu persekiojimu, o Teisingumo ministerija sako neturinti būdų atšaukti Matjošaitytės iš VRK.",
+      "headline": "Vyriausybė svarsto mažiau didinti dyzelino ir dujų CO2 dedamąją",
+      "summary": "Vyriausybė svarstys siūlymą nuo kitų metų dyzelino ir gamtinių dujų akcizo CO2 dedamąją didinti mažiau, nei buvo suplanuota anksčiau.",
       "category": "general",
       "highlight": false,
-      "coverage": 6,
-      "why": "Apie tai rašė 6 portalai",
-      "context": "Matjošaitytę į VRK pasiūlė teisingumo ministras, o Seimas ją patvirtino. Paaiškėjus, kad anksčiau ji nemokamai konsultavo „Nemuno aušrą“ dėl VRK tyrimo apie nario mokesčių naudojimą, komisija pradėjo tyrimą, ar tai nebuvo neleistina parama partijai. Vakar VRK dar tik turėjo priimti sprendimą.",
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "CO2 dedamoji – akcizo dalis, susieta su kuro išmetamu anglies dioksidu.",
       "sources": [
         {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3147162/vrk-pripazino-siurkstu-nemuno-ausros-pazeidima-del-matjosaitytes-teisiniu-paslaugu"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/06/30/2428404-893591-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Budrys: pagrindinės rusų pajėgos iš Karaliaučiaus permestos į Ukrainą",
-      "summary": "Užsienio reikalų ministras Kęstutis Budrys teigia, kad pagrindinės Rusijos pajėgos iš Karaliaučiaus yra Ukrainoje ir ten naikinamos, o ženklų, kad Rusija ketintų ką nors daryti prieš Lietuvą, nematyti. Premjeras Mindaugas Sinkevičius sako, kad Rusija gali perkelti dalį pajėgumų iš Afrikos į Karaliaučių, bet nedideliais kiekiais, ir ragina nepriimti rimtai visko, ką sako Putinas.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Apie tai rašė 6 portalai, pirmoji Google News naujiena",
-      "context": "Karaliaučiaus sritis – Rusijos eksklavas tarp Lietuvos ir Lenkijos, per kurį Lietuva leidžia Rusijai tranzitą. Įtampa dėl jo išaugo po 2022 m. Rusijos invazijos į Ukrainą. Šią savaitę Ukraina pranešė apie rusų karių telkimą eksklave, o Budrys sakė, kad Rusija rengė provokacijas iš Karaliaučiaus, kad apkaltintų Ukrainą.",
-      "sources": [
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3147405/budrys-pagrindines-rusu-pajegos-is-kaliningrado-yra-permestos-i-ukraina-ir-ten-naikinamos"
-        },
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad"
-        },
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3147211/premjeras-apie-situacija-kaliningrade-nepriimkime-rimtai-visko-ka-pasako-putinas"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/11/12/2538421-889323-1287x836.jpg"
-      ]
-    }
-  ],
-  "world": [
-    {
-      "headline": "Congress overrides Trump's veto, forcing release of more Epstein files",
-      "summary": "The House voted 415–5 and the Senate 98–1 to override Trump's veto, the first override of his second term, so the law forcing the release of more Jeffrey Epstein files took effect immediately. Trump said he has 'nothing to hide', while Attorney General Todd Blanche signalled legal challenges and victims have already filed lawsuits over the release.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 9,
-      "why": "Covered by 9 outlets",
-      "context": "Jeffrey Epstein, a wealthy financier once friendly with Trump, died in jail in 2019 while awaiting trial on sex-trafficking charges. Pressure grew for the government to release its files on him, and Congress passed a bill forcing more disclosure. Trump vetoed it on Wednesday, 20 minutes before it would have become law.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3147464/jav-kongresas-atmete-donaldo-trumpo-veto-del-jeffrey-epsteino-bylu-istatymo"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
-      ]
-    },
-    {
-      "headline": "Philippine Senate removes Vice-President Sara Duterte from office",
-      "summary": "Fifteen of 20 senators present convicted Vice-President Sara Duterte of failing to declare her wealth over four years, removing her from office and barring her from any public post. She was the clear frontrunner for the 2028 presidential election, and there is no appeal.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "Sara Duterte, daughter of ex-president Rodrigo Duterte, won the vice-presidency in 2022 in an alliance with President Ferdinand Marcos Jr. The alliance collapsed about a year later into a bitter feud, and she was impeached over unexplained wealth, leading to a 23-week Senate trial. Her father is meanwhile on trial at the International Criminal Court over his drugs crackdown.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg"
-      ]
-    },
-    {
-      "headline": "UK PM Burnham plans to replace House of Lords with elected Senate",
-      "summary": "Prime Minister Andy Burnham's 200-page 10-year plan would scrap the nearly 800 unelected peers of the House of Lords before 2030 and replace them with an elected senate of the nations and regions. In a rare move, Buckingham Palace warned the government and asked about the practicalities.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "The House of Lords is Britain's unelected upper chamber, made up of appointed life peers, bishops and some hereditary peers.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5"
+          "name": "15min.lt",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0Q5T1dEc0VTTUVfT3dGSE9TTGtTU1E2c2x5S2plQm5SaTdQWnR6eVdQQjBEbFFSaUhNQWlwU0xxODNDUVFpamxaVEtMTEtZZXAybUo2RFIwNHRra3FWQ2RwLUI2ZnI4ZDlxM0k3RjRUaHF4UVJ2RGxVdUxCTFN3Y01sNWtCc1hELWhmQkc2bWlkUWM0eVNqZEZadm5TMHBaaUNiLTZlaEhRTGZ2QVhzMTVIY240X2pNNU9RQ0p5OFEwLUlyWnRLSUN3QjAwQmdXM3RWQVZPSXNkU2x1?oc=5"
         }
       ],
       "images": []
     },
     {
-      "headline": "EU fines TikTok €1.9bn over 'addictive' design",
-      "summary": "The European Commission fined TikTok €1.91bn, its biggest penalty yet under the Digital Services Act, and ordered it to disable features like infinite scroll, add screen-time breaks and block minors from scrolling at night. TikTok, which has 189 million EU users, calls the decision political and will appeal.",
-      "category": "tech",
-      "highlight": true,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "The Digital Services Act is the EU law that obliges big online platforms to assess and reduce risks to their users.",
+      "headline": "Savivaldos rinkimuose – 17 partijų, 40 komitetų ir per 13 tūkst. kandidatų",
+      "summary": "Vyriausioji rinkimų komisija skelbia, kad 2027 m. kovą vyksiančiuose savivaldybių tarybų ir merų rinkimuose dalyvauti ketina 17 partijų ir 40 politinių komitetų, kelsiančių daugiau kaip 13 tūkst. kandidatų; Vilniaus mero rinkimuose „valstiečiai“ ir LLRA-KŠS kels tą pačią kandidatę – teisingumo viceministrę Kristiną Zamarytę-Sakavičienę.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 1,
+      "why": "Plačiai nušvietė LRT",
+      "context": "Savivaldos rinkimai Lietuvoje vyksta kas ketverius metus; paskutinį kartą jie vyko 2023 m. kovą, kai merai antrą kartą buvo renkami tiesiogiai. Dokumentų priėmimas baigėsi ketvirtadienį, sąrašai dar gali sutrumpėti po VRK patikrinimo.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3148163/vrk-rinkimuose-pasiryze-dalyvauti-17-partiju-40-komitetu-ir-per-13-tukst-kandidatu"
         },
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
-        },
-        {
-          "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3148286/seventeen-parties-40-political-committees-to-contest-lithuania-s-2027-local-elections"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
+        "https://www.lrt.lt/img/2019/03/13/387432-592820-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
+      "summary": "A New York federal judge sentenced Luigi Mangione, 28, to 35 years in prison plus five years of supervised release for stalking and killing UnitedHealthcare CEO Brian Thompson in 2024; prosecutors and the family had sought life, and his state murder trial starts in February.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Thompson was shot in the back on a Manhattan street in December 2024. Mangione was arrested days later and became a polarising figure amid public anger at US health insurers. In August he pleaded guilty to federal stalking charges, and in court he apologised to Thompson's family.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+      ]
+    },
+    {
+      "headline": "Trump threatens to pull US troops from South Korea, plans to meet Kim",
+      "summary": "At Mar-a-Lago, Trump told South Korean President Lee Jae Myung that the US would withdraw its roughly 28,500 troops unless Seoul cuts the US trade deficit and pays more, and said he would meet North Korea's Kim Jong Un 'sometime next year'. Lee said South Korea is raising defence spending towards 3.5% of GDP.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "US troops have been in South Korea since the 1950–53 Korean War, which ended without a peace treaty. Trump has demanded Seoul pay more since his first term, when he met Kim three times without a nuclear deal. Congress has restricted his ability to cut troop levels.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3pndmowLVU2WDNFWlhocGFwWnd4eXJqRGZxa1FnZE5JNVF3a3piQS1Xb3NycmtrZkNxUzEtbndpcWpYZWJIY3ZYRjhLMU5VOFhWQi1lOG9DaFpXdlJZYXIwNkZvUUE2SXUzOFlieWVQdFlmcmc2d2NfR01aVHQ3RUpXNEFKZ3o1RnloLTlreWtDZWxQRGhfNEwxNHZoZ0lYY19sdFZ5QTlMTFAyc004NXVFU0Y?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=700&quality=85&auto=format&fit=max&s=035c8264c7bd245970e1ae9093e3379b"
+      ]
+    },
+    {
+      "headline": "Japan approves sweeping security overhaul, calls China its 'greatest strategic challenge'",
+      "summary": "Japan's government approved a five-year plan with a record ¥66.3 trillion (£321bn) in military spending, 54% more than the current plan, lifting security spending to 3% of GDP by 2031 and naming China its 'greatest strategic challenge'. Beijing accused Tokyo of threatening regional peace.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Japan's post-war constitution limits its military to self-defence. In 2022 it pledged to roughly double defence spending, and Prime Minister Sanae Takaichi, a China hawk, promised to rewrite its three key security documents by the end of 2026. The new plan also considers nuclear-powered submarines.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3148039/reaguodama-i-gresmes-regione-japonija-atnaujins-gynybos-strategija"
+        },
+        {
+          "name": "The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"
+      ]
+    },
+    {
+      "headline": "India coal mine blast kills 42 as hopes for survivors fade",
+      "summary": "Forty-two people have died after Sunday's explosion at the Chinakuri No. 3 coal mine in West Bengal, where about 60 contract workers were reported missing; carbon monoxide and methane are slowing rescuers, who may need five more days to reach the far end of the mine.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "The mine is run by a private firm for a Coal India subsidiary; three of its employees have been arrested, and mine deaths in India have almost tripled since 2022.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "Anthropic unveils hundreds of potential biology discoveries made by AI",
-      "summary": "Thousands of Claude agents analysed public genomic data for two months and Anthropic has published hundreds of resulting hypotheses, such as a new family of DNA-cutting enzymes and genes behind sharks' sense of smell, in a catalogue called Claude Conjectures. Its own labs have early support for four of them, and it offers up to $100m in grants for scientists to test the rest.",
+      "headline": "Anthropic's market value tops $2 trillion",
+      "summary": "Anthropic's stock hit a record high, pushing its market value above $2 trillion, as JPMorgan and Wells Fargo analysts project it could earn more than $1 trillion in annual revenue by 2031.",
       "category": "ai",
       "highlight": true,
-      "coverage": 2,
-      "why": "BBC front page",
-      "context": "",
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Anthropic, the maker of Claude, went public this year.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "'Avengers: Doomsday' and 'Dune: Part Three' open on the same day",
+      "summary": "Avengers: Doomsday set a US preview record and is on pace for a historic opening weekend, going head to head with Denis Villeneuve's Dune: Part Three in a clash fans call 'Dunesday'. China reportedly cancelled Dune's weekend previews after its costume designer cited the Dalai Lama's robes as inspiration.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "The clash recalls 2023's 'Barbenheimer', when Barbie and Oppenheimer opened on the same day.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg"
       ]
     },
     {
-      "headline": "GTA 6 scores the biggest game launch in US history",
-      "summary": "Grand Theft Auto 6 had the biggest video game launch in US history by dollar sales, Circana says, and with the Ocarina of Time remake pushed November spending up 31% to a record $7.14bn.",
+      "headline": "007 First Light is getting a sequel",
+      "summary": "Hitman studio IO Interactive is developing a sequel to 007 First Light, which has sold five million copies since May, with licence holder Amazon MGM keeping it on; the story will continue from the first game.",
       "category": "gaming",
       "highlight": true,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "",
-      "sources": [
-        {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
-        },
-        {
-          "name": "VGC",
-          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
-        },
-        {
-          "name": "GamesIndustry.biz",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2FaUzkyQzYtbTVRUnlCRl9hM0RWdW9QdExSMk11ZmhIc1ZCendKZ25CS1R3OUhUUkZkbDN0eTRwVFIxY0hrV1VxSjFNM0wwZ0ktSGJrQnZkeWVJMU5jdXhSajhOUjFsRW11d1o2bnI5YW1JQ1VpVU5mdzRDZ2lONGpSWHFkc3NDQjZZamk5RnpDSkplM0I0YWVaMENld2xNdjFVeXBuMTJ2VXlVVFQ4YUtuZw?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-9.jpg"
-      ]
-    },
-    {
-      "headline": "Netflix wins US rights to the 2030 and 2034 World Cups",
-      "summary": "Netflix will stream all 104 matches of the 2030 and 2034 men's World Cups exclusively in the US, in English and Spanish, in a deal reportedly worth up to $4bn that ends Fox's run as the English-language broadcaster.",
-      "category": "sports",
-      "highlight": true,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "First Light is an original origin story starring Patrick Gibson as a young Bond; it lost game of the year at The Game Awards to GTA 6.",
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss"
-        },
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "AI hacking tool Artex drives an unprecedented wave of cyber-attacks",
-      "summary": "A BBC investigation links a global surge in hacks since November to Artex, a free AI tool that lets low-skilled users turn a chatbot into an automated hacker. One criminal typed just 166 short instructions and his AI agents did the rest.",
-      "category": "ai",
-      "highlight": true,
-      "coverage": 2,
-      "why": "BBC front page #5",
-      "context": "Artex was released in July 2026 as a tool for security experts before criminals downloaded it by the thousands.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
         },
         {
           "name": "BBC Tech",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg"
+      ]
+    },
+    {
+      "headline": "Skydance to make a 'Halo' movie and a 'Warcraft' TV series",
+      "summary": "Skydance and Xbox will develop a Halo feature film and a Warcraft TV series, the latter executive produced by Jonathan Nolan and Lisa Joy, the team behind Amazon's hit Fallout series.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Halo has sold 90 million copies; Skydance now owns Paramount and Warner Bros. Pictures.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/"
+        }
+      ],
+      "images": [
+        "https://variety.com/wp-content/uploads/2026/12/Halo-movie-Warcraft-tv-show.jpg"
       ]
     }
   ],
   "events": [
     {
-      "title": "„Home Alone Live in Concert“ su LVSO ir Kauno valstybiniu choru",
+      "title": "„Vienas namuose“ su LVSO ir Kauno valstybiniu choru",
       "when": "Šeštadienis, gruodžio 19 d.",
-      "where": "„Arena Vilnius“",
+      "where": "Arena Vilnius",
       "scope": "vilnius",
       "sources": [
         {
@@ -312,19 +302,7 @@
       ]
     },
     {
-      "title": "„GIPSY KINGS“ koncertas",
-      "when": "Penktadienis, gruodžio 18 d., 19:00",
-      "where": "COMPENSA koncertų salė",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "bilietai.lt",
-          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
-        }
-      ]
-    },
-    {
-      "title": "Filmo „Barakuda“ premjera ir susitikimas su kūrybine grupe",
+      "title": "„Barakuda“ – premjera „Pasakoje“",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -336,124 +314,94 @@
       ]
     },
     {
-      "title": "Luigi Mangione sentenced over UnitedHealthcare CEO killing",
-      "when": "Friday, 18 December",
-      "where": "New York, USA",
+      "title": "Nintendo Direct with first footage of the live-action Zelda movie",
+      "when": "Tuesday 22 December, 17:00 GMT",
+      "where": "Online",
       "scope": "global",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss"
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+        },
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/"
         }
       ]
     }
   ],
   "ongoing": [
     {
-      "id": "us-iran-tensions",
-      "title": "US-Iran war",
-      "update": "Iran hit at least eight oil tankers across the Middle East in 24 hours, a record since the war began, and its Revolutionary Guards said four tankers exploded after hitting mines in the Strait of Hormuz; oil is heading for a 5% weekly gain.",
-      "context": "The war began in late February 2026, when the US and Israel went to war with Iran. Tehran has since tried to restrict shipping through the Strait of Hormuz, which carried about a fifth of the world's oil in peacetime, and attacks ships that sail without its permission. The US answered with a naval blockade of Iranian ports and escorts for tankers, and Iran has stepped up its attacks in recent weeks.",
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Drones hit three merchant ships off Romania's port of Sulina, setting the tanker Oris Sofi on fire and leaving its captain missing; former army chief Valerii Zaluzhnyi also resigned as Ukraine's ambassador to the UK, and Ukraine opened all six EU membership negotiating clusters.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022, after annexing Crimea in 2014. Ukraine pushed Russian forces back from Kyiv and later Kharkiv and Kherson, but the front then settled into a grinding war of attrition, with long-range drone and missile strikes on both sides and repeated US-led peace efforts.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
         },
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3148026/irano-revoliucine-gvardija-hormuzo-sasiauryje-sprogo-keturi-minas-kliude-tanklaiviai"
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWpOLW1QVWZ2aF9QYk5NTFdscm02YTdiRU1kdFdPZ25mSGI3eFgyS1U0bk5Na2dxUDRza1g5cDNnWnhzdU1aaGJkUnkxeWRVQUZYZU5TRmxaZXdZNjUwYTliZTJmcWhrQzhsbW9uM21IWlFiNU5aYWQxQmhaMTNRU3Q1MUg?oc=5"
         },
         {
-          "name": "The Times of Israel",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
         }
       ],
       "images": []
     },
     {
-      "id": "russia-ukraine-war",
-      "title": "Russia-Ukraine war",
-      "update": "Ukraine struck the Kerch Bridge to Crimea overnight, reportedly with Neptune missiles hitting the rail arch five or six times and halting trains, weeks after a November strike brought down part of it. The EU also adopted a new sanctions package and Lukashenko threatened to fire a Russian Oreshnik missile.",
-      "context": "It began in February 2022, when Russia launched a full-scale invasion of Ukraine, eight years after annexing Crimea. After Russia's early push on Kyiv failed, the war became a grinding front-line fight in the east and south, with long-range drone and missile strikes on both sides. The US has been pushing peace talks with Russia, so far without a deal.",
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "An AFP count found at least 200 confirmed attacks on ships in and near the Strait of Hormuz since the war began, killing at least 27 seafarers, and at talks in Berlin eight nations called for an end to attacks on shipping while UK Foreign Secretary Ed Miliband warned the US against renewing hostilities.",
+      "context": "Long-running hostility over Iran's nuclear programme turned into open war with the US and Israel early this year. Iran has since attacked shipping around the Strait of Hormuz, which carried a fifth of the world's seaborne oil, and the US imposed a naval blockade; traffic is now about 58% of pre-war levels.",
       "sources": [
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3148005/karas-ukrainoje-raketos-ir-dronai-vel-atakavo-krymo-tilta-girdejosi-sprogimai"
-        },
-        {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/karas-ukrainoje-57-2831736?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/afp-analize-nuo-karo-pradzios-hormuzo-sasiauryje-ivykdyta-maziausiai-200-ispuoliu-pries-laivus-57-2832410?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         },
         {
-          "name": "Kyiv Post",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRHJjQk4wRVZsMlhHcW92TENKSzc0SjB2NGlvNmZPQzRJeWVZdkdJN0NzN2NTVWs2NzhjVHd1TUtLM01mRXpuVUxUOA?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
         }
       ],
-      "images": [
-        "https://www.lrt.lt/img/2019/08/30/500183-681537-1287x836.jpg"
-      ]
+      "images": []
     },
     {
       "id": "nvidia-ceo-scandal",
       "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "In a fiery three-hour Senate hearing, Commerce Secretary Howard Lutnick rejected blame for Nvidia chips reaching China via Singapore's Megaspeed, shifting it to Treasury and trade officials, and said ex-Megaspeed head Alice Huang would be charged 'very soon'. He also wants chipmakers to 'brick' smuggled chips.",
-      "context": "Nvidia's most advanced AI chips have been barred from sale to China since 2022. In October 2026, reports revealed that CEO Jensen Huang had an affair with Alice Huang, head of Nvidia customer Megaspeed and an alleged Chinese spy, which US officials suspect funnelled chips to China. Huang testified to Congress, and the probe has widened to how the government missed the smuggling.",
+      "update": "Treasury Secretary Scott Bessent, blamed by Commerce Secretary Lutnick, visited Mar-a-Lago, after which Trump said the two had 'straightened out' their dispute; Commerce also blacklisted dozens of foreign firms, including a Megaspeed unit.",
+      "context": "The scandal broke when Nvidia CEO Jensen Huang's relationship with a woman alleged to be a Chinese spy became public. It widened into questions over how export-controlled Nvidia chips reached China via Singapore's Megaspeed, leading to a heated Senate hearing for Lutnick.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          "name": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uUmd0VllNa0hxT014cDVhVFJ4SFdkQ3BLMzNtdEZFeHR3WVFCM2lWSDhFZkVRMkNwaGlUVXRmcGZFU2d0Ty00R01ZVVpTR3dQMHRlM1N2NkpJR3dTdkhIRU5MTWNVMEZFMC1vdjNST21wQ3pIMWNoZV9qeEFES3c?oc=5"
         },
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3147437/jav-sekretorius-nvidia-vadovo-meiluzei-bus-pateikti-kaltinimai-del-lustu-kontrabandos"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-      ]
-    },
-    {
-      "id": "gaza-war",
-      "title": "Gaza war",
-      "update": "Egypt signed a deal with Trump's Board of Peace and the US-backed Gaza administration to train a new civilian Gaza police force, reportedly starting in mid-January with 400 recruits, a step towards replacing Hamas rule.",
-      "context": "The war began on 7 October 2023, when a Hamas-led attack on Israel killed about 1,200 people and took 251 hostages. Israel's offensive killed tens of thousands of Palestinians before a ceasefire in October 2025. In January 2026 Trump launched the Board of Peace to run Gaza's administration, security and rebuilding, and Hamas has agreed in principle to hand over power.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg"
-      ]
-    },
-    {
-      "id": "australia-cyber-attacks",
-      "title": "Cyber-attacks on Australia",
-      "update": "Coles urged shoppers to finish their Christmas grocery shopping this weekend, warning it cannot meet usual volumes closer to Christmas, while Woolworths still has gaps in fresh food after its hack.",
-      "context": "Since November a wave of cyber-attacks has hit Australian businesses. The worst struck supermarket giant Woolworths, crippling its supply chain and wiping more than $7bn off its market value, and the government urged people to buy only what they need.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks"
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEhQdGxsSFktLUNHU1NpalNLR2NHZWg5Uktka0Itd0lRVWJqWGRJbTJ3bnhEaEhrVkRMTU1YTFAxQVRPU0FjSzk4Q0ZHUldQNmYtc0Utc1p3SzVrWHZKcG1xRV96d3R5YWdzN1dqQW1SblRsN0NHaGFNNVlxUGVpRno4aW4wZV91VjlCWEE5ODhxaVZYUDhyRGQwMFJhU1dFNjkyeTk2a9IBrAFBVV95cUxNUFBVWG5YUTNNdWFTTXFjVVl6UTVmd0dRbUVQZnAwTHYycHdoNk1NcGxMVzNURUJZTkhnXy1UeEYtSjFRUjV0cWdYS1dNV05KMmZhWURsRnRCeVNkdExNNmo0S2xWc0tWdUNJM3A2RTdfSUdjdTBwVW9WeDlqeUdLSTU5RzV5TExoRTJ3ZjhxQ0ttSzRKejhJbXNtMjBlVDV5UTlLRWQ1WGgtVTVO?oc=5"
         }
       ],
       "images": []
     }
   ],
   "quiet_ongoing": [
+    "Gaza war",
+    "Cyber-attacks on Australia",
     "Saudi Arabia-Houthi fighting",
     "Protests across France and Europe",
     "Sudan civil war",
@@ -463,7 +411,7 @@
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 621,
+    "items_read": 571,
     "feeds": 31,
     "feed_problems": [
       "Lrytas: HTTPError: HTTP Error 403: Forbidden"
