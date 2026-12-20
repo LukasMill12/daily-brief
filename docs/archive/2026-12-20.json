@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T07:03:38+00:00",
+  "weather": {
+    "min": 3,
+    "max": 4,
+    "precipitation_mm": 9.5,
+    "wind_max_kmh": 12,
+    "code": 63,
+    "rain_from": "08:00",
+    "text": "Vilniuje 3…4 °C, lietus, krituliai nuo 08:00."
+  },
+  "fact": {
+    "text": "Wollaston Lake in Canada is the world's largest lake that naturally drains in two directions: the Arctic Continental Divide runs right through its watershed.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Arctic_Divide"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Tel Aviv riots",
+  "heads_up": [
+    "Sinoptikai įspėja: artimiausiomis dienomis orų sąlygos Lietuvoje gali dar labiau komplikuotis.",
+    "Sausį didesnes pensijas gaus ne visi – išimčių yra išankstinės pensijos gavėjams."
+  ],
+  "lithuania": [
+    {
+      "headline": "Kontrabandinis balionas Kauno oro uoste atsitrenkė į „Ryanair“ lėktuvą",
+      "summary": "Naktį apie 2.10 val. balionas su maždaug 3 tūkst. pakelių baltarusiškų cigarečių atsitrenkė į Kauno oro uoste stovėjusį „Ryanair“ lėktuvą – NKVC vadovo Vilmanto Vitkausko teigimu, tai pirmas toks atvejis istorijoje; skrydžiai nesustabdyti, orlaivis nesugadintas. Prienų rajone rasti dar du balionai, sulaikyti du įtariamieji, o VST vadas pripažino, kad Kauno oro uostas neturi įrangos tokiems balionams aptikti.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Kontrabandininkai cigaretes iš Baltarusijos balionais gabena jau seniai, tačiau 2025 m. rudenį jų srautas taip išaugo, kad Vilniaus oro uostas kelis kartus buvo uždarytas. Lietuva tai pavadino Baltarusijos režimo hibridine ataka ir laikinai uždarė pasienio punktus. Iki šiol balionai trikdė skrydžius, bet į lėktuvą dar nebuvo pataikę.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3149072/matonis-dar-du-kontrabandiniai-balionai-rasti-prienu-rajone-itariamieji-sulaikyti"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/09/13/2487562-352784-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/01/06/2281639-421839-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Rusijai keliant triukšmą dėl Kaliningrado, ekspertai ir žvalgyba ramina",
+      "summary": "Rusija kaltina Vakarus planais užimti Kaliningradą ir grasina stiprinti jo gynybą, tačiau Baltijos tarptautinio saugumo centro ekspertas Christopheris Petersas sako, kad dauguma ten buvusių sausumos pajėgų išsiųstos į Ukrainą, o sritis dabar kelia daugiausia hibridinę grėsmę – sabotažą, GPS trikdžius ir kabelių pažeidimus. Estijos karinės žvalgybos vadovas teigia, kad Rusija artimiausiu metu NATO pulti neplanuoja, o kalbos apie pasirengimą konfliktui – informacinis triukšmas.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Apie tai rašė 7 portalai",
+      "context": "Kaliningradas – Rusijos anklavas tarp Lietuvos ir Lenkijos, Sovietų Sąjungai atitekęs po Antrojo pasaulinio karo ir paverstas karine baze su raketomis, galinčiomis nešti branduolinius užtaisus. Po Rusijos invazijos į Ukrainą 2022 m. įtampa išaugo: tais metais Lietuva ribojo sankcionuotų prekių tranzitą į anklavą, o Maskva grasino atsakomaisiais veiksmais. Šį mėnesį Vladimiras Putinas įsakė ruošti infrastruktūrą papildomiems kariams prie NATO sienų.",
+      "sources": [
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3148430/ekspertas-rusija-tycia-kuria-kaliningrado-kaip-galingos-karines-tvirtoves-paveiksla"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/estijos-zvalgyba-ivertino-ar-rusija-gali-uzpulti-nato-artimiausiu-metu-57-2832724?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "tv3.lt",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOW4xaGtycUtkaHFhc1ctbFd6ZHdIWk93QVRNaC0tVUdMMkVLUER5RjlSMmo4RkVKdTBBWmxIWGtOV09HellyZzJvdlFNMUZmR3JOeW9oM2FETW5CZ1dYdXVpbHgtYmlwR3paZHo1Y0Nla3RsVnh1cHF4d0RRdkYyLXpEUFNRbHhrd05rNC1jdW5ZMFdGdXRRaTM5RFRaVWlkYVhHVHlhanRGVDBkUFI4aFBsR1ZvdFZPTmR6VjBUU2hEOXJaRGZtbS1ZYkNJOWtaMVE?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/10/13/2511021-804862-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Po kibernetinės atakos atkurta visų 30 „Orlen“ degalinių veikla",
+      "summary": "Visos 30 „Orlen“ degalinių Lietuvoje, kurių veiklą sutrikdė kibernetinė ataka, vėl veikia įprastai.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "„Orlen“ – Lenkijos energetikos koncernas, valdantis ir Mažeikių naftos perdirbimo gamyklą.",
+      "sources": [
+        {
+          "name": "tv3.lt",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHExT2I0OU1haFczeTJnUEtyQ3ZYVUN6WVNUYzl0d1BrT2JqcTJ2NG01WEVaaUU5RU5EOEwzcWxKWW1MU19ySVhFOGhWUnkycHpkeTg3NEk0dXJid3pTb3JiRnhTV2Y0VTNNcWloaXdUNVNEM085M1pRR2pjRXVHSlZuaU56azNTbjk0dHpEOG9icmZVc2N3RUNBdkRQVXU2cmN3S0hzU0pESlpaT2pTUk1HRWRzbGc?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "world": [
+    {
+      "headline": "Netanyahu vows to topple Eisenkot as Tel Aviv protests turn violent",
+      "summary": "Thousands of right-wing protesters threw stones, lit fires and blocked the Ayalon Highway in Tel Aviv in the biggest rally yet against new Prime Minister Gadi Eisenkot; police said 43 officers were hurt and 45 people arrested, and the Knesset speaker was trapped in a building for four hours. Netanyahu, ousted a week ago, told the crowd he would fight 'in the streets and everywhere' against a government that relies on Arab parties' votes.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Benjamin Netanyahu, Israel's longest-serving leader, led the country through mass protests over his judicial overhaul in 2023, the Gaza war that followed Hamas's attack in October 2023, and this year's war on Iran. Last week a Knesset vote ousted him, and former army chief Gadi Eisenkot formed a broad left-to-right coalition backed by Arab lawmakers. Netanyahu calls the government illegitimate, and recent rallies have included attacks on Arab citizens.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+        "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=700&quality=85&auto=format&fit=max&s=4f5ab0614542ad77dfdec3c5cc8bae5d"
+      ]
+    },
+    {
+      "headline": "US intelligence blames Russia's GRU for deadly Serbian factory blast",
+      "summary": "US intelligence believes Russia's military intelligence agency was behind the 12 December explosion at the Prva Iskra explosives factory near Belgrade, which killed 16 people, injured more than 1,700 and displaced 6,000, the New York Times reported. Serbia has asked for international help with the investigation, and Moscow called the claims 'groundless speculation'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Serbia has long been Russia's closest friend in Europe, but its factories have reportedly been quietly shipping weapons to European intermediaries for use in Ukraine, which Moscow has complained about. The country is also in political transition after a student-led movement defeated former president Aleksandar Vučić's nationalist party in an October snap election.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1lmRU5rSWxBQ2dnbHNiQ0wwaHRGMlo5TkhkN0w4YjRZN29Bck9KS01XdVVGSERrdVBsVmVRSkJLbVFhRUk1QXZ1SjI5T3J0aV80SHhtQUw3MGwtVmVLZU9oV053UTI3WC1mYXNfOFhwNDhMMm9xNm5PX2hEMDNUakpMdG9CcmZhcmpUeHVLbjXSAZYBQVVfeXFMT1N5akZ4enp4Q3pjT0FhU3RMeGpBdk5PRzZIQ0p6UHo4emp1cDREYm9TS01FTk5JSUZabkNHYWdKMG44ODNGaUxZeVoycGh4ZWUtNzdXWWZ5OFlHZXhSY2xfakRHMFd4LS1KQ3pseHhuYzhmTzNzT3hGYlcyXzk1cUhaWmU3SkxRR3VRT0c0TGI5REdEVndn?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "headline": "US pushes $6bn bomb sale to Israel past Democratic holds",
+      "summary": "The State Department notified Congress of 13 arms sales worth $7.8bn to Israel, the UAE, El Salvador and Georgia, including about $6bn for Israel, reportedly 40,000 2,000lb bombs and 20,000 bunker-busting warheads. Top Democrats Jeanne Shaheen and Gregory Meeks condemned the move as Congress breaks for the holidays, days before Trump hosts Eisenkot at Mar-a-Lago.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Lawmakers can place informal holds on arms sales, but the president can override them, and Congress has never blocked a sale with a resolution of disapproval. US support for Israel has fallen over the Gaza war and the unpopular war on Iran that Trump launched alongside Israel in February.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/baltieji-rumai-patvirtino-6-mlrd-jav-doleriu-vertes-ginklu-pardavima-izraeliui-57-2832730?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=4767cd9301b7dac8e2fca112f8870cab"
+      ]
+    },
+    {
+      "headline": "Vance booed and heckled at Turning Point convention",
+      "summary": "Vice-President JD Vance faced chants of 'never Vance' and 'no more wars' during a 42-minute speech at Turning Point USA's AmericaFest in Phoenix, daring one heckler to come on stage; organisers reportedly played recorded cheers to drown out the boos. His team blamed a coordinated effort by far-right streamer Nick Fuentes's followers.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Vance is seen as a leading Republican contender for 2028, but the party suffered heavy losses in November's midterms, and the war on Iran that Trump launched in February has split conservatives. Turning Point was run by Vance's friend Charlie Kirk until he was shot dead in 2025; his widow Erika Kirk now leads it and endorsed Vance last year.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "'Avengers: Doomsday' sets $180M opening-day record",
+      "summary": "The Russo brothers' film took about $180M in North America on Friday, including a record $75M in previews, beating Spider-Man: Brand New Day's $169.8M, and is tracking toward a record $377M weekend plus $353M abroad. Audiences were cooler, though: a 'B' CinemaScore is the first time an Avengers film missed an 'A'; Dune: Part Three opened second with $40M.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Robert Downey Jr., formerly Iron Man, returns as the villain Doctor Doom.",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/"
+        },
+        {
+          "name": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFFRQW4xTmFWVm5BUUNvWWVPU0xvTXVoMnRwTXQ2NldwN1BGbC1kS253aTlWaFF5QlprRTk3azlUcTZROUtmUXQ0OXRlaUsxNEM3Y3JxZ1RxTm1TUWVXakZ0cU5LazM4ZllCS0NmODJOT0hMdEhMdFlyNUtDckg0N2tkLTV3N1dxYkM3SWFlc3VOZlQ3emp5NnRzUnVBLXVVQWxmOEttWFlDd3c3U21VeDRn?oc=5"
+        }
+      ],
+      "images": [
+        "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057.jpg"
+      ]
+    },
+    {
+      "headline": "China cancels 'Dune: Part Three' premiere over Dalai Lama remark",
+      "summary": "Beijing scrapped the film's China premiere and Denis Villeneuve's promotional events set for Monday and Tuesday, a day after regulators cancelled advance screenings because costume designer Jacqueline West said a Paul Atreides outfit was inspired by the Dalai Lama's robes. The 31 December nationwide release is now in doubt.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 4,
+      "why": "Covered by 4 outlets",
+      "context": "China calls the exiled Tibetan spiritual leader a separatist and is the world's second-largest film market.",
+      "sources": [
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-release-deeper-doubt-beijing-premiere-canceled-1236780674/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=486ca8d3acf1c7ebe2d6b0dd5791b407"
+      ]
+    },
+    {
+      "headline": "YouTuber Dani unmasked as the secret creator of Megabonk",
+      "summary": "Norwegian YouTuber Dani returned after four years with a 41-minute video revealing he made the 2025 viral roguelike Megabonk under the alias 'vedinad' (his handle 'danived' backwards), to prove a game could succeed without his fame. He said people who can't afford it have his 'full permission to pirate it' and hopes to add multiplayer.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Megabonk is a 3D take on Vampire Survivors-style games and was nominated at The Game Awards.",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/"
+        },
+        {
+          "name": "IGN",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjlkWXd4Z0tlSnc5ODVLZVBNVkJ5RzFjV3hXWlpQMUJ3U2NqeGRhVFo3Rl90RHQ3SGNsdVhVN3lWQzdlemZlV0gtUmU0LUhsVGZEZTRrS0xRNlhTeV9OMkthdnJmZWh1bEZyVThDQTVhNElSODd1R2ZKNmJRekJDelRTVWw5Y0xQSllhZ3l6cmlQRDRVQ3ZESl9VZXQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg"
+      ]
+    },
+    {
+      "headline": "Netflix wins US rights to 2030 and 2034 World Cups",
+      "summary": "FIFA confirmed Netflix will stream the 2030 and 2034 men's World Cups in the US, reportedly for about $3.75bn, outbidding long-time broadcaster Fox by nearly $700M. Three US lawmakers have demanded FIFA explain putting the tournament behind a paid subscription.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Major sports rights deal",
+      "context": "Netflix already holds rights to the 2027 and 2031 women's World Cups.",
+      "sources": [
+        {
+          "name": "LRT Sport",
+          "url": "https://www.lrt.lt/naujienos/sportas/10/3149067/netflix-uz-3-75-mlrd-doleriu-igijo-pasaulio-futbolo-cempionato-transliaciju-teises-jav"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/19/2568346-8906-1287x836.jpg"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Lietuvos plaukimo čempionato (25 m) baigiamoji diena",
+      "when": "Šiandien, gruodžio 20 d.",
+      "where": "Lazdynų baseinas",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "Vizualus šokio spektaklis „Žaidimas baigtas“",
+      "when": "Antradienį, gruodžio 22 d., 19:00",
+      "where": "Menų spaustuvė",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "bilietai.lt",
+          "url": "https://www.bilietai.lt/lit/renginiai/miestas/vilnius"
+        }
+      ]
+    },
+    {
+      "title": "Premjera: „Barakuda“ (yra seansas su kūrybine grupe)",
+      "when": "Rodoma šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "UN Security Council meets to formalise a caretaker secretary-general",
+      "when": "Monday, 21 December",
+      "where": "New York",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Trump hosts new Israeli PM Gadi Eisenkot",
+      "when": "Tuesday, 22 December",
+      "where": "Mar-a-Lago, Florida",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Romania's President Nicușor Dan said there is 'no doubt' Russia launched the drones that hit three cargo ships off its coast from Crimea, and a Romanian F-16 later shot down a drone over the Black Sea. Ukraine charged a Russian-born 66-year-old with organising the 11 December Kyiv car bomb that killed a commander and three others, and struck the Crimea bridge again.",
+      "context": "Russia launched its full-scale invasion of Ukraine in February 2022, after seizing Crimea in 2014. Kyiv repelled the push on the capital, and the war became a grinding front-line fight in the east and south, with long-range drone and missile strikes on both sides. The Black Sea, Ukraine's grain-export route, has become one of the world's deadliest shipping lanes.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-pareigunas-ukraina-vel-atakavo-krymo-tilta-57-2832802?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Secretary of State Marco Rubio said the US is no closer to ending the conflict, with Strait of Hormuz flows at 80%, while Iran widened attacks to ships at anchor beyond the strait and warned of greater risk to US troops if fighting resumes. A senior senator said the Senate will probe how Trump took the US to war.",
+      "context": "Decades of hostility over Iran's nuclear programme turned into open war in February 2026, when the US and Israel launched strikes on Iran. Iran answered by attacking shipping in and around the Strait of Hormuz, a key oil route, and fighting has since paused amid efforts to end the war.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "france-protests",
+      "title": "Protests across France and Europe",
+      "update": "On the 10th Saturday of cost-of-living protests, France deployed 70,000 police and courts banned city-centre marches; 370 people were detained and turnout fell to 73,000 nationwide, about 5,500 of them in Paris.",
+      "context": "High-school students began protesting in September, and the movement grew into weekly mass demonstrations over the rising cost of living. On 17 October hundreds of shops were ransacked in some of France's worst street violence in years, and the government has since tightened policing.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=700&quality=85&auto=format&fit=max&s=a5ccfe1567330a61acff63ade2125cdb"
+      ]
+    },
+    {
+      "id": "australia-cyber-attacks",
+      "title": "Cyber-attacks on Australia",
+      "update": "The Home Affairs department, which is responsible for cybersecurity, took some online forms and portals offline after a cyber incident, and Kmart and Aldi joined the more than 60 organisations hit; minister Tony Burke warned attacks will rise further in coming months.",
+      "context": "A wave of AI-assisted hacks began hitting Australian organisations in recent weeks, including Woolworths, Coles, Australia Post, NAB and government departments. Woolworths' disruption left some shelves bare before Christmas, and its online services won't return until the new year.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Yemen's Houthis said they struck power stations in Saudi Arabia's Jazan region and energy facilities across the kingdom, and threatened Saudi ports after a Ras Isa operation.",
+      "context": "The Iran-backed Houthis seized Yemen's capital in 2014, and a Saudi-led coalition intervened in 2015, starting years of war and cross-border strikes. A 2022 truce largely held until fighting between the two sides flared again recently.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "Nvidia CEO's affair with alleged Chinese spy",
+    "Gaza war",
+    "Sudan civil war",
+    "Afghanistan-Pakistan clashes",
+    "Violence in the West Bank",
+    "Cyber-attacks on European refrigeration systems",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 538,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "VGC: no recent items"
+    ]
+  }
+}
