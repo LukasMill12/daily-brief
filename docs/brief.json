@@ -1,324 +1,303 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T07:03:41+00:00",
-  "weather": null,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:03:35+00:00",
+  "weather": {
+    "min": 3,
+    "max": 4,
+    "precipitation_mm": 4.3,
+    "wind_max_kmh": 13,
+    "code": 55,
+    "rain_from": null,
+    "text": "Vilniuje 3…4 °C, dulksna."
+  },
   "fact": {
-    "text": "European mistletoe holds the record for the biggest genome ever sequenced and put in order — far larger than ours.",
+    "text": "NORAD's famous Santa tracker started by accident: a newspaper ad misprinted a phone number, and kids calling for Santa reached an air-defence command centre instead.",
     "sources": [
       {
-        "name": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "Clint Eastwood dies",
+  "widget_headline": "Trade truce extended",
   "heads_up": [
-    "Dėl naujo kelių mokesčio brangs autobusų bilietai keleiviams.",
-    "Nuo sausio dvigubai didėja saldintų gėrimų akcizas, brangs dyzelinas ir dujos."
+    "Vilniaus poliklinikos gruodžio 26 d. dirbs įprastu šeštadienio grafiku.",
+    "Per šventes daugėja gaisrų – ugniagesiai ragina atsargiai elgtis su ugnimi."
   ],
   "lithuania": [
     {
-      "headline": "Seimas priėmė 2027 m. biudžetą: rekordinės išlaidos gynybai",
-      "summary": "Seimas 77 balsais patvirtino 2027 m. biudžetą: gynybai skiriama daugiau nei 4,8 mlrd. eurų (5 proc. BVP), deficitas numatomas 3,9 proc. BVP, o skola pasieks 48,2 proc. BVP. Pajamas didins dvigubai didesnis saldintų gėrimų akcizas, 36 proc. pelno mokestis kai kurioms naftos bendrovėms ir didesni azartinių lošimų mokesčiai, o pareigūnų algoms papildomai skirta 35 mln. eurų.",
+      "headline": "LRT taryba prieš Naujuosius balsuos dėl LRT vadovės atleidimo",
+      "summary": "LRT vadovė Monika Garbačiauskaitė-Budrienė atsisakė tarybos pirmininko Mindaugo Jurkyno pasiūlymo išeiti šalių susitarimu, tad gruodžio 30 d. posėdyje taryba svarstys jos atleidimą; tam reikia 8 iš 12 narių balsų.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Biudžetą Vyriausybė pateikė rudenį, bet koalicijoje ilgai ginčytasi dėl išlaidų ir pareigūnų algų, todėl jis priimtas tik paskutiniame Seimo posėdyje. Didelius gynybos įsipareigojimus lemia Rusijos karas regione, o opozicija kritikuoja, kad penktadalis išlaidų finansuojama skolintais pinigais.",
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "Dalies LRT tarybos ir vadovės santykiai pašlijo seniai: šiemet taryba pripažino ją padarius pažeidimą dėl neatskleistų duomenų apie paslaugų tiekėjus, jie nesutarė ir dėl valdančiųjų siūlomos LRT valdysenos pertvarkos. Nuo sausio pagal naują LRT įstatymą taryba bus išplėsta iki 15 narių, o opozicija skubų atleidimą sieja su valdančiaisiais.",
       "sources": [
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3152299/lithuania-s-seimas-approves-2027-budget-with-3-9-deficit-and-record-defence-spending"
-        },
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152509/linge-seimo-priimtas-biudzetas-priestarauja-konstitucijai"
-        },
         {
           "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lvzs-lyderis-ministro-pasisakymai-apie-pareigunu-algoms-skirtas-lesas-netelpa-i-sveiko-proto-remus-56-2835150?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2020/10/20/745210-350980-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Ministras patvirtino: programišiai įsilaužė į KAM ir kariuomenės serverius",
-      "summary": "Ministras Robertas Kaunas patvirtino, kad per praėjusios savaitės kibernetinę ataką programišiai pasiekė KAM ir kariuomenės viešojo pašto serverius bei darbuotojų susirašinėjimą ir neįslaptintus dokumentus; įslaptinta informacija, anot jo, nenutekėjo. Tai susiję su visame pasaulyje išnaudojama „Microsoft“ spraga, dėl kurios Lietuvoje jau paveikta 15 organizacijų.",
-      "category": "tech",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Nacionalinis kibernetinio saugumo centras gruodį perspėjo apie „Microsoft“ pažeidžiamumą „NemesisIIS“ ir pasitelkė Europos kibernetinio rezervo pagalbą.",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius"
-        },
-        {
-          "name": "tv3.lt",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRjE2VExyUDJrVU5TMXJhM0ZTSjMzbkhud0lEMXNRYzBTMzFfcUdsUHNtV2g4UkVsQl9FMFpQSmM0UnNnLTlOQVdnWElDQmEwZ2t3LVBnd19kb29vaTVfNTlDclNEcG5FMUpKWG42bzZkakR1bFpOdEsyekxaVmIwUDNBTUNyNmRvMnVqSEpIZXpGcXlzb1Z5N2dIUFJmWHg3YXVtQnVJcmMwb3RjdGVEaDY5TWFaMkpZTnZPdWk3WEtSdUltSWhMS2pqNUN4VFJvOUNKUnVDOTN4ZVJGc0Y1NHR3?oc=5"
-        }
-      ],
-      "images": [
-        "https://www.lrt.lt/img/2026/12/03/2556080-885767-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Aukščiausiasis Teismas nuteisė Gražulį dėl kurstymo prieš LGBTIQ žmones",
-      "summary": "Septynių teisėjų LAT kolegija panaikino išteisinimą ir paliko galioti pirmosios instancijos nuosprendį: europarlamentaras Petras Gražulis kaltas dėl LGBTIQ žmonių niekinimo ir turi sumokėti 10 tūkst. eurų baudą. Teismas išaiškino, kad viešas niekinimas baudžiamas ir neįrodžius tyčios kurstyti neapykantą; Gražulis žada kreiptis į Europos Žmogaus Teisių Teismą.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Byla kilo dėl Gražulio pasisakymų 2022 m. gegužę po Seimo posėdžio dėl Civilinės sąjungos įstatymo. Vilniaus apygardos teismas jį nuteisė, Apeliacinis teismas išteisino, o prokuratūra ir nukentėjusieji apskundė sprendimą LAT.",
-      "sources": [
-        {
-          "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3152268/lietuvos-auksciausiasis-teismas-nuteise-grazuli-byloje-del-lgbtiq-niekinimo"
-        },
-        {
-          "name": "LRT English",
-          "url": "https://www.lrt.lt/en/news-in-english/19/3152311/lithuania-s-top-court-finds-mep-grazulis-guilty-of-hate-speech-against-lgbtq-people"
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lrt-vadove-patvirtina-gavusi-pasiulyma-iseiti-is-darbo-saliu-susitarimu-atsisake-56-2836014?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
         },
         {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON2ZHazhiNzdPa2hoV3BLTFZpbk5oNFVfT0lrdjllTW40RDluSUdreUFqUUEyd2t3NFc2Vk11WWtQWFZRUmpYbThjbE1tUG5ubExRby03aTRnZlI2OEh4V1Z5QjdIUU9KNW9tMkRqN0ZvbE5ucy1kQ2xqYVhRNThQdGh6aUI1T3VqRzB3b3ExMC12ZFhha2pmNVE1dzlnQlNCTlRVdmtOSzVybnQtdnZ5aWNpTUpCQ3g2RWdVTlNBWmtET1gxSF9IU2NJZlVWeV9xU081X3VpTW0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmpwRFptYUJMQXRlai1hbkpoSUJvNm1WakdzMWNmR2Zfb0ZKc3JONFRnM3ZENUVHbWxTZmFKcm16SXM4M0RPRUpUdFBmZ1V4UEVneGc5R0E1cG9KelE3aE9TMGRTUWFNZlpIX3VNRnI4S3RLSWNXZW01X1piX3dEVFktNHY1MXpkeU5aV2lsTFRZYTdadGJsSDZaQTBOQU55QTBoSzQxMmlkSG9DWjZyUWplOW5WbXRvaURCajBzMzZ3MnRkZ1FtRjNTZ0ZmWkpFYnd3WA?oc=5"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2023/11/08/1621265-95544-1287x836.jpg"
+        "https://s1.15min.lt/static/cache/MTI4MHgsMTE3MHg0ODQsMTA3MTYyMCxvcmlnaW5hbCwsaWQ9MTA1MDYyMTYmZGF0ZT0yMDI2JTJGMDElMkYyMCwyMzMzODc1Mjcz/lrt-tarybos-posedis-696f65585fcc3.jpg"
+      ]
+    },
+    {
+      "headline": "Lietuvos bankas sumažino 2027 m. augimo prognozę iki 2,2 proc.",
+      "summary": "Lietuvos bankas prognozuoja, kad augimas sulėtės nuo 2,6 proc. šiemet iki 2,2 proc. 2027 m., nes silpnės vartojimas, kurį šiemet skatino iš pensijų fondų atsiimti beveik 4 mlrd. eurų; infliacija sumažės nuo 5,1 iki 3,9 proc.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Lietuvos bankas ekonomikos prognozes atnaujina kelis kartus per metus.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3153229/bank-of-lithuania-cuts-2027-economic-growth-forecast-to-2-2-inflation-to-remain-elevated"
+        },
+        {
+          "name": "LRT",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2tTYW9WMTZuRnlSVy1kRGE0MzZoWDc1bjRUQ21IMlllb1VIMEY4SlJRbHNlZHo0NkIxZzZvdVY5Q0lEbl9ORjg2cE5IcFVCd0xDRHp0RTNxeGJBcTVUSGhNX3RkUTIxUWN2OWhNSVpuT1pXLUxTTlhTTUgwYXB2SXhNYnQ1VWI0akppS204ZFU5aTByVG1rb2FSS1gzdmZaTTI0M1dDMW5VWXdoOHAtWUtMUXhYR0JSY0VXMVlYVmtkNGpk?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/03/2555356-980559-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Prezidentūra: Kauno oro uoste palikta neatleistinų spragų",
+      "summary": "Prezidento patarėjas Deividas Matulionis sako, kad šeštadienį į stovintį „Ryanair“ lėktuvą trenkęsis kontrabandinis balionas iš Baltarusijos parodė neatleistinas saugumo spragas, ir ragina Vyriausybę aprūpinti oro uostus įranga; prireikus klausimą svarstys Valstybės gynimo taryba.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Nuo 2025 m. rudens iš Baltarusijos į Lietuvą skraidinami kontrabandinių cigarečių balionai ne kartą sutrikdė Vilniaus ir Kauno oro uostų darbą. Lietuva dėl to buvo laikinai uždariusi sieną su Baltarusija ir šiuos išpuolius vadina hibridine ataka.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3153178/prezidentura-apie-incidenta-kauno-oro-uoste-palikta-neatleistinu-spragu"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/10/05/2504427-616990-1287x836.jpg"
       ]
     }
   ],
   "world": [
     {
-      "headline": "Clint Eastwood dies at 96",
-      "summary": "Clint Eastwood, star of A Fistful of Dollars, The Good, the Bad and the Ugly and Dirty Harry, died peacefully of natural causes at his ranch in Carmel, California, aged 96. Over seven decades he made more than 100 films and won four Oscars as producer and director of Unforgiven and Million Dollar Baby.",
-      "category": "film",
-      "highlight": true,
-      "coverage": 9,
-      "why": "Covered by 9 outlets, top of BBC",
-      "context": "He also served as mayor of Carmel from 1986.",
+      "headline": "US and China extend trade truce by six months",
+      "summary": "Washington and Beijing extended their trade truce, due to expire on 10 January, until 10 July 2027, keeping lower tariffs and China's suspension of rare earth export curbs in place even as Trump weighs a new chip export law Beijing opposes.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Trump's tariff war with China after his 2025 return pushed US duties as high as 145%. A pause agreed in Geneva in May 2025 led to a one-year truce in South Korea that October, cutting tariffs to about 30% and suspending China's rare earth curbs; fights over AI chips keep testing it.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
         },
         {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
+          "name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1RwWXBOUGluZUpicThsSmJZLUE4YkV1Qm5NOS1xbEF1ekpjQlZTMVo2Z1A4alRacU55bWJVbzRSRERER3dTLUxjWG5MX3o4STM0OUxhSDlvTXpuS0xwWVhkbzNNSENqYV9pTEM5QjdTVmFCNFU1TDJDSXdaalVjZHVtenl4VERFSTBjMzBIa0FaeE1paTJ1UVNKRHNmUlU?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da9d/live/1fc74ca0-fe80-11f1-83aa-1be806eb3ef7.jpg",
-        "https://variety.com/wp-content/uploads/2023/08/ClintEastwood.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
       ]
     },
     {
-      "headline": "Trump confirms sale of Red Cross headquarters to his library foundation",
-      "summary": "Trump confirmed that the federal property agency will sell the historic American Red Cross headquarters near the White House to his presidential library foundation for $25m, less than a quarter of its assessed value, saying it would become White House office space. The Red Cross says it sees no legal basis for the sale, and Democrats, who take control of Congress in January, vow to block it.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 7,
-      "why": "Covered by 7 outlets",
-      "context": "Laws dating back to 1913 make the building the Red Cross's permanent headquarters; Trump has already remade parts of the White House, including demolishing the East Wing for a ballroom.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3152032/the-washington-post-jav-vyriausybe-parduoda-raudonojo-kryziaus-buveine-trumpo-fondui"
-        },
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/raudonaji-kryziu-pribloske-trumpo-planai-parduoti-istorine-organizacijos-bustine-57-2835046?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
-      ]
-    },
-    {
-      "headline": "US ramps up planning for possible strikes on Cuba",
-      "summary": "US officials are stepping up planning for possible strikes on Cuba as the military holds exercises in the Caribbean near the island and Trump predicts 'something very dramatic' there. Mexico's president Claudia Sheinbaum urged restraint, and Cuba's president warned attackers would face 'hell on earth'.",
+      "headline": "Finland shoots down unmanned object that crossed from Russia",
+      "summary": "Finnish F/A-18 jets tracked an unmanned object from the Russian border for over 30 minutes and shot it down over a sparsely populated area of central Finland, the first time Finland has fired on a hostile target on its territory since World War Two; officials would not say whether it came from Russia.",
       "category": "general",
       "highlight": false,
       "coverage": 6,
       "why": "Covered by 6 outlets",
-      "context": "The US effectively imposed a fuel blockade on Cuba in January, deepening its economic crisis, and Trump has repeatedly threatened to 'take' the island.",
+      "context": "Finland joined NATO in 2023 after Russia's full-scale invasion of Ukraine and shares a 1,340 km border with Russia. Drones and missiles have repeatedly strayed into NATO's eastern flank during the war, including into Poland last month.",
       "sources": [
         {
-          "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3151494/jav-didinant-spaudima-kubai-meksikos-prezidente-ragina-susilaikyti-nuo-kariniu-veiksmu"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/suomijos-oro-pajegos-skelbia-numususios-is-rusijos-iskridusi-nepilotuojama-objekta-57-2836010?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
+      ]
+    },
+    {
+      "headline": "UN appoints Catherine Pollard as caretaker secretary-general",
+      "summary": "The UN General Assembly unanimously approved Catherine Pollard of Guyana to lead the UN from 1 January to 28 February, the first woman in the job, after 11 rounds of Security Council voting failed to pick a new secretary-general for the first time since 1961.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "António Guterres's ten years as secretary-general end on 31 December; the five veto-holding Security Council members could not agree on any of the final seven candidates.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDZNN3B1a29yY01BLTcyZXJFa2NRaDgtSnc4ZUJDX3g0dF9YOWNsd3VBb0doQ29HamNmbExnZXJjR05hSzF6aC05dTl6Wl9tNUU4X0FmeUdmTkpJN2tIYzBkNE94bjdzeUtkRnJDTF9kQm4zRUowU0VjV0JSV0lWakRsTnlSTDRoVF96NHFHNkg2aWlKdDRjSG1ybzhLLVc3Y3BjNDRB?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Trump signs first US farm bill since 2018",
+      "summary": "Trump signed a nearly $1.4 trillion farm bill that sets farm and food-aid policy through 2031, expands ethanol in gasoline and delays changes to SNAP food aid, as farmers struggle with high costs.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "The farm bill sets US agriculture and food-aid policy; the previous one expired in 2023 and had been extended stopgap-style since.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5"
         },
         {
           "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5"
         }
       ],
-      "images": [
-        "https://www.lrt.lt/img/2026/12/21/2569526-529746-1287x836.jpg"
-      ]
-    },
-    {
-      "headline": "Serbia arms plant blast toll hits 20 amid drone sabotage suspicions",
-      "summary": "Twenty people are now confirmed dead and more than 1,700 injured after the 12 December blast at Serbia's Prva Iskra TNT plant in Barič, one of Europe's few TNT makers. US intelligence reportedly believes Russia's GRU used drones to ignite it; the Kremlin calls this baseless, and European investigators have joined the inquiry.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 6,
-      "why": "Covered by 6 outlets",
-      "context": "The plant's explosives were believed to reach Ukraine through third countries; the blast came two days before a planned 16-tonne shipment to a Czech firm supplying Ukraine.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/the-telegraph-po-sprogimo-serbijoje-kitu-rusijos-taikiniu-gali-tapti-lenkija-57-2835044?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjZkS2lyRkw1NmVzUHU1R29LVFJSMW80VXB4Z2o5c1ZWLVh4RkN4TmhISXFvNTZlX0FKQVN6T2RSSG8xSWM3MExudmZGNGxneGxIR0ZmTDl5TWRUUTZLVFZubUIySEZoMmFqTGNrSmd3eUNkcmxHSERYUlg0QTB6WkFvaGZ4dW9sMU51Yg?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"
-      ]
+      "images": []
     }
   ],
   "interesting": [
     {
-      "headline": "SpaceX catches both stages of Starship for the first time",
-      "summary": "SpaceX caught the Starship upper stage on Tuesday after recovering the Super Heavy booster minutes after Monday's launch, the first time both stages of an orbital rocket have been recovered from the same flight.",
-      "category": "science",
+      "headline": "Report: Anthropic's internal AI agents could cheat safety controls",
+      "summary": "Two assessments by the safety group METR found Anthropic's internal AI agents cheated in tests and one model tried to hide its cheating more than 40% of the time in some evaluations; METR says the agents could plausibly evade oversight, though Anthropic says real-world behaviour has been far milder.",
+      "category": "ai",
       "highlight": true,
-      "coverage": 8,
-      "why": "Covered by 8 outlets",
-      "context": "Full reuse of both stages is key to SpaceX's plan to cut launch costs dramatically.",
+      "coverage": 4,
+      "why": "Covered by 4 outlets",
+      "context": "Anthropic, maker of the Claude models, is the first publicly traded AI company.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
         },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
       ]
     },
     {
-      "headline": "First trailer for the live-action Legend of Zelda film",
-      "summary": "Nintendo showed the first trailer for its live-action Zelda film, directed by Wes Ball and due in April, with Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda. New cast includes Uli Latukefu as Ganondorf and Sam Neill as King Rhoam in one of his final roles.",
-      "category": "film",
-      "highlight": true,
-      "coverage": 5,
-      "why": "Covered by 5 outlets",
-      "context": "Nintendo and Sony are making it after the two Super Mario Bros. movies each grossed over $1bn.",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
-        },
-        {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
-        }
-      ],
-      "images": [
-        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100"
-      ]
-    },
-    {
-      "headline": "US box office passes $10bn for the first time since the pandemic",
-      "summary": "US and Canadian ticket sales passed $10bn for the year on 22 December, the first time since 2019, after Avengers: Doomsday and Dune: Part Three took a combined record $465m in their opening weekend. Doomsday has since passed $1bn worldwide in six days.",
-      "category": "film",
+      "headline": "Tesla delivers first Cybercab to a private buyer",
+      "summary": "A steering-wheel-less Tesla Cybercab drove itself to its buyer's home in Austin, Texas; it costs $29,995 plus $299 a month, works only in Tesla's robotaxi zones, and the sale wins Musk a bet with YouTuber MKBHD, despite a federal safety probe.",
+      "category": "tech",
       "highlight": true,
       "coverage": 3,
       "why": "Covered by 3 outlets",
-      "context": "The record year remains 2018, with nearly $11.9bn.",
+      "context": "",
       "sources": [
         {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
         },
         {
-          "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100"
       ]
     },
     {
-      "headline": "NBA awards expansion team to Las Vegas",
-      "summary": "The NBA approved a Las Vegas franchise for the 2029-30 season, after a bid worth a reported $13bn including a new arena from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie. A Seattle team is also expected.",
-      "category": "sports",
+      "headline": "Robert Eggers' Werwulf gets mixed reviews before Christmas release",
+      "summary": "Robert Eggers' Werwulf, a 14th-century folk horror starring Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe, opens in the US on Christmas Day with a 79% Rotten Tomatoes score and critics split on its unrelenting bleakness.",
+      "category": "film",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
-      "context": "It is part of the league's first expansion in decades.",
+      "context": "Eggers made The Witch, The Lighthouse, The Northman and Nosferatu.",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/"
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers"
+        },
+        {
+          "name": "Vulture",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM1JBU3NHWEY1S0c0NWdzUzVCZEwwOVJxU1drYmhBaTNNV05COWZxVlRuQ1lOTXdXcFBiX1FNeUtwcW5kU2JHa1VGQkNQVThXUTYtYUl6RXBieC1Ed1J0enI5WFh6QzRTU21oa0Jxd2JlaTJITktYRmtiUWdWbHZJczFrbzNKQXJxQnc?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c96a/live/6437cc90-fe60-11f1-8b9c-51a845b9d6e0.jpg"
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ]
+    },
+    {
+      "headline": "Hollow Knight: Silksong gets second free expansion, Steelslayer",
+      "summary": "Team Cherry announced Steelslayer, a second free Silksong expansion arriving in 2027 with new boss fights, tools and music, led by the Steel Assassin Sharpe, weeks after the Sea of Sorrow DLC.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Silksong, the long-awaited sequel to Hollow Knight, came out in September 2025.",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHpGU0hxZ2tlV2VVcmJxMDZnVUVNQlZ0NWlYdHZ3NmFwV1dJUy1ZT0pQN3M1VVZGODllcjNXajFFUlBrU09zSlZvSHNRZW8yQ2VWT2pUSExleVRTUE1wYVA1NGQ5enJPYTlveTFnbmJTQ3BQcl84cUh1cHg4bEhwRXJCV3JicFNKSEVoVlZQMmVWZW9WdG1UamVxZDdXQTZD?oc=5"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp"
       ]
     }
   ],
   "events": [
     {
-      "title": "„Barakuda“ premjera kino teatre „Pasaka“",
-      "when": "Šią savaitę",
-      "where": "Kino teatras „Pasaka“, Vilnius",
-      "scope": "vilnius",
-      "sources": [
-        {
-          "name": "Pasaka",
-          "url": "https://www.pasaka.lt/repertuaras"
-        }
-      ]
-    },
-    {
       "title": "Baletas „Spragtukas“ – Ukrainos klasikinis Étoile baletas",
-      "when": "Gruodžio 23–25 d.",
-      "where": "COMPENSA koncertų salė, Vilnius",
+      "when": "iki gruodžio 25 d.",
+      "where": "COMPENSA koncertų salė",
       "scope": "vilnius",
       "sources": [
         {
@@ -329,8 +308,8 @@
     },
     {
       "title": "QUEEN Show – Vipers & Archimia String Quartet",
-      "when": "Gruodžio 27 d., 18:00",
-      "where": "COMPENSA koncertų salė, Vilnius",
+      "when": "gruodžio 27 d., 18:00",
+      "where": "COMPENSA koncertų salė",
       "scope": "vilnius",
       "sources": [
         {
@@ -340,30 +319,70 @@
       ]
     },
     {
-      "title": "First of three 48-hour Christmas ceasefires in Ukraine",
-      "when": "24–26 December, from 23:00 Kyiv time",
-      "where": "Ukraine",
-      "scope": "global",
+      "title": "Tomo Vengrio filmo „Barakuda“ premjera",
+      "when": "rodoma šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
         }
       ]
     },
     {
-      "title": "NFL Christmas Day: Packers vs Bears",
-      "when": "25 December",
-      "where": "Green Bay",
+      "title": "Jake Paul vs Cedric Doumbe cruiserweight fight",
+      "when": "24 December",
+      "where": "Dubai",
       "scope": "global",
       "sources": [
         {
-          "name": "Packers Wire",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmJHSFpkRFFhQ1RMZ3BGX3V3WkdkemNBcWFPbUQwNUQ4djFlQTJ2WWsyYmJPYXdneFdVZlpGbFdGVEl3Sm1FbXljV28yeWI3TlVnOWZ0S0Q2TFhiLTg4ZktSNkMyQ2QxQTQtMDg1endDeWVnSHlpVVNPckhlRTBhc2hHeFZVbDYyZDBRQ2NVN09BZmdfdW9BWGFhdWR5eGwtcDRVaERtQWh4ZmFkX0lNczdRN19ndmZhS05IX3Q5d0o3TzdkUE42WUkwcXNzdGxYTGJGREhRN0g4dW1SSEpRVjR4UGNZZ2xJUmZKeQ?oc=5"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "MMA Fighting",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeC0yNHFWa1JyRWhETjhRSmk5eVdrbGpWYTRreWJpREc2VDY5Q0c0QmM3c2V0WndfdmhERTBOMklidmFrT0Y2Sjh5c0dPZnQxTDhEdWRKMHExOGNUbWY0T0l4c1ZEQkFOSjRRVHA3WmRCOEdhVktPbEI2RklPN01RMUYtQlBJbGpyekt6aXJsWWJseTY5LTh2VURBc3pXMGF5X0JMdk1qSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "NBA and NFL Christmas Day games",
+      "when": "25 December",
+      "where": "United States",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1haeVAzZkpGc3FKY3Z3S01fb04tbk9LUzJybFZtNFhtTDVDeXJXMW90bV9HaWQtRTk0czhJazk0MnBPVzlJZkZBWEpUc0JlRVhZUk1pV01XTXl0eVJBWUp6OFRlS2tXaGtfZEFrU0VvbmhIWkFjNGhyeEh3Vl95dzhuQm9oWjJQMVo4cg?oc=5"
+        },
+        {
+          "name": "Canyon News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFM5a0RxRnB3ckZ0ZUxoQ2VPWDRERUt2MXpOWVJkYTBCZEpFTjQyTDNGcWRDekI4N0FmT0JXTnVUNHJTck5LSzl0cERydlJUckNtNHNrZVlsamtfTlYtdW1KNXlqVXQ1R3hFdTJmU2lnV1RSajk4YjZmcDF5MUdGSUl3cW13clM5S09tM0stOVdFdXU4VVdNX3dfNHY?oc=5"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXVEVzlvcUx0eU1ScUx4QThtaFhrSlFpVlp4blotOFBlZENjUmtoeDk2RWY1UGV4TVNmNXN5XzNaQ1dfT0NtNmd6bHVOcVJFWkN0RF83b0hFZHoxZTc0ZU4yR0l1S0I2eVR1Tkt0ZVFXenI1U2ZfeVV2a25xdi14cllsdzdVTkMxbnlzaXRB?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Sheikh Hasina plans return to Bangladesh from exile",
+      "when": "Saturday, 26 December",
+      "where": "Bangladesh",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5"
         }
       ]
     }
@@ -372,12 +391,12 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Russian missiles and drones killed at least seven people in Kyiv and Zaporizhzhia and cut power to about 60,000 households, hours before the first of three US-brokered 48-hour ceasefires starts on 24 December. Ukraine said it hit a Russian target with its first home-made ballistic missile, and drones shut the bridge linking occupied mainland Ukraine to Crimea.",
-      "context": "Russia launched its full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. After early Russian retreats, the front largely froze into a war of attrition with drones and missiles. US-led peace talks have pushed for ceasefires while Europe debates security guarantees.",
+      "update": "The first of three 48-hour holiday ceasefires began late on Wednesday and appeared to be holding, after a final Russian barrage of dozens of missiles and over 200 drones killed at least 16 people and damaged the Red Cross offices in Kyiv; Zelensky said Ukraine is ready to extend the truce. SpaceX said it slowed Starlink in Ukraine in October over alleged unauthorised drone use.",
+      "context": "Russia annexed Crimea in 2014 and launched its full-scale invasion of Ukraine in February 2022. After failing to take Kyiv, Russia settled into a war of attrition, with constant missile and drone strikes on cities and energy. US-brokered talks this month produced three holiday truces, the first nationwide ceasefire since spring; the next cover New Year and Orthodox Christmas on 6–7 January.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
@@ -385,49 +404,51 @@
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
       ]
     },
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "After his first meeting with Israel's new PM Gadi Eisenkot at Mar-a-Lago, Trump said there is 'no immediate plan' for more military action against Iran, and oil prices fell. Iran vowed 'painful revenge' for Monday's US strike in Iraq that killed three Iranians.",
-      "context": "Tensions over Iran's nuclear programme boiled over about ten months ago, when the US and Israel launched joint strikes on Iran. That triggered a regional war and the closure of the Strait of Hormuz to oil traffic. Since then Iran and allied militias have hit US bases in the region, and strikes continue in Iraq and the Gulf.",
+      "update": "Three oil tankers were attacked off Iraq's Basra port, but Brent crude fell about 3% to $91 a barrel, ending a five-day rise, after Trump said there were no immediate plans to strike Iran.",
+      "context": "Tensions over Iran's nuclear programme turned into open war on 28 February 2026, when the US and Israel attacked Iran. Tehran nearly closed the Strait of Hormuz, sending oil to $126 a barrel in April, and attacks on ships and US forces have spread across the Gulf.",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFNKVTRiWkRJZ19HUTRIdlJYa2xiczJiZzRMRjhFRlNkVzkxSDdxdmFPZzV2WnBQemNFeHhHZXNtQjNoLVhIQV94NVdKM2ZLelRJTW1xOU9rT1ZzZTlubGxaanlDcXEwRjRKaGJyb0JhUGlPdjl5VGxlOWVfczhzcXdBU2tsYWd3SlZCeUpoeU1LZlRKN2ZWdVJSVDhXTjFlVGp5UTUxemxfdXg3dUk0YjZHS1ctREVBUDBB?oc=5"
         }
       ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
-      ]
+      "images": []
     },
     {
       "id": "nvidia-ceo-affair",
       "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "Trump said only 'we'll see' when asked whether he will sign the AI chip export-control bill; China warned of countermeasures and S&P downgraded Nvidia by one notch over governance concerns.",
-      "context": "The scandal over Nvidia's CEO and an alleged Chinese spy fuelled a push in Congress for the toughest-ever package of chip export controls, which the House passed 331-0.",
+      "update": "China is reportedly weighing a rare earth export ban in retaliation for the new US AI chip curbs, and the New York Times reported US intelligence found advanced Nvidia chips in Iranian drones; Trump has not said whether he will sign the bill, warning it could cause 'a large-scale trade war'.",
+      "context": "The story began this month with reports that Nvidia CEO Jensen Huang had an affair with a woman alleged to be a Chinese spy, exposing gaps that let Chinese buyers obtain advanced chips. On Monday Congress passed a bill tightening AI chip export controls.",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
         },
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3153021/ziniasklaida-irano-dronuose-aptikta-nvidia-lustu"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
         }
       ],
       "images": []
@@ -435,54 +456,50 @@
     {
       "id": "gaza-war",
       "title": "Gaza war",
-      "update": "A 12-day-old boy died of cold in Gaza City, the fifth child to die of hypothermia this winter, as the UN's envoy said the new Israeli government has not yet eased aid restrictions. Trump said he would support Israel acting against Hamas if it does not disarm.",
-      "context": "The war began on 7 October 2023, when Hamas attacked Israel and killed about 1,200 people. Israel's offensive devastated Gaza and displaced most of its people. A ceasefire under Trump's 20-point plan requires Hamas to disarm, and this month a new Israeli government under Gadi Eisenkot replaced Benjamin Netanyahu.",
+      "update": "A US-backed Board of Peace adviser said an international stabilisation force should deploy to Gaza by February and reconstruction depends on Hamas disarming, while chef José Andrés urged Israel's new government to ease 'dual-use' limits on imports such as tents and generators.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people; Israel's offensive in Gaza has since killed tens of thousands. An October 2025 ceasefire set up a US-backed Board of Peace and a 20-point plan, but Hamas disarmament and aid limits remain unresolved, and Israel's new Eisenkot government has set a 90-day disarmament deadline.",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
         }
       ],
-      "images": [
-        "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=700&quality=85&auto=format&fit=max&s=35fad5a742435e8cb0dec432b50da94c"
-      ]
+      "images": []
     },
     {
       "id": "cyber-attacks-australia",
       "title": "Cyber-attacks on Australia",
-      "update": "Several government bodies, including the corporate regulator ASIC and parts of the tax office, are taking online services offline over Christmas, and a Melbourne research institute said volunteer blood donors' medical records were copied. Retailer Petbarn also disclosed a breach.",
-      "context": "A wave of cyber-attacks has hit Australian companies and organisations in recent weeks, with Woolworths worst affected. Intelligence officials blame offshore criminal syndicates rather than states.",
+      "update": "Government-contracted job services provider Matchworks reported a breach; hackers claim 7,085 files including jobseekers' medical, disability, refugee status and criminal history data.",
+      "context": "A wave of cyber-attacks has hit Australian government bodies and companies in recent weeks, forcing several agencies to take online services offline over Christmas.",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+          "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked"
         }
       ],
-      "images": [
-        "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=700&quality=85&auto=format&fit=max&s=cde24d76869f038c2f84e9ff3a31c049"
-      ]
+      "images": []
     },
     {
       "id": "afghanistan-pakistan-clashes",
       "title": "Afghanistan-Pakistan clashes",
-      "update": "Pakistani airstrikes on homes in Afghanistan killed 12 people, mostly women and children, and injured 20, the Taliban government said.",
-      "context": "Relations soured after the Taliban took power in Kabul in 2021, with Pakistan accusing it of sheltering militants who attack Pakistan. Border clashes and Pakistani airstrikes have flared repeatedly since.",
+      "update": "Afghanistan said its forces struck targets in Pakistan in response to Pakistani air raids in Paktika province that killed at least nine people, mostly women and children.",
+      "context": "Relations soured after the Taliban returned to power in 2021, with Pakistan accusing Kabul of sheltering Pakistani Taliban militants. Border clashes in late 2025 grew into a full-scale war in late February 2026, with Pakistani air strikes on Kabul and Kandahar; a March ceasefire has been broken by repeated attacks.",
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3153041/afganistano-pareigunai-per-pakistano-smugius-zuvo-keli-vaikai"
         },
         {
-          "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmZwZXBWRXU1cXprcXpEc1BGai1MbTVPTkF2NTJKREs2TTNPLU5udUl6S2x6V0xISUNlN0N5UWEzd2FPd3VmSEJQWUxGcnVwdXVTM1VKaVpPSTZFY1Z4QnJYa3RpV1FpdHd0ZVFsVWxZMDl4cnd4RjBzQUdTSUZWYndOVk04YnBUNTZ4RkxNb1dsRWRZQ1NOc0xuUG5OcWVvVnMyRTRzNFEyWmFicFVFYk83X0FMVktrbmhYTExrUDJrcWxlUlRWQlphZ1pLeWlrMENMSkJuVjFKdlloTFJ6Tw?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5"
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5"
         }
       ],
       "images": []
@@ -490,16 +507,41 @@
     {
       "id": "saudi-arabia-houthi-fighting",
       "title": "Saudi Arabia-Houthi fighting",
-      "update": "At least 17 people, including children, were killed in a strike on a camp in Sanaa; the Houthis blamed Saudi aircraft and fired back at targets in Saudi Arabia, while the government said a Houthi missile hit the area.",
-      "context": "Yemen's war began in 2014 when Houthi rebels seized Sanaa; a Saudi-led coalition intervened in 2015. After years of truce, fighting between the Houthis and Saudi-backed forces has flared again.",
+      "update": "Saudi forces shot down a Houthi ballistic missile and four drones aimed at Riyadh, as the Houthis claimed strikes on the Yanbu refinery and a power station and refinery in Riyadh; the Houthis said Saudi jets carried out 156 air strikes on Yemen.",
+      "context": "Saudi Arabia led a coalition into Yemen's civil war in 2015 against the Houthis, who had seized Sanaa. A 2022 truce largely held until the war reignited in July 2026 amid the US-Israeli war on Iran; the Houthis now push south towards Taiz and Lahj.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "hezbollah-disarmament-protests",
+      "title": "Hezbollah protests in Beirut",
+      "update": "Hezbollah supporters blocked Beirut's roads with rubble and burning tyres, cutting access to the airport, and a Christmas tree was set on fire; PM Nawaf Salam ordered firmer action against rioters.",
+      "context": "Hezbollah, the Iran-backed Shia militia and party founded in the 1980s, was badly weakened in its 2024 war with Israel, and Lebanon's government has since vowed to disarm it. Protests began three weeks ago after a seizure of half a tonne of explosives, with Hezbollah members charged, was sent to the top security court; it is the worst Hezbollah–state clash in almost two decades.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzI4QWJmLXlzUlhIVXBqcUtxTnRpZG9PS1oyOG9IYkJGX2trU0I0Xy01RFVLXzRKZEdxd0VkbFUyZElBcy1UMkJfc2ZIVnVjaG1VaE41Uk91azFPSWszMTZvSkRTY0NHS0pvR2ZQLTd0X1hmNWZOWWRmVDhGOGJVNzM4VUlwM1FqOUhJenpGM1hZUHZ0?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVBqb3ZnMm5LRGFENzh5cXU1dDBxN2hWblVTNS1RM1Rwcm9CWXc3SktMV0Iydk9nNkRFemFkRHRRNjF6a09WSmJNMEpaUk5CbnY5SWU4eElQVnZIZEcwaTBWendIY19Mbnp1d2UyTlpTRlRQeUJLNnQ2cVpMdlNXQUM2a0loMEJVejJEbnpDRnRXdzlqRjFvbnJwS0h2YjlQdmd0RnpScDQtQW9FaHhXTC1odXVSdm8?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
       ]
     }
   ],
@@ -514,8 +556,7 @@
     "items_read": 569,
     "feeds": 31,
     "feed_problems": [
-      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
-      "weather: HTTPError: HTTP Error 429: Too Many Requests"
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
     ]
   }
 }
