@@ -1,80 +1,79 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T07:03:38+00:00",
-  "weather": {
-    "min": 2,
-    "max": 4,
-    "precipitation_mm": 0.1,
-    "wind_max_kmh": 13,
-    "code": 51,
-    "rain_from": null,
-    "text": "Vilniuje 2…4 °C, dulksna."
-  },
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:03:46+00:00",
+  "weather": null,
   "fact": {
-    "text": "In 1919 the Boston Red Sox sold Babe Ruth to their arch-rivals, the New York Yankees, and fans blamed the 'Curse of the Bambino' for an 84-year title drought.",
+    "text": "The greater bamboo lemur lives on young bamboo so full of cyanide that it swallows up to 48 times the dose that would kill a similar-sized mammal.",
     "sources": [
       {
         "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Babe_Ruth"
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Greater_bamboo_lemur"
       }
     ]
   },
   "lead_section": "world",
-  "widget_headline": "Finland downs missile",
+  "widget_headline": "Hezbollah chief killed",
   "heads_up": [
-    "Ugniagesiai ragina atsargiai elgtis su dovanotais prietaisais, turinčiais ličio baterijų."
+    "Sekmadienį pajūryje pietų, pietvakarių vėjo gūsiai sieks 15–17 m/s.",
+    "Nuo sausio 1 d. daugeliui gyventojų brangs elektra ir dujos."
   ],
   "lithuania": [
     {
-      "headline": "Kibernetinis incidentas paveikė KAM ir kariuomenės serverius",
-      "summary": "Su pasauliniu „Microsoft“ pažeidžiamumu susiję kibernetiniai incidentai paveikė Krašto apsaugos ministerijos ir kariuomenės serverius. Prezidentas Gitanas Nausėda sako, kad kalbama apie labai jautrią informaciją, tai greičiausiai ne paskutinis bandymas įsilaužti, ir ragina skubiai daryti išvadas bei priimti sprendimus.",
-      "category": "tech",
-      "highlight": true,
+      "headline": "Premjeras: dėl deficito pavasarį gali tekti nepopuliarių sprendimų",
+      "summary": "Premjeras Mindaugas Sinkevičius TV3 interviu sakė, kad dėl deficitinio biudžeto pavasarį Vyriausybei gali tekti priimti nepopuliarius sprendimus, bet kokius – neįvardijo. Pasak jo, 2027 m. ekonomika ir atlyginimai augs, tik lėčiau nei šiemet, o infliacija turėtų mažėti.",
+      "category": "general",
+      "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "Incidentai susiję su pasauliniu „Microsoft“ programinės įrangos pažeidžiamumu, kuris paveikė ir kitas organizacijas.",
+      "context": "Tame pačiame interviu premjeras gynė kompromisą dėl „Orlen Lietuva“ viršpelnio mokesčio, pasirinktą siekiant išvengti teisinių ginčų ir nesutarimų su Lenkija.",
       "sources": [
         {
           "name": "LRT",
-          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3155135/kibernetiniam-incidentui-paveikus-kam-serverius-nauseda-ragina-staigiai-daryti-isvadas"
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156087/premjeras-pavasari-gali-tekti-priimti-nepopuliarius-politinius-sprendimus"
         },
         {
-          "name": "15min",
-          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/kibernetiniam-incidentui-paveikus-krasto-apsaugos-serverius-prezidentas-ragina-staigiai-daryti-isvadas-56-2836496?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcHpCNVI3NU45cnMydDBWNXVSVVp6QjJ0VkdVWl90M0hsVEdkU3VVaTN6eXQ5XzFVanJqX3Y5SzY1MUZuYktIV2E5dTNFbl9GRVUxbjd6RnN0S3BEMk5QNFFwblFkTkFLajVrQ3BfMkFrRHFNTlJVc0tTSDhBSXdsMk1oNHQ4V296Ti1peHUzNFgtT2JJT3hQSkpfTnF6MjlRQmI5Y3RIYW11RWROcWlqdDdfZTBqMEpwcWl6azZ4RTZiVmhCT1gtVFBubktkSVoxVXRCTS1MbU56UQ?oc=5"
         }
       ],
       "images": [
-        "https://www.lrt.lt/img/2019/10/18/533475-870522-1287x836.jpg"
+        "https://www.lrt.lt/img/2026/11/23/2547059-645752-1287x836.jpg"
       ]
     },
     {
-      "headline": "Ukraina gali eksportuoti grūdus per Baltarusiją į Baltijos uostus",
-      "summary": "Žiniasklaidos teigimu, Ukraina svarsto galimybę gabenti grūdus geležinkeliu per Baltarusiją į Baltijos šalių uostus. Prezidentas G. Nausėda sako, kad pagrindo iš esmės keisti santykius su Baltarusija kol kas nėra – tai būtų įmanoma, jei Minskas nustotų būti artimu Rusijos satelitu.",
+      "headline": "Lietuva netrukus perima pirmininkavimą ES Tarybai",
+      "summary": "Lietuvai nuo sausio perimant pirmininkavimą ES Tarybai, Suomijos parlamento Užsienio reikalų komiteto pirmininkas Johannesas Koskinenas tikisi Vilniaus lyderystės derybose dėl naujojo ES biudžeto, taip pat dėmesio gynybos pramonei ir technologiniam konkurencingumui.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Apie tai rašė 6 portalai",
+      "context": "ES Tarybai pirmininkaujančios šalys keičiasi kas pusmetį; pirmą kartą Lietuva pirmininkavo 2013 m. antrąjį pusmetį.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/itakingas-suomijos-parlamentaras-is-es-pirmininkausiancios-lietuvos-tikisi-lyderystes-del-biudzeto-56-2836806?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "KaunoDiena.lt",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkZvVWZPSVhUNklGQ1Eta1Y1VTBYMjZocVpvSkxHbWI1UUlfeE90OTRFQm13aFBtRjhtNjAxUG5jdjdZOENwYU1qT1gtNy1ZUkZnVGhMWjhEcGo5Sjl3R0lxUUtMMUVad2JpRnl0eGM4REZvQllBOGwyNXlUVTlGOVNvWmNGTEY2cWVCQk9WY1lxRHZ6NmFycXRXUnVoYkNkOXpjOUhFSlEyZlhfNHpGd0JUZnBqbURES1d4elRB?oc=5"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDEwODM5OTAsb3JpZ2luYWwsLGlkPTExMDEyMDgwJmRhdGU9MjAyNiUyRjEyJTJGMDksMTUwNjE1ODgzMg==/lietuvos-respublikos-prezidentas-gitanas-nauseda-dalyvavo-lietuvos-pirmininkavimo-europos-sajungos-t-6b196a0ec0762.jpg"
+      ]
+    },
+    {
+      "headline": "Sankcijos baltarusiškoms trąšoms greičiausiai bus pratęstos",
+      "summary": "Premjeras Mindaugas Sinkevičius sako, kad labiausiai tikėtina, jog vasarį sankcijos baltarusiškoms trąšoms bus pratęstos.",
       "category": "general",
       "highlight": false,
       "coverage": 5,
       "why": "Apie tai rašė 5 portalai",
-      "context": "Krovinių vežimas geležinkeliais tarp Ukrainos ir Baltarusijos sustabdytas 2022 m., kai Rusija, pradėdama plataus masto invaziją, puolė Kyjivą iš Baltarusijos teritorijos. Nuo tada Lietuvos santykiai su Minsku įtempti dėl migrantų, kontrabandinių balionų ir trąšų tranzito, o gruodį „Reuters“ pranešė, kad Ukraina svarsto atnaujinti tranzitą.",
+      "context": "Baltarusiškų kalio trąšų tranzitas per Klaipėdos uostą sustabdytas 2022 m. vasarį dėl JAV sankcijų „Belaruskalij“. Netrukus po Rusijos invazijos į Ukrainą sankcijas Baltarusijos trąšoms įvedė ir ES, o jos pratęsiamos kasmet.",
       "sources": [
         {
           "name": "Delfi",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdEQtYXllWDRZMXVJNXg3ampIc2Q3REpnVUV3RjQ5MGU0TlV6akhINkFtZU1SMXdGTlhYY2pZZjY1cTZCM3RvWVJuMy11Y1NSVkdXaVl3R1h6SDFjZUJfMm9lMVJ0RG5SdjNKRUpsUURjMk9qSDdNZVhpaEFJVzVvV3B1UUtCWXBpVjAzTmlBc1ZmNmZtOFZZWVZLMUZaTmJYN1ZJQ3NqZmlraUN1MGNvVVFaZmZ1SmJuUEpFQjhHYUViQ0Vfbm5OT0NRb0ctdXljWGlBRXc4bXd5R00?oc=5"
-        }
-      ],
-      "images": []
-    },
-    {
-      "headline": "SAM svarsto, kaip greičiau patekti pas gydytojus",
-      "summary": "Sveikatos apsaugos ministerija svarsto naują planą, kuris leistų greičiau patekti pas kai kuriuos gydytojus specialistus.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 5,
-      "why": "Apie tai rašė 5 portalai",
-      "context": "Ilgos eilės pas gydytojus specialistus – viena dažniausių gyventojų nusiskundimų sveikatos sistema.",
-      "sources": [
-        {
-          "name": "Lrytas",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNam42Wnk2elVVZjB3cThVN19oX2VaQjZRbmhFdHZ5UjRFZG9yZkFLMmNNN19RcVhTS3FsQ2gwd0pSRFY0Mzc5bWRhTVdQb1JhR3hHT1ZKclk4V2Jtb216eXNsNXJPVlNzVmZIdkFRa0NDcGEtQTdhM1l5c3hBTGVBWi00MmozaXNkUTJISFBXdWxXdFF4SEoyMzVRYVB3TlRZMmlhS0xkSFpCMHJSbFJodVFvT3pXZFZGYlFrdERVcWJNN2tsRFlrOTBHS1pqTG1zQ3FHQjI4UHRybzFNSlpCMFRHWUctZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenFUaEVBMkFXb1JSWGtBaE5kV0x2eUwzZHRURm1ET092ZEloaXJBbjh2cUZDVzMwYU1sX2NtcDd2M2puZmFoZUlfNHN1NnFoVGt6U1VwemZBNU1FbHBhY2s3MlVhMnFjZmhmOWwzcWRyUFJvcXpaajA3SS1BNjlFT1NDYkgtS1JQUy00QW9hTFBMMEZsRkwwWnZSVHdDVXdYWEY0dFd1SjY1XzZ5NlluVjZYY1NBUnViVmlDNkpOamctYjJyN3JxbFBXUUFKalpkc2I2Ng?oc=5"
         }
       ],
       "images": []
@@ -82,187 +81,184 @@
   ],
   "world": [
     {
-      "headline": "Finland says object it shot down was likely a Russian cruise missile",
-      "summary": "Finnish President Alexander Stubb says the object fighter jets shot down over central Finland on 23 December was likely an explosive-armed Russian Kh-101 cruise missile, though not a deliberate attack on Finland. Finland summoned Russia's ambassador, reported a new airspace violation by a Russian military aircraft over the Gulf of Finland, and Nato pledged to strengthen its eastern flank.",
+      "headline": "Israel kills Hezbollah's top military commander near Beirut",
+      "summary": "An Israeli strike in the Mount Lebanon area south of Beirut killed Hezbollah's chief of staff Bilal Abu Issa, the group's second in command, in the closest strike to the capital since June's ceasefire. It is Israel's biggest attack on Hezbollah since Gadi Eisenkot became prime minister on 10 December.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5+ outlets, top of Google News World",
-      "context": "Since Russia invaded Ukraine in February 2022, Russian drones and aircraft have repeatedly strayed into Nato airspace. Finland joined Nato in 2023 after decades of neutrality. If confirmed, this would be the first Russian cruise missile downed in the Nordic-Baltic region during the war.",
+      "coverage": 9,
+      "why": "Covered by 9 outlets, top of front pages",
+      "context": "Hezbollah began firing at Israel in October 2023 in support of Gaza; a November 2024 ceasefire broke down in March 2026, when the group fired rockets after Israel killed Iran's supreme leader at the start of the US-Israeli war on Iran. A June framework calls for Hezbollah's disarmament, which it rejects, and Israeli troops still occupy parts of south Lebanon. Abu Issa is the third Hezbollah military chief Israel has killed since 2023.",
       "sources": [
         {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
         }
       ],
       "images": [
-        "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=700&quality=85&auto=format&fit=max&s=9c0c7034c9a839e95f40e17076f525b1"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+        "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=700&quality=85&auto=format&fit=max&s=46c2427037fc2eccddaa0a72e3a758e7"
       ]
     },
     {
-      "headline": "US warship spotted off Cuba; Trinidad and Tobago pulls diplomats",
-      "summary": "The US Navy ship Hershel \"Woody\" Williams was spotted off Cuba's coast, and Trinidad and Tobago pulled its diplomats from Havana, as fears grow of a US strike. Trump has said he will decide within a couple of weeks whether military action is needed.",
+      "headline": "Netanyahu-led rally against Israel's new government turns violent",
+      "summary": "Thousands rallied in Tel Aviv at Benjamin Netanyahu's call against Prime Minister Gadi Eisenkot; protesters broke onto the Ayalon Highway, 31 police officers were injured and 29 people arrested, and medics treated 123 people. Netanyahu vowed rallies until the government falls; Eisenkot called a security meeting on incitement for Sunday.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5+ outlets",
-      "context": "Trump accused Cuba in January of backing Russia, Iran and China and imposed an oil blockade that deepened the island's economic crisis. The same month US forces seized Venezuela's Nicolás Maduro in Caracas, and Trump has since repeatedly floated a 'takeover' of Cuba. Late December brought US military exercises near Cuban waters.",
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Gadi Eisenkot's minority government, backed by Arab parties, won a Knesset vote 58 to 50 and took office on 10 December, ending Netanyahu's long rule. Right-wing protests have followed almost every weekend; last Saturday's ended in riots with 43 officers hurt.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
-        },
-        {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
         }
       ],
       "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+        "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b477355f9bd7e0fa1f9fc6a5a3008"
+      ]
+    },
+    {
+      "headline": "US calls Cuba's regime 'shaky' as military build-up grows",
+      "summary": "UN ambassador Mike Waltz said Cuba's government is 'shaky' and more isolated than ever, as more than a dozen US tanker aircraft flew to Florida and the Dominican Republic seized 70,000 gallons of Cuba-bound diesel. Cuban President Miguel Díaz-Canel said there would be 'no surrender'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 11,
+      "why": "Covered by 11 outlets",
+      "context": "The US has kept an oil blockade on Cuba since January as part of a 'maximum pressure' campaign that has plunged its economy into crisis. Donald Trump has repeatedly hinted at military action and said this week he would decide 'over the next couple of weeks'; a US warship was filmed off Cuba on Thursday.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/afp-analize-netoli-kubos-jav-dislokavo-svarbius-orlaivius-57-2836788?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
         "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
       ]
     },
     {
-      "headline": "Pope Leo laments 'darkness of wars' and warns of AI in Christmas message",
-      "summary": "In his Christmas Urbi et Orbi blessing to about 25,000 people, Pope Leo XIV said children in Gaza, Ukraine and Sudan were suffering, called aid to Gaza 'insufficient' and spoke of 'grave violations' of humanitarian law. At Mass he again warned about the risks of artificial intelligence.",
+      "headline": "Second Christmas crowd crush in Nigeria kills 21",
+      "summary": "At least 21 people, mostly women and children, were killed in a crush at an annual Christmas food and gift handout at the government house in northern Bauchi state, a day after at least 19 died in two crushes in southern Calabar.",
       "category": "general",
       "highlight": false,
-      "coverage": 5,
-      "why": "Covered by 5+ outlets",
-      "context": "Leo XIV, the first American pope, was elected in May 2025 and soon called AI one of humanity's biggest threats.",
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Amnesty International blames soaring food prices and poverty; it says at least 180 people have died in food-handout crushes in Nigeria since 2023.",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "LRT World",
-          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3155011/popiezius-viliasi-kad-kaledu-taika-pasklis-po-visa-pasauli"
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3156078/nigerijoje-per-dvi-spustis-sventiniuose-renginiuose-zuvo-desimtys-zmoniu"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
-      ]
-    },
-    {
-      "headline": "Retirement home fire kills 14 in southern Brazil",
-      "summary": "At least 14 people, believed to be elderly residents, died and eight were injured in a Christmas Day fire at the Lírio do Campo retirement home in Porto Belo, Santa Catarina. The cause is unknown and the town has declared seven days of mourning.",
-      "category": "general",
-      "highlight": false,
-      "coverage": 4,
-      "why": "Covered by 4 outlets",
-      "context": "",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
       ]
     }
   ],
   "interesting": [
     {
-      "headline": "HBO's Harry Potter series premieres to mixed reviews",
-      "summary": "The first two episodes of HBO's Harry Potter and the Philosopher's Stone dropped worldwide; fans call it more book-accurate and funnier, while some critics say it lacks the films' magic. J.K. Rowling said 'This time, we did it right'.",
+      "headline": "'Jumanji: Open World' sets Christmas opening-day record",
+      "summary": "'Jumanji: Open World' took about $25.8 million on Christmas Day, the best ever for a film opening on the holiday, beating 'Sherlock Holmes' ($24.6m, 2009). 'Avengers: Doomsday' still led with $40 million and is heading for about $642 million in North America.",
       "category": "film",
       "highlight": true,
-      "coverage": 3,
-      "why": "Most talked-about premiere",
-      "context": "The series will adapt all seven books, one per season, over about 10 years.",
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "It is the final film in Jake Kasdan's trilogy, with Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan; critics are cool on it (46% on Rotten Tomatoes).",
       "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Variety",
-          "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg"
-      ]
-    },
-    {
-      "headline": "'Avengers: Doomsday' takes $24m on Christmas Eve",
-      "summary": "Marvel's Avengers: Doomsday made $24.2m on Christmas Eve, second only to The Force Awakens' $27.4m, and passed $500m in North America in seven days, matching the record pace. Jumanji: Open World took $5.6m in previews.",
-      "category": "film",
-      "highlight": true,
-      "coverage": 2,
-      "why": "Record-level box office",
-      "context": "Directed by Anthony and Joe Russo, it is Marvel's latest Avengers team-up.",
-      "sources": [
-        {
-          "name": "Variety",
-          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"
-        },
         {
           "name": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/"
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
+        },
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/"
         }
       ],
       "images": [
-        "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg"
+        "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD049_ffdf44.jpg"
       ]
     },
     {
-      "headline": "LeBron and Bronny James face each other on Christmas Day",
-      "summary": "LeBron James and his son Bronny guarded each other in a Christmas Day game, adding another father-son first to NBA history.",
-      "category": "sports",
-      "highlight": true,
+      "headline": "NASA seeks backup plan after failed spacewalk repair",
+      "summary": "Astronauts were unable to complete a critical repair during a spacewalk, and NASA is now scrambling for a backup plan.",
+      "category": "science",
+      "highlight": false,
       "coverage": 5,
       "why": "Covered by 5 outlets",
-      "context": "Bronny, LeBron's eldest son, entered the NBA in 2024.",
+      "context": "",
       "sources": [
         {
-          "name": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjkwZ1ZZbE9YMkF4QTNzeGxaYVJFTUhPMlRLblZUQUw1bnFWbVhVYUtiRjVTR3YxRW1IRWZoQnZtRnAtY3hSYzJZQXZXNnRoQTJROFpSb3ZRZHBNTlFCWlkxUUlpUWlQYWlsU1IzekVfLVNSaHRoaEoyZkxVNU5ubldVTUFCOGtKYlVoelVNV0lEbGF1RVQ3RTJkZWo?oc=5"
-        },
-        {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkg3T3dBeG52OTkwNjhBVlV3cERHZFZCemNhN0xkcjN0Z3VvWTJKbmFKSFhSd0lhWXp4THdPTVpLVl8xcGFlQ19NdG9QTEphQTVyNkhhUnM3d2VXVGtDOHhfZ2g2WTgzN3p0MDlFRXRjSjJQNEdWaDBuY1pDb1kwdFZrLTh1b2FNbzVzY190V0xYMnpkdTY4?oc=5"
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQmVuam1nRjc5RG9TNER5QTBuRjBrZ0MxcVBoWGsxci0zaVdncjgzNnFOdmxtN1lqdE9KbkRITGxLRXR0NkhHRnMzSWk4ZG00T1Z1Q1Z6SDRUWkE5dGFYV1U5X1RXbGpzd1VIUmV0Yks5LWdhOTQ4Z0c3VmUxM2ZVQUtNOTNyZm9UbklrbjMwZw?oc=5"
         }
       ],
       "images": []
     },
     {
-      "headline": "AirDrop zero-click attacks can hack fully patched iPhones",
-      "summary": "Security researchers report that zero-click attacks through Apple's AirDrop can compromise iPhones even with all updates installed.",
-      "category": "tech",
+      "headline": "Google turns Gemini 'Gems' into free Skills",
+      "summary": "Google is turning Gemini's custom Gems into Skills and making them free for everyone to use.",
+      "category": "ai",
       "highlight": true,
       "coverage": 5,
       "why": "Covered by 5 outlets",
-      "context": "A zero-click attack needs no tap or action from the victim.",
+      "context": "Gems are custom versions of the Gemini assistant set up for a particular task.",
       "sources": [
         {
-          "name": "CyberInsider",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcFlBMHJHLXhGdW5nQXdoeU8zLUViZVZwX3VrN1FWSXB0c25xTElLaGxxWW8wcm4tOGlOMGVjMzZId0RVU3Npa1FiWTZVZnhZaXpJQ3NLNWpnQTBHYnpXcENrNEtyS3hiZ0ZZWlVlRW1STEk?oc=5"
+          "name": "WIRED",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "headline": "Steam Deck sales fall an estimated 76% in 2026",
+      "summary": "Sales of Valve's Steam Deck handheld are estimated to have dropped 76% in 2026.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFl0bkNGWFU2QkdBeWJObWZWLW8wOC1vUG8xVVhGMlR2Q0x0LWtMOWpzandVbFZjVWZEX21oZEU2OUVIWWVBZjJyLUw1UWExOFpmYmRnNzVoM1lxUnNjZ0xROTE5YUZzRFFkTUVOZjlZR3Zvdm1XTzNWVC1uNnE5RTdTN0NPZW_SAYwBQVVfeXFMTWd0RElwYUtNU0JSdmlRekxJQW93WEJBNGxCRWY2VjJZZDdJTGxjcHM4SURVNjJsUUwyOEh3SjVQT0Nsd1ZuclJWeGdHS2QydGN2ZC0xdU5xeDVGMms2b2tkemdFQ205N0FKWDRlZE80SnRDakprU0NnWS16VXF4akRXOThFR25YNHAwSHo?oc=5"
         }
       ],
       "images": []
@@ -270,8 +266,8 @@
   ],
   "events": [
     {
-      "title": "QUEEN Show – Vipers & Archimia String Quartet",
-      "when": "Gruodžio 27 d., 18:00",
+      "title": "QUEEN Show – Vipers ir Archimia styginių kvartetas",
+      "when": "Šiandien, 18:00",
       "where": "COMPENSA koncertų salė",
       "scope": "vilnius",
       "sources": [
@@ -282,7 +278,7 @@
       ]
     },
     {
-      "title": "„Barakuda“ – Tomo Vengrio filmo premjera",
+      "title": "Tomo Vengrio „Barakuda“ – Pasakos premjera ir seansas su kūrybine grupe",
       "when": "Šią savaitę",
       "where": "Kino teatras „Pasaka“",
       "scope": "vilnius",
@@ -294,34 +290,42 @@
       ]
     },
     {
-      "title": "Serbia's presidential election",
-      "when": "This weekend",
+      "title": "Serbia presidential election, overshadowed by deadly munitions plant blasts",
+      "when": "Today",
       "where": "Serbia",
       "scope": "global",
       "sources": [
         {
-          "name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV1NXbUdDY2JpeWxBM1VycGRxd24wRDdlUEZZaFBHcEpRS0lfdUsteXpiSkZQM09SWHR5TDRERzFVMGRWZ1lONGNUY1EyS3lRdGh6bk5XdEdHY2ZKNjk2OFdNQXJLYTZoWGd1QXNZLXpLeXpYa3lSV253Yl9ZRzdJemJVMVA3cm5RZ2FhYzhjWHJVem9hSEdETHBVSEtCWWNFWjM4?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3157021/serbijoje-vyksta-prezidento-rinkimai-prognozuojama-dar-viena-studentu-judejimo-pergale"
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5"
         }
       ]
     },
     {
-      "title": "Sheikh Hasina plans to return to Bangladesh",
-      "when": "Monday, 28 December",
-      "where": "Dhaka, Bangladesh",
+      "title": "Ousted PM Sheikh Hasina plans to return to Bangladesh",
+      "when": "Monday",
+      "where": "Bangladesh",
       "scope": "global",
       "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+          "name": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5"
         }
       ]
     }
@@ -330,8 +334,8 @@
     {
       "id": "russia-ukraine-war",
       "title": "Russia-Ukraine war",
-      "update": "Just over an hour after the 48-hour Christmas truce ended, Russian ballistic missiles hit Kyiv in two waves, injuring at least 11 and cutting water to the whole east bank of the Dnipro. Moscow refused to extend the truce; two more short pauses are planned for New Year and Orthodox Christmas.",
-      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 and now holds about 20% of its territory. After early Russian advances and Ukrainian counter-offensives, the war became a grinding front-line fight with heavy strikes on cities and energy. A US-backed peace push this year has produced mainly prisoner swaps and short holiday truces.",
+      "update": "Zelensky warned Russia is preparing a 'massive' strike in the days before New Year, when the second holiday truce is due; at least 3,000 Kyiv apartment blocks are without heating. A suspected Russian drone crashed in a field in south-east Poland, and Finland reported a new suspected Russian airspace violation.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022. After Kyiv repelled the push on the capital, the war settled into a grinding front in the east and south, with Russia striking Ukraine's energy grid every winter. Under US mediation the sides agreed three short holiday truces this winter, but Moscow refused to extend the first one over Christmas.",
       "sources": [
         {
           "name": "BBC",
@@ -342,96 +346,141 @@
           "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3156005/karas-ukrainoje-zelenskis-rusija-kaupia-raketas-didelei-atakai-metu-gale"
         }
       ],
       "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+        "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46"
       ]
     },
     {
       "id": "us-iran-tensions",
       "title": "US-Iran war",
-      "update": "An Iran-backed Iraqi militia says it attacked a US base in Kuwait, and Iran declared Australia's navy a terrorist organisation after Canberra listed the Revolutionary Guards. Iran's foreign minister says Washington has made no serious ceasefire moves.",
-      "context": "Tensions over Iran's nuclear programme grew into open conflict with the US and Israel. The fighting has spread to shipping near the Strait of Hormuz and to US bases targeted by Iran-backed militias. Ceasefire talks have so far stalled.",
+      "update": "Iraq put its security forces on highest alert nationwide after the Iran-backed militia Kataib Hezbollah threatened the US embassy in Baghdad, and Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz.",
+      "context": "Israel and the US went to war with Iran in 2026, opening with an Israeli strike that killed Iran's supreme leader. Fighting has spread through Iran's allied militias in Iraq, Lebanon and Yemen, and to attacks on shipping in the Gulf; no ceasefire talks are under way.",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/po-ataku-pries-tanklaivius-irane-lankosi-irako-delegacija-57-2836762?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3156104/po-ataku-pries-tanklaivius-irane-lankosi-irako-delegacija"
         }
       ],
       "images": []
-    },
-    {
-      "id": "nvidia-ceo-affair",
-      "title": "Nvidia CEO's affair with alleged Chinese spy",
-      "update": "China warned the US chip-export law Trump says he will sign would cause 'massive disruption and chaos' in supply chains and promised 'resolute countermeasures', putting a fresh trade truce in doubt.",
-      "context": "The US has banned its most advanced chips from China since 2022. This autumn reports that Nvidia CEO Jensen Huang had an affair with an alleged Chinese spy intensified scrutiny of chip smuggling. Congress then unanimously passed a tougher export-controls bill.",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
-        }
-      ],
-      "images": [
-        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-      ]
     },
     {
       "id": "gaza-war",
       "title": "Gaza war",
-      "update": "Israel's army and Shin Bet say strikes in Gaza destroyed Hamas weapons workshops and killed militants involved in the 7 October attack.",
-      "context": "The war began on 7 October 2023, when Hamas-led fighters killed about 1,200 people in Israel and took 251 hostages. Israel's offensive has since killed over 74,000 Palestinians, according to Gaza's health ministry. A US-brokered ceasefire plan has not stopped strikes, and Gadi Eisenkot replaced Benjamin Netanyahu as prime minister on 10 December.",
+      "update": "Israeli fire killed at least 10 people in Gaza on Saturday, including Hamas's West Bank chief Shakib al-Awiwi in a strike near Gaza City. A Palestinian official told the BBC Turkey has put Hamas leader Khalil al-Hayya under protection over an Israeli assassination plot.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people and taking 251 hostages. Israel's offensive devastated Gaza; a US-brokered ceasefire took effect in October 2025, but Israeli strikes have continued.",
       "sources": [
         {
-          "name": "The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qWGhUV3dfLTBvRWQ4NS0ya2VPdkpPTkIyNXpPT3dtek1SUVZKajc0WExWMGFneDhkdE1MUjVDckkyZ05hcnpRcVZQSWFLRDRqMVc1dlQ3TTFQbzJzb1oxVmw2enVEVk9FcUcwN21n?oc=5"
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/gazos-ruoze-per-izraelio-pajegu-smugius-zuvo-4-zmones-57-2836776?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
+      ]
+    },
+    {
+      "id": "sudan-civil-war",
+      "title": "Sudan civil war",
+      "update": "Sudan called Ethiopia's alleged 'aggression' through the RSF a 'declaration of war'; Ethiopia denied backing the paramilitaries and called the border fighting alarming.",
+      "context": "Sudan's war began in April 2023, when the army and the paramilitary Rapid Support Forces turned on each other in a power struggle. It has killed tens of thousands and caused the world's largest displacement crisis; fighting has recently reached the Ethiopian border.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/etiopija-atmete-kaltinimus-del-paramos-rsf-atakoms-sudane-57-2836784?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5"
         }
       ],
       "images": []
     },
     {
-      "id": "sudan-civil-war",
-      "title": "Sudan civil war",
-      "update": "Sudan's army and the paramilitary RSF fought near the Ethiopian border, a day after the army said drones from Ethiopia hit Gedaref.",
-      "context": "Civil war broke out in April 2023 when the army and the Rapid Support Forces turned on each other in a power struggle. More than 150,000 people have died and over 12 million have been displaced, in what the UN calls the world's largest humanitarian crisis.",
+      "id": "hezbollah-protests-beirut",
+      "title": "Hezbollah protests in Beirut",
+      "update": "Hezbollah supporters blocked roads to Beirut airport again after a Christmas pause, forcing the national carrier to cancel 36 flights; the group then suspended its longest sit-in yet.",
+      "context": "The protests began after Lebanon's government referred 11 Hezbollah members, caught with hundreds of pounds of explosives, to the judiciary as it tries to bring all weapons under state control. Hezbollah called open-ended protests, its worst showdown with the government in decades.",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3156064/po-kaledines-pertraukos-protestuotojai-libane-blokavo-sostines-oro-uosta"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Debris from an intercepted Houthi missile killed two women and injured 24 in Riyadh, and a Houthi drone strike killed seven people at a school sheltering displaced families in Taiz.",
+      "context": "Yemen's Houthis seized the capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015. A truce in 2022 largely held, but fighting has flared again this year, with Houthi missiles reaching Saudi Arabia.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/saudo-arabijos-sostineje-nuo-husiu-raketos-nuolauzu-zuvo-du-zmones-57-2836770?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3156113/saudo-arabijos-sostineje-nuo-husiu-raketos-nuolauzu-zuvo-du-zmones"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
         }
       ],
       "images": []
     }
   ],
   "quiet_ongoing": [
-    "Hezbollah protests in Beirut",
+    "Nvidia CEO's affair with alleged Chinese spy",
     "Cyber-attacks on European refrigeration systems",
     "Cyber-attacks on Australia",
     "Afghanistan-Pakistan clashes",
-    "Saudi Arabia-Houthi fighting",
     "Protests across France and Europe",
     "Violence in the West Bank",
     "Hoax bomb threats across Europe"
   ],
   "stats": {
-    "items_read": 448,
+    "items_read": 501,
     "feeds": 31,
     "feed_problems": [
-      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Ars Technica: no recent items",
+      "weather: HTTPError: HTTP Error 429: Too Many Requests"
     ]
   }
 }
