@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:03:41+00:00",
+  "weather": null,
+  "fact": {
+    "text": "Galileo saw Neptune in 1612, more than two centuries before its official discovery, but logged it as an ordinary star.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Chip curbs pass",
+  "heads_up": [
+    "Nuo sausio brangsta elektra ir dujos – sąskaitos namų ūkiams didės."
+  ],
+  "lithuania": [
+    {
+      "headline": "Seimo komitetas renkasi dėl LRT vadovės atleidimo",
+      "summary": "Seimo Kultūros komitetas pirmadienį su LRT tarybos nariais aptaria planus atleisti generalinę direktorę Moniką Garbačiauskaitę-Budrienę. Gruodžio 30 d. taryba svarstys jos atleidimą šalių sutarimu arba vienašališkai; vadovė derybas dėl pasitraukimo nutraukė, o NVO koalicija ragina posėdį atšaukti.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 2,
+      "why": "Apie tai rašė LRT ir 15min, svarbus valstybinis klausimas",
+      "context": "Dalies LRT tarybos ir generalinės direktorės santykiai pašlijo per pastaruosius dvejus metus, kai jie nesutarė dėl siūlymų keisti transliuotojo valdyseną. Šiemet taryba pripažino, kad vadovė padarė pažeidimą neatskleidusi duomenų apie asmenis, iš kurių LRT pirko paslaugas. Gruodį į tarybos darbotvarkę įtrauktas jos atleidimo klausimas.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3158006/del-svarstymu-atleisti-lrt-vadove-i-neeilini-posedi-renkasi-seimo-kulturos-komitetas"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/del-svarstymu-atleisti-lrt-vadove-i-neeilini-posedi-renkasi-seimo-kulturos-komitetas-56-2837068?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/24/2547350-184883-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Sudegė Kauno mero sūnaus sodyba Molėtų rajone, įtariamas padegimas",
+      "summary": "Verslininkas Šarūnas Matijošaitis, Kauno mero Visvaldo Matijošaičio sūnus, „Facebook“ pranešė, kad sudegė jo sodyba Molėtų rajone, ir įtaria, kad ji buvo padegta. Apie gaisro naktį prabilo ir kaimynė.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Visvaldas Matijošaitis – Kauno meras nuo 2015 metų.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3156116/kauno-mero-sunus-pranese-kad-sudege-jo-sodyba-itaria-padegima"
+        },
+        {
+          "name": "Lrytas",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOejVfbnFIX1g3LWRPdGdfOVBTYVNrTWlpbmNWa1JabndxLUVNVW1ubWw1QlZJQU1XUjQ4YjE5S1hiZmFRUk1oaUxpdzVGQ2dKNjM3WDVGQTJaSlRRdzB5VXRkTE9DUGdneXo3OVJiNWpVOWttQV9rbTF2TngxRDE2RE00cnVKRWFDYmdJd0IzYkl6R3NBNGg1NklFUU5aODN3elh5SVlrY19lWXdLSm0zbEs0UzRnYUhCeDVYMS0yeUh2dWZ5bEV2dXdzdW5GanNaeXlwUW1ndHN3b3dkVzFuSWJXLWZnWWtrYmRLOV9VeV8?oc=5"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM1ZzVDhfeHY2eUZXSmZJUHZGV0IzZVBtekFTc0JHOGd1YzE0Zi1kOTNkNkxqYmg1ZlcxeDNhNF9Lb0Y3bFZtQk8yYjkzRWd2cXA3YkdXM0hwYTI3Yi1KVjU0TFlpLWxaY2dWVzBiU2Vxb1hVN2FpN0hCcHBhMDBrMXd5Ylo0d1FxM2Z0MEFpcjBPN2lBTTF6N3lOeEdYVmJUYnF0ZmxhdlVGaWp4YUhiYllQaXJEWTlUWVY0aDlMVHM1X1VwVTBLVlVpWDhqM3YwR3hFREZlanZWdm9Mc3ctOHdZdDJJWXpHMHdyQnZLWVZCYmR2UGtEeGR5VmVPaUU?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2025/10/16/2213752-440698-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Molėtų rajone per peilio ataką žuvo du žmonės",
+      "summary": "Sekmadienį Giedraičių seniūnijoje 1991 m. gimęs blaivus vyras peiliu mirtinai sužalojo 1972 m. gimusią moterį ir sužeidė dar du žmones; vienas jų, 1977 m. gimęs vyras, vėliau mirė ligoninėje. Įtariamasis sulaikytas, pirminiais duomenimis, aukos – jo šeimos nariai.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3157120/moletu-rajone-nuzudyti-du-zmones-dar-viena-moteris-suzeista-itariamasis-sulaikytas"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/05/28/2400565-142732-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "Trump lets AI chip export curbs become law without signing",
+      "summary": "Trump said he will not sign the Export Controls Modernization Act, which tightens sales of AI chips and chip-making equipment to China and passed Congress unanimously (331-0 in the House), but will let it become law. Reversing his earlier stance, he called it 'hostile and insulting' to China, referred to Taiwan as part of China, and reportedly warned Republicans it could make a Chinese attack on Taiwan 'inevitable'.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 8,
+      "why": "Covered by 8 outlets, top of BBC and Google News",
+      "context": "The US has restricted sales of its most advanced chips to China since 2022, fearing military use. Since October, reports that Nvidia chips were smuggled to China via Singapore's Megaspeed, whose former boss allegedly had an affair with Nvidia's CEO, raised pressure on Washington. Congress then passed the tougher bill in December; China has threatened countermeasures.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/donaldas-trumpas-nepasirasys-lustu-eksporto-kontroles-istatymo-projekto-bet-leis-jam-isigalioti-57-2837090?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+      ]
+    },
+    {
+      "headline": "Student-backed professor wins Serbia's presidency",
+      "summary": "Chemistry professor Radomir Saičić, 65, backed by the student-led Student List, won about 85% of the vote with nearly all stations counted, avoiding a run-off. Turnout was only about 33%, and Vučić's SNS boycotted the race.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets",
+      "context": "Student-led protests began in Serbia in late 2024 after a deadly canopy collapse at Novi Sad railway station, which demonstrators blamed on corruption. The movement grew into a challenge to Aleksandar Vučić, who had dominated politics for 14 years. In October he quit the presidency to run for prime minister and lost to the Student List, triggering this vote.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+      ]
+    },
+    {
+      "headline": "US lawmakers warn Trump against attacking Cuba",
+      "summary": "Democrats and some Republicans said Congress has not authorised military action against Cuba, after Trump said the US has 'a chance to free Cuba' and accused it of building drones and missiles. Caribbean bloc Caricom offered to mediate as the US moved warships and at least 22 refuelling planes near the island.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 8,
+      "why": "Covered by 8 outlets, #1 on Google News",
+      "context": "The US has kept an embargo on communist-run Cuba since the 1960s. This year Trump added a fuel blockade and tougher sanctions, deepening shortages on the island. In recent weeks a US military build-up nearby has fuelled speculation about an operation to topple the government.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3157111/jav-kongreso-nariai-ispeja-trumpa-nepradeti-karines-operacijos-pries-kuba"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/kanados-uzsienio-reikalu-ministre-ragina-jav-ir-kuba-gerbti-tarptautine-teise-57-2837072?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=700&quality=85&auto=format&fit=max&s=3f30702ea310fdfb6fc046e3efbf8216"
+      ]
+    },
+    {
+      "headline": "Ousted PM Hasina reaches border for return to Bangladesh",
+      "summary": "Sheikh Hasina, 79, made her first public appearance since 2024 at the India-Bangladesh border, planning to cross despite a death sentence; the government says she will be arrested at once. Clashes near her stronghold of Gopalganj killed at least one person and injured more than 20.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Hasina led Bangladesh for 15 years until a deadly student-led uprising toppled her in August 2024, and she fled to India. A Bangladeshi court later sentenced her to death in absentia over the crackdown on protesters. The new government of Tarique Rahman has demanded her extradition.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEZNek1BLV9ETWVzaDdGV1BianYyeWRaUnQ1eHR1WlJCMmF0M0NhSXZpZUg1bW5wNWN0QlpSUzYzVWRJNF9sNndlLUlzd2lDTnhsaXpoMGNDclZOTlF1clROdk8tX05RY08yVUdwVGtIRUVXNUV1ZlFqNm9aNE9iV2FYTXFiUThGVnVGdEFqdW1NOTNzelFmcE05NDFxQQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=700&quality=85&auto=format&fit=max&s=20d0e5fd6cd33f64b43591ce8c749d1c"
+      ]
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "Astronauts remove broken ISS cooling pump on second spacewalk",
+      "summary": "Anil Menon and Joshua Kutryk spent six hours outside the space station removing the faulty pump and wiring up its replacement, after a Christmas Eve attempt hit repeated problems. A third spacewalk, not before 29 December, is needed to finish the repair.",
+      "category": "science",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "The pump, part of the station's cooling system, shut down unexpectedly last week.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Space",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOThDM09JeTkwSEFTaHVPS2ctQkhCYm44eWpVR0wydGpGdl83N1d1UFFmVHBjZExLaUNYZVd3WU0taHZpdEtZYi1TOHJsbU01MjVQSjV0bENGYnRKRHJMVmlldnlCSjZFT0pzUXJXczhqalIxcmg0N1lFbmFDQUJYOVFBWTJJQTdremkxS08zU0dmdWprVHdxS3U0LW5fdGI2ZXVhNTlrdjE4UVI2X3Rhem9FX1FMQ3NQc3Fj?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "headline": "'Avengers: Doomsday' rules Christmas box office with $118m",
+      "summary": "'Avengers: Doomsday' took about $118 million in its second weekend in North America, bringing it to $1.545 billion worldwide, while 'Jumanji: Open World' opened with $56 million, the franchise's second-best start. Disney became the first studio to pass $6 billion globally this year.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 3,
+      "why": "Covered by 3 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTFCcjFrSG5NR21IU1EyX1BpZHBqdlNVRUFoSzNxYVJaX0laWnp0ZkN2akE0ZjN0NE80UGl2QmpuZXlrOVdoLUpkV0JsTlk0d181UHkxbURHS1ZqQ05jd0FkQ2ZNZWwtV254Ql9zVDEtSlQwby16RjYxMU1EWGs5ODk4eGxMcFd3S2lPUTNLYldWdVVtb2JTMDN0czVZczcwdWRRVUtLdTdmbl9uMkNLQU8wTjhodw?oc=5"
+        }
+      ],
+      "images": [
+        "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg"
+      ]
+    },
+    {
+      "headline": "Beau Greaves first woman in last 16 of World Darts Championship",
+      "summary": "The 22-year-old came from 2-1 down to beat debutant Jack Drayton 4-2, hitting ten 180s, and now faces 2018 champion Rob Cross. She had already matched Fallon Sherrock's record by winning two matches.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 1,
+      "why": "BBC front page",
+      "context": "Greaves is a three-time women's world champion.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "headline": "ER doctors urge Rockstar to cut hospital missions from GTA 6",
+      "summary": "The American College of Emergency Physicians wrote a public letter calling on Rockstar to remove violent hospital missions from 'GTA 6', saying 'this is not a game'.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "IGN",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFF2QmRDdndkQWtCRTZ2TFQzMWp5SldFZkdlV1pvZ2s1eS1SMDQ2eFRkYUR5T2NiaGZsTmVDTUp0LVpRQ3docTl3U3V5ZW9KOG0tQ0tzWWZ5RFlMZlRWRndOVGtyUkREdUxuUGN2M2E1bmphb1RJQk5HcTlscEJPOTVXSzJWSTFjWjdMT1JHYUJfZTlCSGF5VTFWUTFPanBMMTBzTXFJcXNGNHEwUm5GaC1yUVMxWGpQeW5uT1BjWGpwNHFsbGc?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "events": [
+    {
+      "title": "„Barakuda“ premjera „Pasakoje“ su kūrybine grupe",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“, Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "„Naujieji su Pasaka“: „Kai Haris sutiko Salę…“, „Geri vyrukai“, „Pusryčiai pas Tifanį“",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“, Vilnius",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "Powerful nor'easter hits 14 US east coast states",
+      "when": "Monday",
+      "where": "US east coast",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5"
+        },
+        {
+          "name": "WBAL-TV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEx6SEItVHJBckV4bFo1N0tKVFAwMDVGSVNYeE13elIya2ktdU11VkVWcnFOQjI1OTJpcWs3V004VkctMktzSjhmV3FVdEJocktncGtGYkZYOENsUTdpcV8tU2dXUkFuR08xZFpEb2V6cHo4aHJVeWVMWk9kNjl4WHJHekFzOVAyTW9WOXVhUHdxYlRGVDVmb3JONkFySXBrTWJrSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "US Federal Reserve minutes close out the markets year",
+      "when": "This week",
+      "where": "Washington",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "Zelensky said Ukraine struck Russia using only home-made cruise and ballistic missiles for the first time, targeting a missile-electronics plant in Bryansk region; a missile plant in Smolensk was also reportedly hit. Russian strikes hit 18 Ukrainian regions on Sunday, Lavrov rejected a permanent ceasefire, and Finland confirmed it shot down a Russian cruise missile.",
+      "context": "Russia launched a full-scale invasion of Ukraine in February 2022 after annexing Crimea in 2014. Kyiv repelled the assault on the capital, and since then the war has become a grinding front-line fight with long-range missile and drone strikes on both sides. Repeated ceasefire talks have so far produced only short truces.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3158004/karas-ukrainoje-ziniasklaida-raketos-smoge-rusijos-aviacijos-gamyklai-smolenske"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/karas-ukrainoje-57-2837064?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
+      ]
+    },
+    {
+      "id": "nvidia-ceo-affair",
+      "title": "Nvidia CEO's affair with alleged Chinese spy",
+      "update": "Singapore became the first country to charge Megaspeed, accusing it of conspiring to transfer 576 servers with Nvidia chips worth about $162 million obtained through crime; it is the seventh company charged in the probe.",
+      "context": "The US has banned its most advanced chips from China since 2022. This autumn reports that Nvidia CEO Jensen Huang had an affair with an alleged Chinese spy, a former Megaspeed executive, intensified scrutiny of chip smuggling. Congress then passed a tougher export-controls bill.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/singapuras-su-nvidia-siejamai-imonei-megaspeed-pateike-kaltinimus-del-finansiniu-nusikaltimu-57-2837126?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+      ]
+    },
+    {
+      "id": "israel-hezbollah-strikes",
+      "title": "Israel-Hezbollah strikes",
+      "update": "A day after killing Hezbollah's military commander Abu Issa south of Beirut, Israel struck the Bekaa valley after its first evacuation warning in Lebanon since September; Lebanon's president called it a dangerous escalation. Blasts in Beirut's southern suburbs were blamed on a chemical reaction at a shoe factory, and Israel denied striking there.",
+      "context": "Hezbollah began firing on Israel in October 2023 in support of Hamas, leading to a war in which Israel has killed three of the group's military chiefs. Despite ceasefires, most recently one in June, Israel strikes Lebanon almost daily. Gadi Eisenkot became Israel's prime minister this month and has escalated the attacks.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3157094/izraelis-smoge-rytu-libanui-pries-tai-paragines-gyventojus-evakuotis"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/hezbollah-sprogimus-pietiniame-beirute-sukele-chemine-reakcija-gamykloje-57-2837070?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=700&quality=85&auto=format&fit=max&s=71f91148a793b0fad552142e230bb2db"
+      ]
+    },
+    {
+      "id": "israel-government-protests",
+      "title": "Protests against Israel's new government",
+      "update": "Prime Minister Gadi Eisenkot promised 'firm action' after a third weekend of pro-Netanyahu protests in Tel Aviv turned violent, injuring 31 police officers.",
+      "context": "Benjamin Netanyahu lost power after an inconclusive election in October, and Gadi Eisenkot, a former army chief, formed a government this month that relies on Arab parties. Netanyahu calls it illegitimate and has urged supporters to protest until it falls; rallies have since turned into clashes.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3157029/eisenkotas-zada-ryztingai-atsakyti-i-smurtinius-protestus-izraelyje"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=700&quality=85&auto=format&fit=max&s=01da0e0a1d2f5dc43158d46761c09054"
+      ]
+    },
+    {
+      "id": "sudan-civil-war",
+      "title": "Sudan civil war",
+      "update": "Sudan's Security and Defence Council formally declared Ethiopia an aggressor state over alleged attacks from its territory on 25 December and said it will take legal action, as thousands fled the border town of Gallabat.",
+      "context": "Sudan's civil war began in April 2023 when the army and the paramilitary Rapid Support Forces turned on each other. It has killed tens of thousands and caused one of the world's worst humanitarian crises. Sudan now accuses Ethiopia of backing the RSF.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "The Houthis hit a transformer at a power station in Jeddah and fired 14 ballistic missiles plus drones at besieged Taiz in a day, one striking a market.",
+      "context": "Yemen's Iran-backed Houthi rebels seized the capital Sanaa in 2014, and a Saudi-led coalition intervened in 2015. A truce largely held from 2022, but fighting with Saudi Arabia flared again in October amid the wider US-Iran war.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "A senior Iranian official said the US has asked Iran for direct talks, while Tehran announced plans to boost defence spending.",
+      "context": "Tensions over Iran's nuclear programme turned into open conflict this year when the US joined Israel's war on Iran. Since then attacks on shipping near the Strait of Hormuz and threats from Iran-backed militias have kept the region on edge.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "Israeli fire killed four people in Gaza on Sunday, including an 11-year-old girl; at least 84 Palestinians have been killed since Eisenkot's government took office on 10 December.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people and taking hostages. Israel's offensive has killed more than 74,000 Palestinians, according to Gaza's health ministry. A ceasefire took effect in October 2025, but Israeli strikes have killed at least 1,804 people since.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/gelbetojai-gazos-ruoze-per-izraelio-smugius-zuvo-keturi-zmones-iskaitant-11-mete-57-2837078?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3158017/gelbetojai-gazos-ruoze-per-izraelio-smugius-zuvo-keturi-zmones-iskaitant-11-mete"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsLDk5OSxvcmlnaW5hbCwsaWQ9MTEwMzk3MTYmZGF0ZT0yMDI2JTJGMTIlMkYyOCwzMDMwMDg4OTM=/gazos-ruozas-ap-6b31f0960b0ef.jpg"
+      ]
+    }
+  ],
+  "quiet_ongoing": [
+    "Hezbollah protests in Beirut",
+    "Cyber-attacks on European refrigeration systems",
+    "Cyber-attacks on Australia",
+    "Afghanistan-Pakistan clashes",
+    "Protests across France and Europe",
+    "Violence in the West Bank",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 510,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Ars Technica: no recent items",
+      "weather: HTTPError: HTTP Error 429: Too Many Requests"
+    ]
+  }
+}
