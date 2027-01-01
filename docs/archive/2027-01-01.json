@@ -1,0 +1,440 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:03:38+00:00",
+  "weather": {
+    "min": 2,
+    "max": 6,
+    "precipitation_mm": 9.0,
+    "wind_max_kmh": 16,
+    "code": 63,
+    "rain_from": "07:00",
+    "text": "Vilniuje 2…6 °C, lietus, krituliai nuo 07:00."
+  },
+  "fact": {
+    "text": "An Australian entomologist named three beetle species after Daenerys Targaryen's dragons from Game of Thrones.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/https://en.wikipedia.org/wiki/Brett_Ratcliffe"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Avalanche kills 60",
+  "heads_up": [
+    "Nuo sausio 1 d. įsigalioja naujos Kelių eismo taisyklės – pasitikrinkite pokyčius.",
+    "Sausio 1-ąją dalis parduotuvių nedirba arba dirba trumpiau."
+  ],
+  "lithuania": [
+    {
+      "headline": "Programišiai įsilaužė į „Sodrą“ ir Elektroninius valdžios vartus",
+      "summary": "Programišiai gruodžio 29–30 d. iš Estijos IP adreso pasiekė 5550 „Sodros“ paskyrų ir nutekino 1450 duomenų suvestinių, o paskutinę metų dieną, pasitelkę DI įrankius, įsilaužė į Elektroninius valdžios vartus, kur galėjo gauti vardus, asmens kodus, telefonus ir el. pašto adresus.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 4,
+      "why": "Apie tai rašė 4 portalai",
+      "context": "„Sodra“ tvarko socialinį draudimą ir pensijas, o Elektroniniai valdžios vartai – pagrindinis prisijungimo prie valstybės e. paslaugų portalas.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/paskutine-2026-metu-diena-isilauzta-i-elektronines-valdzios-vartus-56-2840174?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1JRRzBjbW1lZ3dBdFJGS1pQazJvQU5tSGUzalRsY0NVcnpIejZhUXhkdUZiMEhDTTlMcVppdzNTSFF5S0dYWVJNVkVtMHprR1JmMmRPVXVRRjh1V0NoREc5MTgwM0Vnc3hBcWVjYW4tTVVhZTJ6QnpCOF9nQjhSUmh3Qzhwb3ludHlGYjcxV0x3MDEzNnpOdWthVWtUMVZlT3J3SDZSaVp2ajZzbzBaTG13b0w?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2025/10/28/2224261-492181-1287x836.jpg",
+        "https://s1.15min.lt/static/cache/MTI4MHgsMTAyMng0ODYsNjE2MjA5LG9yaWdpbmFsLCxpZD0zMzkzNTA0JmRhdGU9MjAxNyUyRjEwJTJGMDQsNDg2NDExNzc3/pratybu-kibernetinis-skydas-2017-akimirka-59d4d7e0be22c.jpg"
+      ]
+    },
+    {
+      "headline": "Irane sulaikyta lietuvė grįžta į Lietuvą",
+      "summary": "Viena iš dviejų spalį Irane sulaikytų lietuvių paleista ir vyksta namo, pranešė premjeras Mindaugas Sinkevičius; dėl antrosios tęsiamas dialogas su Teheranu, o pagalbą teikia Airijos ambasada.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Spalio 26 d. Teheranas patvirtino sulaikęs dvi 1992 ir 1983 m. gimusias lietuves, kurias artimieji buvo paskelbę dingusiomis; į Iraną jos vyko per Turkiją. Lapkritį prezidentas Nausėda šį klausimą kėlė Irano ambasadoriui, o Iranas teigė, kad tyrimas gali trukti iki pusės metų.",
+      "sources": [
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3161286/one-of-two-lithuanians-detained-in-iran-returning-home-prime-minister-says"
+        },
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/is-urm-zinia-apie-irane-kalinama-lietuve-56-2840100?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "Alfa.lt",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3Y4X1V5Q2F4OENWaE1ibkJCUkpfR2J5cEJWZEQxbHhUYUFjZGltSERBRlBRVDV4djZsQ0xBbHpMY3liSmwzcU5Rc1A4SzdnVmEtTXJWaDVqZXZkZ2Y5VXE0X3BZeDVjeWdHVzRiWTRVUDJBR29uVVFvQk40dklNV25pOEllZ2dwVnMwdXdtSVAtTDhKMWt3eno3X0RTUQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/28/2572751-909107-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Nušalinto VAT vado likimas paaiškės po VSD patikrinimo",
+      "summary": "Premjeras Mindaugas Sinkevičius sako, kad Vadovybės apsaugos tarnybos vadovas Rymantas Mockevičius gali grįžti į pareigas, jei įtarimai nepasitvirtins; VSD patikrinimas gali trukti iki 120 darbo dienų, o STT tyrime įtarimų kol kas niekam nepareikšta.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Apie tai rašė 5 portalai",
+      "context": "Mockevičius VAT vadovauja nuo 2013 m. Antradienį premjeras jį nušalino, kai VSD pradėjo papildomai tikrinti jo leidimą dirbti su įslaptinta informacija, o STT atlieka ikiteisminį tyrimą dėl korupcijos VAT. Tai įvyko prieš pat Lietuvos pirmininkavimą ES Tarybai, kai tarnyba saugos atvykstančius lyderius; laikinai jai vadovauja Paulius Nemira.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3161044/premjeras-sprendimai-del-nusalinto-vat-vado-bus-priimti-tarnyboms-ivertinus-jo-veiksmus"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3161123/lithuania-s-dignitary-protection-chief-suspended-ahead-of-eu-council-presidency"
+        },
+        {
+          "name": "Alfa.lt",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGstUlZvRW1SUU1wU1hZelRKblZmSDd4U01WRDg2MTBxMUZEdHNkeEVhaXJKZEs0Skp3SUdKMEVZS2hTWFI1ZktWaERadmw3VWtSX29YdjRkdXoyVE5WcF9JcXNzRW1WMHdaTFdDWU5IMjFxcEJrYmVOY3lya1dQczVVckU0aGtxZDdCaHU1aXE5b0drSkIxRUNZWVlnY0Zja2RYVldPTmdfUExQbE14eFRfZDdUdV9KSWVLeVhCUnBuTm82TWpJV2JCaFUtek12U3Nr?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/11/11/2537581-534344-1287x836.jpg",
+        "https://www.lrt.lt/img/2021/04/02/872550-160245-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "Avalanche buries Kashmir village, killing at least 60",
+      "summary": "An avalanche buried homes in GG Sheikh village in Kashmir's Gurez valley, and a federal minister put the toll at 65; about 30 bodies have been found, while heavy snow keeps helicopters from landing.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "The remote village lies near the Line of Control, amid the heaviest snowfall in the region in half a century.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3162017/per-sniego-lavina-kasmyre-zuvo-30-zmoniu-maziausiai-26-vis-dar-dinge"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+      ]
+    },
+    {
+      "headline": "US raises tariffs on Canadian cars to 35%",
+      "summary": "Trump raised tariffs on Canadian passenger vehicles and core car parts from 25% to 35%, effective within a week, short of the 50% he once threatened; Canada's PM Mark Carney called it 'entirely unjustified' and a breach of the CUSMA trade pact.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 7,
+      "why": "Covered by 7 outlets",
+      "context": "Soon after returning to office in 2025, Trump put tariffs on Canadian goods, including 25% on cars, and Canada retaliated. Talks on a trade deal collapsed in August 2026, when Trump threatened 50% auto tariffs; negotiations continued but have not produced a deal.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+      ]
+    },
+    {
+      "headline": "UK lifelong smoking ban for under-18s takes effect",
+      "summary": "A law banning tobacco sales to anyone born on or after 1 January 2009 is now in force, so people turning 18 from Friday can never legally buy cigarettes; vapes are not covered.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "The policy was first announced by Rishi Sunak in 2023; about 9.8% of UK adults smoked in 2025, down from 20% in 2011.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUxoWUU4UFlJYWtVdTFsWmtSZ1VZT0JWdElKWmZ5NGd4dVNqdjlaSGF0RXlPUldHR1Y0WmpRLUxjTU1zbWo3XzFvRnJmYTdFbmFMUFAzWnJsQlV4WktTTUJoRE1JdlNEVW1zaGtMOEQ3VXF1XzJMOFZsSDZJYVdNSldxYi1lQklKZnpWVkNPX2NmdnBo?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "headline": "Xi urges Taiwanese to back 'reunification'; Taipei pushes back",
+      "summary": "In his New Year address Xi Jinping urged more Taiwanese to join the 'reunification' cause, softer than last year's 'unstoppable' line; Taiwan's President William Lai has insisted 'Taiwan is Taiwan, China is China'.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Taiwan has been governed separately since the Chinese civil war ended in 1949; Beijing claims it and has never ruled out force. The US acknowledges Beijing's position without endorsing it and arms Taipei. Last Sunday Trump wrote 'almost all Chips are made in China (Taiwan!)', raising fears of a shift in US policy.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFVSeEc0T1BfVjE4QmZCa1FKWVprTXVjS1Y5TUVwcFpXRXhkR3gwaVl5bU9QZWZTeDBYRXpiU0VaZ0dVeXpEUnhDVHZjel8zaWViWnRfeXkxTzFqUTlUeDhpc2xJcEFvSms5MC1hQmt2bUxJeHk5SjFldVJtMmNoSjU5UHRwclJZRFZnbVZn?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U0NPaGJLeDNiNzdRdTJQRmZfQUpFdmJ4Nk9LUnFmTFlha29iQkxKaUJ2b09oN2VtUkZUSGRUYk03aDEyQXc3aHJMSEpOY1dkengwSVZOTGJiRWptaWtxenJhUUdPOUFkdnJ4MHJWR1hxSlRIWDA2T3NMVTJPZF9DdXV3?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "GTA 6 passes 65 million copies",
+      "summary": "Alinea Analytics estimates GTA 6 has sold 65.4 million copies and earned $5.7bn on PlayStation and Xbox since its 19 November launch, and Eurogamer named it game of the year.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Biggest game of the year",
+      "context": "Take-Two's last official figure, in November, was 32.5 million copies.",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+        },
+        {
+          "name": "Eurogamer.net",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12SEJibGY0VEo0NXpOYjhQNDFiQkwzTjFDUnVzRi05STZxNENuc0ppQ2J0b090SjdMYnlfM0YyRHZkeG5zUW1oUTNjX0tTSmJTT2J0ZVFodUNhTTRmUFhmMWpZOWVOUnlpcGI5bFVXazJvd2s1T09ESnZQUGtuVFk?oc=5"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ]
+    },
+    {
+      "headline": "Russia brands Metro developer 4A Games 'undesirable'",
+      "summary": "Russia added Malta-based 4A Games to its 'undesirable' register, which could expose anyone who funds or even buys its games to prosecution, weeks before Metro 2039 launches on 4 February.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Big studio news",
+      "context": "The studio was founded in Kyiv in 2005 and most of its developers still work in Ukraine.",
+      "sources": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation"
+        }
+      ],
+      "images": [
+        "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp"
+      ]
+    },
+    {
+      "headline": "Real Madrid sign 16-year-old JJ Gabriel from Man United",
+      "summary": "Real Madrid signed the 16-year-old forward on a three-year deal for their academy after he walked out on Manchester United in September without playing a senior game.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Major transfer",
+      "context": "He could move because he holds an EU passport through his mother, who is of Cypriot heritage.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "headline": "Edward Scissorhands writer Caroline Thompson dies at 70",
+      "summary": "Caroline Thompson, who wrote Tim Burton's Edward Scissorhands, The Nightmare Before Christmas and Corpse Bride, died of ALS at her California ranch on 29 December.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Film loss",
+      "context": "She also wrote The Addams Family (1991) and The Secret Garden (1993).",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/caroline-thompson-dead-edward-scissorhands-addams-family-1236787897/"
+        }
+      ],
+      "images": [
+        "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "Premjera: lietuviškas filmas „Barakuda“",
+      "when": "Rodomas šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "Premjera: „Spider-Man: Brand New Day“",
+      "when": "Nuo sausio 8 d.",
+      "where": "Forum Cinemas",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Forum Cinemas",
+          "url": "https://forumcinemas.lt/lt/wp-json/wp/v2/movie?per_page=100"
+        }
+      ]
+    },
+    {
+      "title": "New US Congress sworn in with Democrats in control",
+      "when": "Sunday, 3 January",
+      "where": "Washington",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3161284/sekmadieni-prisieksianciame-jav-kongrese-uzprogramuota-trumpo-ir-demokratu-priespriesa"
+        }
+      ]
+    },
+    {
+      "title": "Gulf and regional foreign ministers visit Tehran for talks",
+      "when": "Sunday, 3 January",
+      "where": "Tehran",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "The New Year truce largely held, though Ukraine said three people were killed, including a 16-year-old in Kharkiv; it ends on the evening of 1 January, with one more truce set for 6–7 January. Zelensky formally dismissed Valerii Zaluzhnyi as ambassador to the UK.",
+      "context": "Russia launched its full-scale invasion in February 2022. Ukraine pushed Russian forces back from Kyiv and later in Kharkiv and Kherson, but the war settled into grinding attrition along a long front. In 2026 US-led talks produced large prisoner swaps and three short festive truces, but no peace deal.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3161371/zelenskis-atleido-buvusi-ukrainos-kariuomenes-vada-zaluzna-is-ambasadoriaus-jk-pareigu"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+      ]
+    },
+    {
+      "id": "us-iran-tensions",
+      "title": "US-Iran war",
+      "update": "Trump said 'nothing imminent' is planned after Iran said it was 'locked and loaded'; the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan talks in Tehran on Sunday.",
+      "context": "The US and Israel attacked Iran in February 2026, killing Supreme Leader Ali Khamenei and starting a war that spread across the Middle East. A preliminary deal in June to end it and reopen the Strait of Hormuz collapsed within weeks, and the two sides still trade intermittent strikes.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe"
+      ]
+    },
+    {
+      "id": "us-cuba-strikes",
+      "title": "US strikes on Cuba",
+      "update": "Trump ordered officials to use the 1954 Communist Control Act against supporters of the Cuban government, and Cuba moved dissident Manuel Cuesta Morúa, arrested after the strike, to house arrest.",
+      "context": "In late December the US struck a warehouse in the Port of Havana that it said was an attack-drone facility, and Trump formally notified Congress of the strikes. The US has told its citizens to consider leaving the island as tensions stay high.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34",
+        "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=700&quality=85&auto=format&fit=max&s=17bde7d021d2592d2d09db97dfe7dc51"
+      ]
+    }
+  ],
+  "quiet_ongoing": [
+    "Saudi Arabia-Houthi fighting",
+    "Sudan civil war",
+    "Israel-Hezbollah strikes",
+    "Hezbollah protests in Beirut",
+    "Gaza war",
+    "Nvidia CEO's affair with alleged Chinese spy",
+    "Protests against Israel's new government",
+    "Cyber-attacks on European refrigeration systems",
+    "Cyber-attacks on Australia",
+    "Afghanistan-Pakistan clashes",
+    "Protests across France and Europe",
+    "Violence in the West Bank",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 552,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden"
+    ]
+  }
+}
