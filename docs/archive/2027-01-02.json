@@ -1,0 +1,434 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:03:44+00:00",
+  "weather": null,
+  "fact": {
+    "text": "On 2 January 1860, scientists in Paris announced a new planet, Vulcan, circling closer to the Sun than Mercury. It never existed.",
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+      }
+    ]
+  },
+  "lead_section": "world",
+  "widget_headline": "Iran war reignites",
+  "heads_up": [
+    "Šeštadienį numatomas gausus sniegas – sinoptikai pataria likti namuose.",
+    "Nuo sausio 1 d. kiekvienas turi būti pasirengęs 72 val. išgyventi savarankiškai."
+  ],
+  "lithuania": [
+    {
+      "headline": "Po įsilaužimo į e. valdžios vartus – Nacionalinio saugumo komisijos posėdis",
+      "summary": "Įsilaužėliai per pusvalandį pasisavino apie 2,9 mln. Elektroninių valdžios vartų naudotojų duomenis – vardus, asmens kodus, telefonus, el. paštus, kai kur ir banko sąskaitų numerius; į sistemą prasibrauta per Lietuvos geologijos tarnybos tinklą. Šeštadienį renkasi Nacionalinio saugumo komisija, premjeras sako, kad atakos vykdomos pasitelkiant dirbtinį intelektą.",
+      "category": "tech",
+      "highlight": true,
+      "coverage": 2,
+      "why": "Apie tai rašė 15min ir Delfi",
+      "context": "Paskutinę 2026-ųjų dieną programišiai įsilaužė į „Sodrą“ ir Elektroninius valdžios vartus – pagrindinį prisijungimo prie valstybės e. paslaugų portalą. Gruodį taip pat buvo įsilaužta į Krašto apsaugos ministerijos ir kariuomenės serverius.",
+      "sources": [
+        {
+          "name": "15min",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/po-isilauzimo-i-elektronines-valdzios-vartus-nacionalinio-saugumo-komisijos-posedis-56-2840416?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOWJMNVd6alNkd2FGZFNlOWxzSDR6SzM0NmNJallnU2dOTVZUZFZiUlFISTJFblo5RjdVZ0F1QndYRmd1aE1mdm9TaFVaaGtMbmQyZTBLVlE2TFQ0TEx1c21MS2R2YlNsVVJvOTRNb1Q0UUJlSlBuOGZIVmpybzdTQ0l3SlRRY2dVbEt2WGxId3FmaTZaRjJPazNHU2RmS1NYYktiSk9tXzNpNlgwb19iOVRQa1JPNkNOdDhROTdfSlp6VC1GRllnOTVqd0lYbkFENm8tdmVvamU?oc=5"
+        }
+      ],
+      "images": [
+        "https://s1.15min.lt/static/cache/MTI4MHgsMTAyMng0ODYsNjE2MjA5LG9yaWdpbmFsLCxpZD0zMzkzNTA0JmRhdGU9MjAxNyUyRjEwJTJGMDQsNDg2NDExNzc3/pratybu-kibernetinis-skydas-2017-akimirka-59d4d7e0be22c.jpg"
+      ]
+    },
+    {
+      "headline": "Lietuva antrą kartą pirmininkauja ES Tarybai",
+      "summary": "Iki birželio 30 d. Lietuva vadovaus ES Tarybos posėdžiams; prioritetai – saugumas ir gynyba, 2028–2034 m. ES biudžetas ir plėtra, ypač derybos su Ukraina ir Moldova. Per pusmetį numatyta apie 20 aukšto lygio susitikimų, svarbiausias – neformalus ES vadovų susitikimas Vilniuje gegužės 13–14 d.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 2,
+      "why": "Apie tai rašė LRT ir 15min",
+      "context": "ES Tarybai pirmininkaujančios šalys keičiasi kas pusmetį; Lietuva pirmą kartą pirmininkavo 2013 m. antrąjį pusmetį, o dabar pareigas perėmė iš Airijos ir liepą perduos Graikijai.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3162011/lietuva-antrakart-pradeda-pirmininkavima-europos-sajungai"
+        },
+        {
+          "name": "LRT English",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3161137/results-not-declarations-lithuania-takes-on-six-month-eu-presidency"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3148270/lietuvos-pirmininkavimas-es-tarybai-4-svarbiausi-klausimai"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2026/12/09/2560098-115933-1287x836.jpg",
+        "https://www.lrt.lt/img/2026/12/31/2575046-650797-1287x836.jpg"
+      ]
+    },
+    {
+      "headline": "Pirmąją metų dieną mirė Lietuvos kariuomenės karys",
+      "summary": "Sausio 1 d. mirė Lietuvos kariuomenės karys; įvykį tiria Karo policija, o kariuomenė, gerbdama artimųjų prašymą, daugiau komentarų neteikia.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 2,
+      "why": "Apie tai rašė LRT ir Delfi",
+      "context": "",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3162127/lietuvoje-mire-karys-ivyki-tiria-karo-policija"
+        },
+        {
+          "name": "Delfi",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenZnRVFHNWpWMXd0Zzh3eUNqWjR3aG9vblRDbzNmaHYzUzduaUd3SG0wLThuSGJrVm9BWkIwQlp1RGFrbVhrSnJzYzVRd0JLOGdZMThscFJEcGpZOE1TZ3hic0g1bERvR0JQdXB6NzJEZDZpQnJ1SnJzNjVFQ0VnWTFWNkM5cDdBN1VxeWlWemFzcHpScWNtd3JRdjZSNE1sWl9JekxlRHFkeU0?oc=5"
+        }
+      ],
+      "images": [
+        "https://www.lrt.lt/img/2020/04/10/634598-784983-1287x836.jpg"
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "US and Israel resume large-scale strikes on Iran",
+      "summary": "The US and Israel struck Tehran, Mashhad, Tabriz and other cities, including the Fordow nuclear site, and the US dropped its most powerful non-nuclear bomb on an island in the Strait of Hormuz; former nuclear negotiator Saeed Jalili was killed and Trump put the chance that Supreme Leader Mojtaba Khamenei died at '50-50, maybe 70-30'. Iran fired missiles at Israel and hit targets in the UAE, Saudi Arabia and Kuwait.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 10,
+      "why": "Top story on BBC and Google News",
+      "context": "The US and Israel attacked Iran in February 2026, killing Supreme Leader Ali Khamenei and starting a regional war. A preliminary deal in June collapsed within weeks, and the sides kept trading intermittent strikes; on 1 January Trump had said nothing was imminent.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=700&quality=85&auto=format&fit=max&s=a328ac6653dac803e6b6e5b8f0940e8d",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
+      ]
+    },
+    {
+      "headline": "House Democrats to file impeachment articles over Iran strikes",
+      "summary": "Ro Khanna and Angela Gonzales-Torres plan to introduce impeachment articles as Democrats take control of both houses on Sunday, and incoming Speaker Hakeem Jeffries promised binding legislation to end the Iran war early next week. Senate leader Chuck Schumer vowed to use 'every constitutional tool' to rein Trump in.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "Republicans lost both houses in the November 2026 midterms, and the new Democratic-led Congress convenes this weekend. Democrats have opposed the Iran war since it began in February 2026 and criticised last week's US strikes on Cuba.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BbXBDMzhya2lxWW1NNHJtMDlZZ3JrMG13SW5rcW1EOTRUUkF1WnhVMFBmU29Bc0FGYmxVVmhtdkRibDBRVVJ5MDVzMnVxWVZvUzNJWnZ0cTg4Nmp1X2lFZl9tb3RHd2dxS1MycnhleDBwUDgyZ0dSZENNakktd9IBgwFBVV95cUxNcEdYeWo4amJZOHRGa3FxdkFJN3JMaWFJNjdTNXkza2tmREwwM2NzM0xocTFrRW9FSnRVWUF6cmREa3o5akRybjVHX0F4Qm5DMWJuRHpic3lGRDFYUldOcFFXb0ZwZGstZmgxLTJnNm12QlJVR3dwUDg4NlczRWlmWHcxWQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=700&quality=85&auto=format&fit=max&s=4a024c2495eafc6bcd9de036ae16fbfa"
+      ]
+    },
+    {
+      "headline": "Storm Eric leaves 550,000 without power in France",
+      "summary": "Storm Eric cut power to more than 550,000 French households and injured three people; Landes and Gironde were put on red alert for rain and flooding, and rail travel was badly disrupted. In the UK temperatures fell to -6C, with ice warnings and cold health alerts.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 6,
+      "why": "Covered by 6 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg"
+      ]
+    },
+    {
+      "headline": "China vows retaliation after US bans Chinese cars",
+      "summary": "China said it will retaliate after the US banned Chinese cars from its market for at least 15 years.",
+      "category": "general",
+      "highlight": false,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "Washington has argued that connected Chinese cars pose a data and security risk; the ban follows years of rising US tariffs on Chinese electric vehicles.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YREhraWRfVHhKaG43bEVFZC1UbVlGT3E5WkpDQjM2UmJGaEZ6dVhjOVRuM20yd0xSTm4ydm5sc1ZWdVhnQlhPYVlGczA0UE8weXZESl9HQnNWalhsdDkxbWJkV1VGd0hfeUQ3dXhCNkZkOFNNMVBfMlRpcFdHSDQ?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "interesting": [
+    {
+      "headline": "Anthropic apologises for sending Claude data to a third party",
+      "summary": "Anthropic said Claude's web and desktop apps sent chat, project and artifact titles to fraud-prevention firm Sift from June 2024 to December 2026, and the mobile app may have shared location data. It is working with Sift to delete the data and will publish privacy principles.",
+      "category": "ai",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5"
+        }
+      ],
+      "images": [
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ]
+    },
+    {
+      "headline": "Anthony Davis joins Warriors as Draymond Green heads to Wizards",
+      "summary": "Golden State traded Draymond Green, after his 14 seasons and four titles with the club, plus Kristaps Porziņģis and Moses Moody to Washington for ten-time All-Star Anthony Davis; the Wizards also get a 2032 first-round pick.",
+      "category": "sports",
+      "highlight": true,
+      "coverage": 5,
+      "why": "Covered by 5 outlets",
+      "context": "",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjBGa1BvMlpKbEVmVHJieE1HNjRvMDgyWjd1U2x6MzZWTFFxQkxTajVNUENfbXo4SXZURWhjbkxmblQ0djZpM2NKbXU0UnVCWlpFU3kxak1OUnNxVTVhVldlcW9qYUFmMnRwaU1TNnM2RmFpajVuRHFiYThoZVNUZWNQMHV3NS1fdkpEdzE3QWFacXBXMjV0SHlZSVYzUQ?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg"
+      ]
+    },
+    {
+      "headline": "Wolfenstein 3 and a new Doom game confirmed for Xbox",
+      "summary": "Xbox confirmed that MachineGames has Wolfenstein 3 in production, and id Software said its teams in Texas and Frankfurt are making a new game directed by Doom: The Dark Ages lead Hugo Martin.",
+      "category": "gaming",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Big gaming reveal",
+      "context": "",
+      "sources": [
+        {
+          "name": "Polygon",
+          "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/"
+        }
+      ],
+      "images": [
+        "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg"
+      ]
+    },
+    {
+      "headline": "Dracula, Frankenstein and Jekyll & Hyde films enter public domain",
+      "summary": "The 1931 films Dracula with Bela Lugosi, Frankenstein with Boris Karloff and Dr. Jekyll and Mr. Hyde became free to reuse in the US on 1 January, though Universal still holds related trademarks.",
+      "category": "film",
+      "highlight": true,
+      "coverage": 1,
+      "why": "Fun film news",
+      "context": "",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+        }
+      ],
+      "images": [
+        "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0,0,100,100"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "„Barakuda“ – Tomo Vengrio filmo premjera",
+      "when": "Šią savaitę",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "20-asis Vilniaus trumpųjų filmų festivalis",
+      "when": "Dabar vyksta",
+      "where": "Kino teatras „Pasaka“",
+      "scope": "vilnius",
+      "sources": [
+        {
+          "name": "Pasaka",
+          "url": "https://www.pasaka.lt/repertuaras"
+        }
+      ]
+    },
+    {
+      "title": "Rose Bowl: Texas vs Wake Forest, postponed from New Year's Day",
+      "when": "Saturday 2 January",
+      "where": "Pasadena, California",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWM2anlTS0J3OV9jUFNQbVdhU0ZveldmdERYbzVTNlQ1WkIxaTQwdC03Q1lCcHh5bi1qc3JUUlY1QXdaQ3gyUjJJbG5QNmZuVkFhUFo1ZDhpeEtSZGk4YmY1NV81Q3VxQjAtcnhiZUNlRHBNSEJoNTZ5Yk5Ma21BRng5U0NwaENETE1jWmR1M21DOTl1cGFaNXZHZ1l3QzZ6UzhJSUEzaUJHVVNlRWxDOUo1SXpxUWtaMkpWMmJldDg?oc=5"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "CES 2027 tech show",
+      "when": "Next week",
+      "where": "Las Vegas",
+      "scope": "global",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
+        }
+      ]
+    }
+  ],
+  "ongoing": [
+    {
+      "id": "russia-ukraine-war",
+      "title": "Russia-Ukraine war",
+      "update": "The 48-hour New Year truce ended on Friday night, with air raid sirens in Kyiv minutes later; Ukraine says Russia broke it 5,276 times, killing six and wounding 15, while Moscow alleges 420 breaches. A third truce is due from 6 January for Orthodox Christmas.",
+      "context": "Russia launched its full-scale invasion in February 2022. Ukraine pushed Russian forces back from Kyiv and later in Kharkiv and Kherson, but the war settled into grinding attrition. In 2026 US-led talks produced large prisoner swaps and short festive truces, but no peace deal.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
+      ]
+    },
+    {
+      "id": "us-cuba-strikes",
+      "title": "US strikes on Cuba",
+      "update": "A declassified US intelligence letter says Cuba relies heavily on China for drone technology and may seek Russian help, but did not judge a threat imminent; Cuba says the bombed site held up to 30 air and 50 naval drones, all defensive.",
+      "context": "In late December the US struck a military facility and naval shipyard in Havana that it called an attack-drone site, and Cuba cut ties. Trump has since ordered action against supporters of the Cuban government under a 1954 anti-communist law.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3162104/jav-zvalgyba-informavo-kongresa-apie-kubos-bepilociu-orlaiviu-programa-gresmes-neizvelge"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
+      ]
+    },
+    {
+      "id": "gaza-war",
+      "title": "Gaza war",
+      "update": "Israeli strikes killed 20 Palestinians as the new year began, including seven members of one family in Gaza City; attacks have been near daily since Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "context": "The war began on 7 October 2023, when Hamas attacked Israel, killing about 1,200 people. Israel's offensive has since killed more than 75,000 people in Gaza. A US-brokered ceasefire in October 2025 eased the fighting, but Israel still strikes Gaza almost daily.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "LRT World",
+          "url": "https://www.lrt.lt/naujienos/pasaulyje/6/3162050/per-izraelio-atakas-gazos-ruoze-zuvo-13-zmoniu-tarp-ju-du-vaikai"
+        },
+        {
+          "name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5"
+        }
+      ],
+      "images": [
+        "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+      ]
+    },
+    {
+      "id": "saudi-houthi-fighting",
+      "title": "Saudi Arabia-Houthi fighting",
+      "update": "Houthi-run Al Masirah TV says a Saudi airstrike north of Sanaa killed 11 people.",
+      "context": "Yemen's Houthis seized Sanaa in 2014, and a Saudi-led coalition intervened in 2015. A truce from 2022 largely held until fighting between Saudi Arabia and the Houthis flared again in recent weeks.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5"
+        }
+      ],
+      "images": []
+    }
+  ],
+  "quiet_ongoing": [
+    "Sudan civil war",
+    "Israel-Hezbollah strikes",
+    "Hezbollah protests in Beirut",
+    "Nvidia CEO's affair with alleged Chinese spy",
+    "Protests against Israel's new government",
+    "Cyber-attacks on European refrigeration systems",
+    "Cyber-attacks on Australia",
+    "Afghanistan-Pakistan clashes",
+    "Protests across France and Europe",
+    "Violence in the West Bank",
+    "Hoax bomb threats across Europe"
+  ],
+  "stats": {
+    "items_read": 479,
+    "feeds": 31,
+    "feed_problems": [
+      "Lrytas: HTTPError: HTTP Error 403: Forbidden",
+      "Google News Lithuania: HTTPError: HTTP Error 503: Service Unavailable",
+      "BBC Tech: no recent items",
+      "weather: HTTPError: HTTP Error 429: Too Many Requests"
+    ]
+  }
+}
